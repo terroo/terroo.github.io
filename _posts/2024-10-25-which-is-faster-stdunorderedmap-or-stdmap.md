@@ -13,7 +13,7 @@ tags:
 
 ---
 
-The two data structures, `std::map` and `std::unordered_map`, are offered by the [C++](https://terminalroot.com/tags#cpp) standard library to store *key-value* pairs. The main difference between them is in the way the keys are stored and accessed. Let's detail these differences:
+The two data structures, `std::map` and `std::unordered_map`, are offered by the [C++](https://en.terminalroot.com.br/tags#cpp) standard library to store *key-value* pairs. The main difference between them is in the way the keys are stored and accessed. Let's detail these differences:
 
 + `std::map`: Keeps the keys ordered, O(log n) operations, binary search tree.
 + `std::unordered\_map`: Does not maintain order, O(1) operations on average, hash table.

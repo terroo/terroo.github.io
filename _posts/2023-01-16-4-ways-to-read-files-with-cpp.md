@@ -16,8 +16,8 @@ tags:
 In C/C++ programming and any other programming language, in many situations we need to read external files. Whether to get data, do * parser * and among other features.
 
 In this article we will see **4 Ways to Read File with C++** . Among these forms we will have:
-+ **1**. Style [C](https://terminalroot.com/tags#linguagemc) - A classic shape;
-+ **2**. *gamefile* style - Generally adopted by game developers, in [Windows](https://terminalroot.com/tags#windows) mainly, usually for `.txt` files;
++ **1**. Style [C](https://en.terminalroot.com.br/tags#linguagemc) - A classic shape;
++ **2**. *gamefile* style - Generally adopted by game developers, in [Windows](https://en.terminalroot.com.br/tags#windows) mainly, usually for `.txt` files;
 + **3**. *parser* style - Many programming languages have this form in their source code;
 + **4**. *POSIX* style - For situations where *tokens* can be created including accented characters.
 
@@ -27,8 +27,8 @@ Let's go the list!
 
 ---
 
-# 1. Style [C](https://terminalroot.com/tags#clinguage)
-As I said at the beginning of the article, this is a classic style, this was the way I used it the most in my life. The first time I posted this code here on the blog was in an article published on [November 9, 2019](https://terminalroot.com/examples-of-functions-fread-fwrite-remove-and-others-in-c/), that is, it's been a while! :) But, as [C](https://terminalroot.com/tags#clanguage) and [C++](https://terminalroot.com/tags#cpp) are stable languages, it works so well like in the old days.
+# 1. Style [C](https://en.terminalroot.com.br/tags#clinguage)
+As I said at the beginning of the article, this is a classic style, this was the way I used it the most in my life. The first time I posted this code here on the blog was in an article published on [November 9, 2019](https://en.terminalroot.com.br/examples-of-functions-fread-fwrite-remove-and-others-in-c/), that is, it's been a while! :) But, as [C](https://en.terminalroot.com.br/tags#clanguage) and [C++](https://en.terminalroot.com.br/tags#cpp) are stable languages, it works so well like in the old days.
 
 It will read all the lines and show it on the screen. This form is often used for general purposes, for example a `cat`-like command.
 
@@ -65,7 +65,7 @@ The Sandbox Game
 true
 {% endhighlight %}
 
-That is, it is a file that has separate data that will be inserted in any [game](https://terminalroot.com/tags#games) any, examples: Title, Width, Height, Frames per second and a check for some type of validation.
+That is, it is a file that has separate data that will be inserted in any [game](https://en.terminalroot.com.br/tags#games) any, examples: Title, Width, Height, Frames per second and a check for some type of validation.
 
 Note that the code below, reads each data separated by `member` of our class. This is the most interesting way when it comes to specific external data.
 
@@ -121,11 +121,11 @@ int main( int argc , char **argv ){
 ---
 
 # 3. *parser* style
-Usually programming languages have this style in their *source codes*. In this example, we are going to *tokenize* all the characters of an example file [JavaScript](https://terminalroot.com/tags#javascript).
+Usually programming languages have this style in their *source codes*. In this example, we are going to *tokenize* all the characters of an example file [JavaScript](https://en.terminalroot.com.br/tags#javascript).
 
 Some observations for this code are:
 
-+ If your compiler is [Clang/LLVM](https://terminalroot.com/how-to-install-binary-clang-on-any-gnu-linux-distro/), you will have after changing the line that has `content.data()`, there is a bug in `clang++`, that is, it will only work in [GCC/G++](https://terminalroot.com/tags#gcc).
++ If your compiler is [Clang/LLVM](https://en.terminalroot.com.br/how-to-install-binary-clang-on-any-gnu-linux-distro/), you will have after changing the line that has `content.data()`, there is a bug in `clang++`, that is, it will only work in [GCC/G++](https://en.terminalroot.com.br/tags#gcc).
 + The code only reads files with a `.js` extension.
 
 Here is an example of some basic **JavaScript** code that you can use:
@@ -176,7 +176,7 @@ int main( int argc , char **argv ){
 ---
 
 #4. *POSIX* style
-I can say that this style is **100% my authorship**. In fact, I'm using it for a [programming language](https://terminalroot.com/hello-world-in-25-programming-languages-proposal-docs-and-links/) that I'm creating, for now it's still a secret! 😎
+I can say that this style is **100% my authorship**. In fact, I'm using it for a [programming language](https://en.terminalroot.com.br/hello-world-in-25-programming-languages-proposal-docs-and-links/) that I'm creating, for now it's still a secret! 😎
 
 It was the way I found to *tokenize* also accented characters, unlike the other example just above. It does not receive arguments via the command line, but you can change it.
 

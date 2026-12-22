@@ -17,9 +17,9 @@ tags:
 
 The other day I saw a simple but interesting question on the internet. Someone posted wanting to know: *"How to remove HTML tags in C?"* .
 
-It quickly came to my mind [RegEx](https://terminalroot.com/tags#regex), but with [C++](https://terminalroot.com/tags#cpp) .
+It quickly came to my mind [RegEx](https://en.terminalroot.com.br/tags#regex), but with [C++](https://en.terminalroot.com.br/tags#cpp) .
 
-If you understand [Regular Expressions](https://terminalroot.com/tags#regex) with [C++](https://terminalroot.com/tags#cpp) it is really very easy, just:
+If you understand [Regular Expressions](https://en.terminalroot.com.br/tags#regex) with [C++](https://en.terminalroot.com.br/tags#cpp) it is really very easy, just:
 + Include the `<regex>` header;
 + Inform the pattern of the regular expression;
 + And finally use the `regex_replace()` function to replace with the string you want.
@@ -30,7 +30,7 @@ In summary the code is this:
 #include <regex>
 
 int main(){
-  std::string html = "<a href=\"https://terminalroot.com/\">This is a link</a>";
+  std::string html = "<a href=\"https://en.terminalroot.com.br/\">This is a link</a>";
   std::regex tags("<[^>]*>");
   std::string remove{};
   std::cout << std::regex_replace(html, tags, remove) << '\n';
@@ -39,7 +39,7 @@ int main(){
 {% endhighlight %}
 > Probable output: `This is a link`
 
-But in [Linguagem C](https://terminalroot.com/tags#linguagemc) things are really not that easy.
+But in [Linguagem C](https://en.terminalroot.com.br/tags#linguagemc) things are really not that easy.
 
 
 <!-- SQUARE - GAMES ROOT -->
@@ -54,7 +54,7 @@ data-ad-slot="5351066970"></ins>
 
 ---
 
-# [Linguagem C](https://terminalroot.com/tags#linguagemc)
+# [Linguagem C](https://en.terminalroot.com.br/tags#linguagemc)
 You can use `regex.h` in C, but it will only check for patterns, but the replacement will be up to you.
 
 For example, checking if a given *string* has tags in it, we can use it like this:
@@ -128,12 +128,12 @@ char * remove_tags(char string[]){
 }
 
 int main(){
-  char string[SIZE] = "<a href=\"https://terminalroot.com/\">This is a link</a>";
+  char string[SIZE] = "<a href=\"https://en.terminalroot.com.br/\">This is a link</a>";
   printf("%s\n", remove_tags(string));
   return 0;
 }
 {% endhighlight %}
 > Probable output: `This is a link`
 
-The right thing would be to allocate space on the heap, because a string that contains a document [HTML](https://terminalroot.com/tags#php) can be huge. But for didactic purposes, and to understand the logic, it's a good size.
+The right thing would be to allocate space on the heap, because a string that contains a document [HTML](https://en.terminalroot.com.br/tags#php) can be huge. But for didactic purposes, and to understand the logic, it's a good size.
 

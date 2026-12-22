@@ -14,18 +14,18 @@ tags:
 
 ---
 
-**Bun** is a [JavaScript](https://terminalroot.com/tags#javascript) runtime, another alternative between: [Nodejs](https://terminalroot.com/tags#nodejs), QuickJS, Deno and among others.
+**Bun** is a [JavaScript](https://en.terminalroot.com.br/tags#javascript) runtime, another alternative between: [Nodejs](https://en.terminalroot.com.br/tags#nodejs), QuickJS, Deno and among others.
 
 Although it is still in development, Bun is very successful due to its performance, accelerated flows and execution of simpler production codes in resource-limited environments, such as serverless functions.
 
 Bun is a complete toolkit for JavaScript and TypeScript applications.
 
-It was written in [Zig](https://terminalroot.com/tags#zig) and [C++](https://terminalroot.com/tags#cpp), drastically reducing startup time and memory usage.
+It was written in [Zig](https://en.terminalroot.com.br/tags#zig) and [C++](https://en.terminalroot.com.br/tags#cpp), drastically reducing startup time and memory usage.
 
 ---
 
 # Installation
-There are a few ways to install, the most common is to use [cURL](https://terminalroot.com/using-curl-with-cpp/) and add it to your [Shell](https://terminalroot.com/tags#shell) configuration file, just run the commands below:
+There are a few ways to install, the most common is to use [cURL](https://en.terminalroot.com.br/using-curl-with-cpp/) and add it to your [Shell](https://en.terminalroot.com.br/tags#shell) configuration file, just run the commands below:
 
 {% highlight bash %}
 curl -fsSL https://bun.sh/install | bash
@@ -43,7 +43,7 @@ And run:
 bun index.js
 {%endhighlight%}
 
-Other ways to install can be with [npm](https://terminalroot.com/tags#npm), [Homebrew](https://terminalroot.com/homebrew-the-macos-package-manager-on-gnu-linux/) or [Docker](https://terminalroot.com/tags#docker):
+Other ways to install can be with [npm](https://en.terminalroot.com.br/tags#npm), [Homebrew](https://en.terminalroot.com.br/homebrew-the-macos-package-manager-on-gnu-linux/) or [Docker](https://en.terminalroot.com.br/tags#docker):
 {% highlight bash %}
 # With npm
 npm install -g bun

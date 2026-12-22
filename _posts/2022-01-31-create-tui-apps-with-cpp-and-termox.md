@@ -16,7 +16,7 @@ tags:
 
 This project was formerly called **CPPurses**, but the name has been changed to **TermOx**.
 
-It is a framework based on [NCURSES](https://terminalroot.com/tags#ncurses) to create applications that run on [terminal](https://terminalroot.com.com/tags#terminal) .
+It is a framework based on [NCURSES](https://en.terminalroot.com.br/tags#ncurses) to create applications that run on [terminal](https://terminalroot.com.com/tags#terminal) .
 
 ---
 
@@ -26,7 +26,7 @@ Make sure you have the following software and libraries installed on your system
 + [GCC](https://terminalroot.com.com/tags#gcc)
 + [GNU Make](https://terminalroot.com.com/tags#make)
 + [CMake](https://terminalroot.com.com/tags#cmake)
-+ [NCURSES](https://terminalroot.com/tags#ncurses)
++ [NCURSES](https://en.terminalroot.com.br/tags#ncurses)
 
 Then clone the project and build:
 {% highlight sh %}

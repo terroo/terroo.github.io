@@ -15,7 +15,7 @@ tags:
 
 C++ is a comprehensive and powerful programming language, but there are few highly specialized situations that it cannot solve.
 
-For these situations, [C++](https://terminalroot.com/tags#cpp) offers an option that allows you to discard [Assembly](https://terminalroot.com/tags#assembly) code at any time. time.
+For these situations, [C++](https://en.terminalroot.com.br/tags#cpp) offers an option that allows you to discard [Assembly](https://en.terminalroot.com.br/tags#assembly) code at any time. time.
 
 This option is to use the `__asm__()` instruction or just `asm()`. In other words, the Assembly language can be incorporated directly into the C++ program.
 
@@ -62,7 +62,7 @@ int main() {
 }
 {% endhighlight %}
 
-The fact of using `__asm__` like this is that the programmer has greater control of the native resources of [C++](https://terminalroot.com/cpp).
+The fact of using `__asm__` like this is that the programmer has greater control of the native resources of [C++](https://en.terminalroot.com.br/cpp).
 
 For more information visit: <https://en.cppreference.com/w/cpp/language/asm>.
 

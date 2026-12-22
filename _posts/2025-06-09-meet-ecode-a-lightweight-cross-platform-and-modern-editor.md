@@ -15,7 +15,7 @@ tags:
 
 ---
 
-**Ecode** is a lightweight code editor written in [Lua](https://terminalroot.com/tags#lua), focused on performance and smoothness, built with the hardware-accelerated GUI from the [eepp library](https://github.com/SpartanJ/eepp) written in [C++](https://terminalroot.com/tags#cpp). It is MIT-licensed, has over 1,100 stars, and contributes to the development of `eepp`.
+**Ecode** is a lightweight code editor written in [Lua](https://en.terminalroot.com.br/tags#lua), focused on performance and smoothness, built with the hardware-accelerated GUI from the [eepp library](https://github.com/SpartanJ/eepp) written in [C++](https://en.terminalroot.com.br/tags#cpp). It is MIT-licensed, has over 1,100 stars, and contributes to the development of `eepp`.
 
 **Key Features**
 
@@ -31,7 +31,7 @@ tags:
 * Theme support, GUI scaling, light/dark modes  
 * Plugins: AI Assistant, Discord Rich Presence, among others
 
-Compatible with [Windows](https://terminalroot.com/tags#windows), [macOS](https://terminalroot.com/tags#macos), [Haiku](https://terminalroot.com/meet-haiku-an-operating-system-written-in-cpp/), [GNU](https://terminalroot.com/tags#gnu)/[Linux](https://terminalroot.com/tags#gnulinux), and [BSD](https://terminalroot.com/tags#bsd).
+Compatible with [Windows](https://en.terminalroot.com.br/tags#windows), [macOS](https://en.terminalroot.com.br/tags#macos), [Haiku](https://en.terminalroot.com.br/meet-haiku-an-operating-system-written-in-cpp/), [GNU](https://en.terminalroot.com.br/tags#gnu)/[Linux](https://en.terminalroot.com.br/tags#gnulinux), and [BSD](https://en.terminalroot.com.br/tags#bsd).
 
 
 <!-- SQUARE - GAMES ROOT -->

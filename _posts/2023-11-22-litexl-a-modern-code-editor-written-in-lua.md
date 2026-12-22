@@ -13,7 +13,7 @@ tags:
 
 ---
 
-**Lite XL** is a modern [code editor](https://terminalroot.com/tags#editores) written in [Lua](https://terminalroot.com/tags#lua) and [C Language](https://terminalroot.com/tags#clanguage) with a very elegant design.
+**Lite XL** is a modern [code editor](https://en.terminalroot.com.br/tags#editores) written in [Lua](https://en.terminalroot.com.br/tags#lua) and [C Language](https://en.terminalroot.com.br/tags#clanguage) with a very elegant design.
 
 It is a fork of **Lite**, but Lite has not had new *commits* for a long time, which is why LiteXL was created.
 
@@ -46,10 +46,10 @@ To download pre-compiled binaries you can download directly from the [releases](
 
 ---
 
-To compile from scratch, make sure you have the build tools first: [GCC](https://terminalroot.com/tags#gcc), [Git](https://terminalroot.com/tags#git), [Meson](https://terminalroot.com/tags#meson) and [Ninja](https://terminalroot.com/tags#ninja).
+To compile from scratch, make sure you have the build tools first: [GCC](https://en.terminalroot.com.br/tags#gcc), [Git](https://en.terminalroot.com.br/tags#git), [Meson](https://en.terminalroot.com.br/tags#meson) and [Ninja](https://en.terminalroot.com.br/tags#ninja).
 
 Then just run the commands below in order:
-> Example in [Distros](https://terminalroot.com/tags#distros) [GNU](https://terminalroot.com/tags#gnu)/[Linux](https://terminalroot.com/tags#linux):
+> Example in [Distros](https://en.terminalroot.com.br/tags#distros) [GNU](https://en.terminalroot.com.br/tags#gnu)/[Linux](https://en.terminalroot.com.br/tags#linux):
 
 ```bash
 git clone https://github.com/lite-xl/lite-xl

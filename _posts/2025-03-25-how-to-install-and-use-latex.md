@@ -17,7 +17,7 @@ tags:
 
 LaTeX is an abbreviation of **La**mport **TeX**) was developed in the 1980s by [Leslie Lamport](https://www.youtube.com/watch?v=tsSDvflzJbc). When writing, the writer uses plain text, rather than the *formatted text* found in [WYSIWYG](https://en.wikipedia.org/wiki/WYSIWYG) word processors such as [Microsoft Word](https://www.microsoft.com/en-us/microsoft-365/word), [LibreOffice](https://pt-br.libreoffice.org/baixe-ja/libreoffice-novo/) Writer, and Apple Pages.
 
-The writer uses markup *tagging* conventions to: define the overall structure of the document (such as an article, [book](https://terminalroot.com/tags#books), or letter), to format text throughout a document (such as **bold** and *italics*), and to add citations and cross-references.
+The writer uses markup *tagging* conventions to: define the overall structure of the document (such as an article, [book](https://en.terminalroot.com.br/tags#books), or letter), to format text throughout a document (such as **bold** and *italics*), and to add citations and cross-references.
 
 A **TeX** typesetting system, such as *TeX Live* or *MiKTeX*, is used to produce an output article (electronic publication such as *PDF* or `DVI`) suitable for printing or digital distribution. It is also used for the production of personal letters, articles and books on various subjects.
 
@@ -38,7 +38,7 @@ data-ad-slot="5351066970"></ins>
 
 ## Installation
 
-In [Ubuntu](https://terminalroot.com/tags#ubuntu) install **TeX Live** using APT:
+In [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu) install **TeX Live** using APT:
 {% highlight bash %}
 sudo apt install texlive-latex-base
 {% endhighlight %}
@@ -56,11 +56,11 @@ sudo apt install texstudio
 {% endhighlight %}
 > For more information, visit the address: <https://www.texstudio.org/>.
 
-On [Windows](https://terminalroot.com/tags#windows):
+On [Windows](https://en.terminalroot.com.br/tags#windows):
 - Download and install **MiKTeX** ([miktex.org](https://miktex.org/)) or **TeX Live** ([tug.org/texlive](https://www.tug.org/texlive/)).
 - Or **TeXstudio** ([texstudio.org](https://www.texstudio.org/)) or **Overleaf** (online version).
 
-You can also use [WinGet](https://winget.run/pkg/TeXstudio/TeXstudio) in [PowerShell](https://terminalroot.com/tags#powershell):
+You can also use [WinGet](https://winget.run/pkg/TeXstudio/TeXstudio) in [PowerShell](https://en.terminalroot.com.br/tags#powershell):
 {% highlight powershell %}
 winget install -e --id TeXstudio.TeXstudio
 {% endhighlight %}

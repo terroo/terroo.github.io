@@ -23,7 +23,7 @@ Indentation is not a requirement of most programming languages, where it is used
 
 It is used to better visualize the link between control flow constructs, such as conditions or loops, and the code contained inside and outside them.
 
-However, some languages ​​(like [Python](https://terminalroot.com/tags#python) and [occam](https://en.wikipedia.org/wiki/Occam_(programming_language)) ) use indentation to determine structure instead of using curly braces or keywords; this is called the off-side rule, in these languages, indentation is significant (and mandatory) for the compiler or interpreter; it's more than just a matter of style.
+However, some languages ​​(like [Python](https://en.terminalroot.com.br/tags#python) and [occam](https://en.wikipedia.org/wiki/Occam_(programming_language)) ) use indentation to determine structure instead of using curly braces or keywords; this is called the off-side rule, in these languages, indentation is significant (and mandatory) for the compiler or interpreter; it's more than just a matter of style.
 
 ---
 
@@ -32,7 +32,7 @@ Below we will see standards established by some organizations that develop softw
 
 ---
 
-### Style [BSD](https://terminalroot.com/tags#bsd)
+### Style [BSD](https://en.terminalroot.com.br/tags#bsd)
 This style is also known as **Allman** (Eric Allman, creator of sendmail)
 > Notation uses the beginning of the braces after the main instruction and aligned to the beginning of it.
 {% highlight c %}
@@ -56,8 +56,8 @@ data-ad-slot="5351066970"></ins>
 
 ---
 
-### Style [K&R](https://terminalroot.com/tags#linguagemc)
-K&R are the initials of the surnames of **K**erningan and **R**itchie, the creators of the languages ​​[AWK](https://terminalroot.com/tags#awk) and [C](https: //terminalroot.com/tags#linguagemc), respectively. Both wrote the best-selling programming book in history: [The C Programming Language](https://en.wikipedia.org/wiki/The_C_Programming_Language) .
+### Style [K&R](https://en.terminalroot.com.br/tags#linguagemc)
+K&R are the initials of the surnames of **K**erningan and **R**itchie, the creators of the languages ​​[AWK](https://en.terminalroot.com.br/tags#awk) and [C](https: //terminalroot.com/tags#linguagemc), respectively. Both wrote the best-selling programming book in history: [The C Programming Language](https://en.wikipedia.org/wiki/The_C_Programming_Language) .
 > Notation uses the beginning of braces on the same line after the main statement.
 {% highlight c %}
 while (x == y) {
@@ -66,12 +66,12 @@ while (x == y) {
 }
 {% endhighlight %}
 
-This pattern can be found, for example, in Kernel [Linux](https://terminalroot.com/tags#linux).
+This pattern can be found, for example, in Kernel [Linux](https://en.terminalroot.com.br/tags#linux).
 
 ---
 
-### Style [GNU](https://terminalroot.com/tags#gnu)
-**GNU** is an organization that develops [Open Source](https://terminalroot.com/tags#opensource) software with licenses that allow you to change the code and redistribute([Free Software](https://terminalroot.com/tags#freesoftware)) . It was started by programmer [Richard Stallman](https://stallman.org/).
+### Style [GNU](https://en.terminalroot.com.br/tags#gnu)
+**GNU** is an organization that develops [Open Source](https://en.terminalroot.com.br/tags#opensource) software with licenses that allow you to change the code and redistribute([Free Software](https://en.terminalroot.com.br/tags#freesoftware)) . It was started by programmer [Richard Stallman](https://stallman.org/).
 > Notation uses the beginning of the braces after the main instruction and misaligned at the beginning of it, with a difference of one *space*.
 {% highlight c %}
 while (x == y)
@@ -84,7 +84,7 @@ while (x == y)
 ---
 
 ### Style [Whitesmiths](https://en.wikipedia.org/wiki/Whitesmiths)
-Whitesmiths was the first commercial compiler for the C language. This notation was found in the first version of [Windows](https://terminalroot.com/tags#windows) .
+Whitesmiths was the first commercial compiler for the C language. This notation was found in the first version of [Windows](https://en.terminalroot.com.br/tags#windows) .
 > Similar to GNU, but with 2 *spaces* instead of one .
 {% highlight c %}
 while (x == y)
@@ -96,7 +96,7 @@ while (x == y)
 
 ---
 
-### Style [Haskell](https://terminalroot.com/tags#haskell)
+### Style [Haskell](https://en.terminalroot.com.br/tags#haskell)
 **Haskell** is a statically typed and functional programming language.
 > The notation is a mixture of the GNU style with the semicolon also aligned with the braces.
 {% highlight c %}
@@ -132,7 +132,7 @@ while (x == y) {
 
 ---
 
-### Style [Lisp](https://terminalroot.com/tags#lisp)
+### Style [Lisp](https://en.terminalroot.com.br/tags#lisp)
 **Lisp** is a programming language and also a family of programming languages that obey the standard created by the first Lisp.
 > Similar to Pico, however, with leading spaces before the opening brace pair.
 {% highlight c %}

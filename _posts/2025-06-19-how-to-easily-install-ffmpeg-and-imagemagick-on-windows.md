@@ -11,17 +11,17 @@ tags:
 
 ---  
 
-Having various utilities via the [command line](https://terminalroot.com/tags#comandos) is useful for daily *workflow*.  
+Having various utilities via the [command line](https://en.terminalroot.com.br/tags#comandos) is useful for daily *workflow*.  
 
-[Command-line](https://terminalroot.com/tags#comandos) applications are fast and easy to access.  
+[Command-line](https://en.terminalroot.com.br/tags#comandos) applications are fast and easy to access.  
 
-Two important utilities to have on your system are [FFmpeg](https://terminalroot.com/2021/09/15-exemplos-de-uso-diferente-do-ffmpeg.html) and [ImageMagick](https://terminalroot.com/2023/08/como-editar-imagens-com-cpp-e-imagemagick.html).  
+Two important utilities to have on your system are [FFmpeg](https://en.terminalroot.com.br/2021/09/15-exemplos-de-uso-diferente-do-ffmpeg.html) and [ImageMagick](https://en.terminalroot.com.br/2023/08/como-editar-imagens-com-cpp-e-imagemagick.html).  
 
-**FFmpeg** is a video editor that allows you to: Convert formats, extract frames, trim videos, and much more. For more details, [check here](https://terminalroot.com/2025/06/como-utilizar-o-ffmpeg-com-cpp-windows-e-gnu.html) and [also here]().  
+**FFmpeg** is a video editor that allows you to: Convert formats, extract frames, trim videos, and much more. For more details, [check here](https://en.terminalroot.com.br/2025/06/como-utilizar-o-ffmpeg-com-cpp-windows-e-gnu.html) and [also here]().  
 
-**ImageMagick** is an image editor that lets you: Convert formats, resize images, crop images, and much more. For more details, [check here](https://terminalroot.com/2015/03/tratamento-de-imagens-com-imagemagick.html).  
+**ImageMagick** is an image editor that lets you: Convert formats, resize images, crop images, and much more. For more details, [check here](https://en.terminalroot.com.br/2015/03/tratamento-de-imagens-com-imagemagick.html).  
 
-To install them, simply use `WinGet` (if you don’t have it installed, get it from the [Microsoft Store](https://learn.microsoft.com/pt-br/windows/msix/app-installer/install-update-app-installer)) via [PowerShell](https://terminalroot.com/2025/05/personalize-seu-powershell-like-a-pro.html). Run the following commands:  
+To install them, simply use `WinGet` (if you don’t have it installed, get it from the [Microsoft Store](https://learn.microsoft.com/pt-br/windows/msix/app-installer/install-update-app-installer)) via [PowerShell](https://en.terminalroot.com.br/2025/05/personalize-seu-powershell-like-a-pro.html). Run the following commands:  
 
 + To install [FFmpeg](https://winstall.app/apps/Gyan.FFmpeg):  
 
@@ -29,7 +29,7 @@ To install them, simply use `WinGet` (if you don’t have it installed, get it f
 winget install --id=Gyan.FFmpeg -e  
 {% endhighlight %}  
 
-After installation, close and reopen the [terminal](https://terminalroot.com/2023/04/melhore-seu-desempenho-utilizando-o-windows-terminal.html) and test it by converting, for example, a `.mp4` video to `.wmv`:  
+After installation, close and reopen the [terminal](https://en.terminalroot.com.br/2023/04/melhore-seu-desempenho-utilizando-o-windows-terminal.html) and test it by converting, for example, a `.mp4` video to `.wmv`:  
 {% highlight powershell %}
 ffmpeg -i video.mp4 output.wmv  
 {% endhighlight %}  
@@ -39,11 +39,11 @@ ffmpeg -i video.mp4 output.wmv
 winget install --id=ImageMagick.ImageMagick -e  
 {% endhighlight %}
 
-After installation, close and reopen the [terminal](https://terminalroot.com/2023/04/melhore-seu-desempenho-utilizando-o-windows-terminal.html) and test it by converting, for example, a `.png` image to `.jpg`:  
+After installation, close and reopen the [terminal](https://en.terminalroot.com.br/2023/04/melhore-seu-desempenho-utilizando-o-windows-terminal.html) and test it by converting, for example, a `.png` image to `.jpg`:  
 {% highlight powershell %}
 magick image.png output.jpg  
 {% endhighlight %}  
-> On [Unix](https://terminalroot.com/tags#unix)-like systems, the command `convert` is used, but this command already exists on Windows. Previously, `magick convert` was used, but after changes, only the `magick` command is used on Windows. Any tutorial you see using `convert` on Windows should be replaced with just `magick`, which is equivalent to `& 'C:\Program Files\ImageMagick-7.1.1-Q16-HDRI\magick.exe'`.  
+> On [Unix](https://en.terminalroot.com.br/tags#unix)-like systems, the command `convert` is used, but this command already exists on Windows. Previously, `magick convert` was used, but after changes, only the `magick` command is used on Windows. Any tutorial you see using `convert` on Windows should be replaced with just `magick`, which is equivalent to `& 'C:\Program Files\ImageMagick-7.1.1-Q16-HDRI\magick.exe'`.  
 
 
 <!-- SQUARE - GAMES ROOT -->
@@ -69,16 +69,16 @@ winget install --id=Apache.NetBeans -e
 {% highlight powershell %}
 winget install --id=Oracle.MySQL -e  
 {% endhighlight %}  
-> **NOTE**: MySQL requires some configuration, which you can find [here](https://terminalroot.com/2023/05/como-instalar-o-apache-php-8-e-mysql-no-windows.html#mysql). The method described [here](https://terminalroot.com/2023/05/como-instalar-o-apache-php-8-e-mysql-no-windows.html#mysql) is more interesting.  
+> **NOTE**: MySQL requires some configuration, which you can find [here](https://en.terminalroot.com.br/2023/05/como-instalar-o-apache-php-8-e-mysql-no-windows.html#mysql). The method described [here](https://en.terminalroot.com.br/2023/05/como-instalar-o-apache-php-8-e-mysql-no-windows.html#mysql) is more interesting.  
 
 + [PHP 8.2](https://winstall.app/apps/PHP.PHP.8.2):  
 {% highlight powershell %}
 winget install --id=PHP.PHP.8.2 -e  
 {% endhighlight %}  
-> **NOTE**: PHP requires some configuration to work with [Apache](https://terminalroot.com/2023/05/como-instalar-o-apache-php-8-e-mysql-no-windows.html#1º---instale-o-apache), which you can find [here](https://terminalroot.com/2023/05/como-instalar-o-apache-php-8-e-mysql-no-windows.html#php-8). The method described [here](https://terminalroot.com/2023/05/como-instalar-o-apache-php-8-e-mysql-no-windows.html#php-8) is more interesting.  
+> **NOTE**: PHP requires some configuration to work with [Apache](https://en.terminalroot.com.br/2023/05/como-instalar-o-apache-php-8-e-mysql-no-windows.html#1º---instale-o-apache), which you can find [here](https://en.terminalroot.com.br/2023/05/como-instalar-o-apache-php-8-e-mysql-no-windows.html#php-8). The method described [here](https://en.terminalroot.com.br/2023/05/como-instalar-o-apache-php-8-e-mysql-no-windows.html#php-8) is more interesting.  
 
 + [DuckDB](https://winstall.app/apps/DuckDB.cli) (just run this command):  
-> Learn more about DuckDB [here](https://terminalroot.com/2025/03/conheca-um-duckdb-um-banco-de-dados-moderno.html).  
+> Learn more about DuckDB [here](https://en.terminalroot.com.br/2025/03/conheca-um-duckdb-um-banco-de-dados-moderno.html).  
 
 {% highlight powershell %}
 winget install --id=DuckDB.cli -e  

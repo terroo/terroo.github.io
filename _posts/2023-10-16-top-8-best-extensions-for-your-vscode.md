@@ -13,7 +13,7 @@ tags:
 
 ---
 
-There are several extensions in [VSCode](https://terminalroot.com/tags#vscode) for specific situations, but there are also those that can be used in multiple situations and we can consider them as a general proposal.
+There are several extensions in [VSCode](https://en.terminalroot.com.br/tags#vscode) for specific situations, but there are also those that can be used in multiple situations and we can consider them as a general proposal.
 
 In this article we will learn about 8 extensions for VSCode with a general purpose!
 
@@ -22,7 +22,7 @@ In this article we will learn about 8 extensions for VSCode with a general purpo
 ## 01. [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 ![Prettier](/assets/img/vscode/vscode-exts/01.png)
 
-[Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) is very popular, so it won't surprise anyone that it's on the list. When using Prettier, your code is aligned and formatted. They say it works better with [JS](https://terminalroot.com/tags#javascript) and [JSON](https://terminalroot.com/tags#json).
+[Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) is very popular, so it won't surprise anyone that it's on the list. When using Prettier, your code is aligned and formatted. They say it works better with [JS](https://en.terminalroot.com.br/tags#javascript) and [JSON](https://en.terminalroot.com.br/tags#json).
 > There are some versions for other Editors/IDEs: <https://prettier.io/docs/en/editors.html>
 
 ---
@@ -30,7 +30,7 @@ In this article we will learn about 8 extensions for VSCode with a general purpo
 ## 02. [GitHub Copilot](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot)
 ![GitHub Copilot](/assets/img/vscode/vscode-exts/02.png)
 
-[GitHub Copilot](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot) is an extension that does more specifically what [ChatGPT](https://www.youtube.com/watch ?v=33Z91g0xrtA&ab_channel=TerminalRoot) does! In other words, there's nothing like a *help* from an [AI](https://terminalroot.com/tags/#artificialinteligence) to help us when writing our codes.
+[GitHub Copilot](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot) is an extension that does more specifically what [ChatGPT](https://www.youtube.com/watch ?v=33Z91g0xrtA&ab_channel=TerminalRoot) does! In other words, there's nothing like a *help* from an [AI](https://en.terminalroot.com.br/tags/#artificialinteligence) to help us when writing our codes.
 
 ---
 
@@ -51,7 +51,7 @@ And speaking of *Preview* [GitHub Markdown Preview](https://marketplace.visualst
 ## 05. [Database Client](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-database-client2)
 ![Database Client](/assets/img/vscode/vscode-exts/05.jpg)
 
-And speaking of *embedded*, instead of using [Client SQL](https://terminalroot.com/tags#sql) externally, how about using it inside VSCode? Well, [Database Client](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-database-client2) is one of the most necessary extensions on this list and its use is simple and functional!
+And speaking of *embedded*, instead of using [Client SQL](https://en.terminalroot.com.br/tags#sql) externally, how about using it inside VSCode? Well, [Database Client](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-database-client2) is one of the most necessary extensions on this list and its use is simple and functional!
 
 ---
 
@@ -70,8 +70,8 @@ And to close the *beautified* article, there's nothing like having icons display
 ---
 
 I hope you liked the list and there are still many other cool extensions, especially for specific situations and programming languages, and for that we will bring articles with lists for these situations. See also some extensions and tips below:
-+ [Install this VS Code extension to comment blocks in ASCII](https://terminalroot.com/install-this-vs-code-extension-to-comment-out-ascii-blocks/)
-+ [Install in your Preferred Editor, an Auto-Complete with Artificial Intelligence](https://terminalroot.com/install-in-your-preferred-editor-an-auto-complete-with-artificial-intelligence/)
-+ [How to use VIM together with VS CODE](https://terminalroot.com/how-to-use-vim-together-with-vscode/)
-+ [The 32 Best IDEs/Text Editors for C++](https://terminalroot.com/the-32-best-ides-text-editors-for-cpp/)
++ [Install this VS Code extension to comment blocks in ASCII](https://en.terminalroot.com.br/install-this-vs-code-extension-to-comment-out-ascii-blocks/)
++ [Install in your Preferred Editor, an Auto-Complete with Artificial Intelligence](https://en.terminalroot.com.br/install-in-your-preferred-editor-an-auto-complete-with-artificial-intelligence/)
++ [How to use VIM together with VS CODE](https://en.terminalroot.com.br/how-to-use-vim-together-with-vscode/)
++ [The 32 Best IDEs/Text Editors for C++](https://en.terminalroot.com.br/the-32-best-ides-text-editors-for-cpp/)
 

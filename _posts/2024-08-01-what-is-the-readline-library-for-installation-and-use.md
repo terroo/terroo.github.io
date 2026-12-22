@@ -16,9 +16,9 @@ tags:
 
 The `readline` library is a powerful tool that makes it easier to read and edit user input in command-line programs.
 
-Originally developed for the [GNU Project](https://terminalroot.com/tags#gnu), it offers a number of features that improve the user experience when interacting with terminal applications.
+Originally developed for the [GNU Project](https://en.terminalroot.com.br/tags#gnu), it offers a number of features that improve the user experience when interacting with terminal applications.
 
-`readline` is used in several popular command-line tools, including the [Bash shell](https://terminalroot.com/tags#bash), the [Python REPL](https://terminalroot.com/tags#python) and many others.
+`readline` is used in several popular command-line tools, including the [Bash shell](https://en.terminalroot.com.br/tags#bash), the [Python REPL](https://en.terminalroot.com.br/tags#python) and many others.
 
 ## What is the `readline` library for?
 The main purpose of the `readline` library is to improve the text input experience in terminals. Its features include:
@@ -34,7 +34,7 @@ The main purpose of the `readline` library is to improve the text input experien
 ---
 
 ## Installation
-To install the `readline` library you can **use your operating system's package manager**. Example on [Ubuntu](https://terminalroot.com/tags#ubuntu) using *APT*:
+To install the `readline` library you can **use your operating system's package manager**. Example on [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu) using *APT*:
 
 {% highlight bash %}
 sudo apt install libreadline-dev
@@ -64,7 +64,7 @@ Let's explore some practical examples to illustrate how the `readline` library c
 A basic example of how to use `readline` to read a line of user input.
 > In this example, the `readline` function is used to read a line of user input with the prompt "Type something: ". The input is then printed to the terminal.
 
-**[C Language](https://terminalroot.com/tags#clanguage)**
+**[C Language](https://en.terminalroot.com.br/tags#clanguage)**
 {% highlight c %}
 #include <stdio.h>
 #include <stdlib.h>
@@ -82,7 +82,7 @@ int main() {
 {% endhighlight %}
 > Compile using the `-lreadline` *flag*, e.g. `gcc main.c -lreadline`.
 
-**[C++](https://terminalroot.com/tags#cpp)**
+**[C++](https://en.terminalroot.com.br/tags#cpp)**
 {% highlight cpp %}
 #include <iostream>
 #include <readline/readline.h>
@@ -100,7 +100,7 @@ int main() {
 ### Example 2: Using Command History
 `readline` also allows you to store and reuse previous commands. See a simple example: 
 
-**[C Language](https://terminalroot.com/tags#clanguage)** 
+**[C Language](https://en.terminalroot.com.br/tags#clanguage)** 
 
 {% highlight c %}
 #include <stdio.h>
@@ -128,7 +128,7 @@ int main() {
 }
 {% endhighlight %}
 
-**[C++](https://terminalroot.com/tags#cpp)** 
+**[C++](https://en.terminalroot.com.br/tags#cpp)** 
 {% highlight cpp %}
 #include <iostream>
 #include <readline/readline.h>

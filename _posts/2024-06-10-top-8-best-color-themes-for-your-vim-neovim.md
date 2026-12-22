@@ -15,7 +15,7 @@ tags:
 
 Customizing the development environment is essential for many programmers, and one of the most impactful ways to do this is by choosing a suitable color theme.
 
-> A good color theme not only makes code more readable, but can also influence productivity and visual comfort during long coding sessions. If you are a user of [Vim](https://terminalroot.com.br/tags#vim) or [Neovim](https://terminalroot.com/tags#neovim), you know that there is a wide range of themes available, each with its own unique style and characteristics.
+> A good color theme not only makes code more readable, but can also influence productivity and visual comfort during long coding sessions. If you are a user of [Vim](https://terminalroot.com.br/tags#vim) or [Neovim](https://en.terminalroot.com.br/tags#neovim), you know that there is a wide range of themes available, each with its own unique style and characteristics.
 
 In this post, we present the **8 best color themes for your Vim/Neovim**, selected for their popularity, aesthetics and usability. From minimalist and serene themes to vibrant and modern options, here you will find a variety of choices that can transform the look of your editor and improve your experience.
 
@@ -84,5 +84,5 @@ The GitHub theme for Neovim brings the familiarity and aesthetics of GitHub to y
 ---
 
 See too:
-+ [Discover 17 Plugins for your Neovim and improve productivity](https://terminalroot.com/discover-17-plugins-for-your-neovim-and-improve-productivity/)
++ [Discover 17 Plugins for your Neovim and improve productivity](https://en.terminalroot.com.br/discover-17-plugins-for-your-neovim-and-improve-productivity/)
 + [Post image](https://github.com/xero/dotfiles)

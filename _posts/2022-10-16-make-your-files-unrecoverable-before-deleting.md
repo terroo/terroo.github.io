@@ -13,9 +13,9 @@ tags:
 
 ---
 
-**shred** is a [command](https://terminalroot.com/tags#commands) in [operating systems](https://terminalroot.com/how-to-check-which-operating-system-with-cpp/) of type [Unix](https://terminalroot.com/tags#unix) in Portuguese means: *shredding*. It is used to <u>securely delete files and devices</u>, making them extremely difficult to recover, even with specialized hardware and technology; It is part of [GNU](https://terminalroot.com/tags#gnu) Core Utilities .
+**shred** is a [command](https://en.terminalroot.com.br/tags#commands) in [operating systems](https://en.terminalroot.com.br/how-to-check-which-operating-system-with-cpp/) of type [Unix](https://en.terminalroot.com.br/tags#unix) in Portuguese means: *shredding*. It is used to <u>securely delete files and devices</u>, making them extremely difficult to recover, even with specialized hardware and technology; It is part of [GNU](https://en.terminalroot.com.br/tags#gnu) Core Utilities .
 
-The process of delete a file from storage using the command [rm](https://terminalroot.com/examples-of-functions-fread-fwrite-remove-and-others-in-c/) usually erases only the file system entry of the file, keeping the contents of the file intact. This often allows commonly available software to recover data from the "*deleted*" file.
+The process of delete a file from storage using the command [rm](https://en.terminalroot.com.br/examples-of-functions-fread-fwrite-remove-and-others-in-c/) usually erases only the file system entry of the file, keeping the contents of the file intact. This often allows commonly available software to recover data from the "*deleted*" file.
 
 If the file data is stored on magnetic media, such as an HDD , even if the file is overwritten, residual magnetic fields may allow [data recovery](https://extundelete.sourceforge.net/) using hardware equipment skilled .
 
@@ -24,17 +24,17 @@ To avoid this, shredding replaces the contents of a file multiple times, using p
 ---
 
 # How to install `shred`?
-If you have a [GNU/Linux](https://terminalroot.com/tags#linux) system, you probably already have `shred` installed on your system. In many cases [BSD](https://terminalroot.com/tags#bsd) and similar systems, such as [macOS](https://terminalroot.com/tags#macos) there is also a great chance to have already installed.
+If you have a [GNU/Linux](https://en.terminalroot.com.br/tags#linux) system, you probably already have `shred` installed on your system. In many cases [BSD](https://en.terminalroot.com.br/tags#bsd) and similar systems, such as [macOS](https://en.terminalroot.com.br/tags#macos) there is also a great chance to have already installed.
 
-But if you don't have it or if you have another operating system, like [Windows](https://terminalroot.com/tags#windows) for example, you can clone and compile from this address: <https:// www.gnu.org/software/coreutils/> .
+But if you don't have it or if you have another operating system, like [Windows](https://en.terminalroot.com.br/tags#windows) for example, you can clone and compile from this address: <https:// www.gnu.org/software/coreutils/> .
 
-In short `shred` is just a file written in [C](https://terminalroot.com/tags#clanguage): [shred.c](https://github.com/wertarbyte/coreutils/blob/master/src/shred.c) .
+In short `shred` is just a file written in [C](https://en.terminalroot.com.br/tags#clanguage): [shred.c](https://github.com/wertarbyte/coreutils/blob/master/src/shred.c) .
 
 
 ---
 
 # Using
-The basic syntax is similar to several [commands](https://terminalroot.com/tags#commands) which boils down to:
+The basic syntax is similar to several [commands](https://en.terminalroot.com.br/tags#commands) which boils down to:
 {% highlight bash %}
 shred [OPTION]... FILE...
 {% endhighlight %}

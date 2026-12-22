@@ -13,11 +13,11 @@ tags:
 
 ---  
 
-We’ve previously talked about a similar tool called [Xmake](https://terminalroot.com/compile-for-c-cpp-with-lua-based-xmake/). Premake is similar but automates project files for IDEs like Visual Studio and Xcode.  
+We’ve previously talked about a similar tool called [Xmake](https://en.terminalroot.com.br/compile-for-c-cpp-with-lua-based-xmake/). Premake is similar but automates project files for IDEs like Visual Studio and Xcode.  
 
-**Premake** is an open-source [build automation](https://terminalroot.com/tags#opensource) tool that generates project files (such as [Makefiles](https://terminalroot.com/tags#make), [Visual Studio](https://terminalroot.com/how-to-compile-with-msvc-via-command-line/), Xcode, etc.) from scripts written in **Lua**.  
+**Premake** is an open-source [build automation](https://en.terminalroot.com.br/tags#opensource) tool that generates project files (such as [Makefiles](https://en.terminalroot.com.br/tags#make), [Visual Studio](https://en.terminalroot.com.br/how-to-compile-with-msvc-via-command-line/), Xcode, etc.) from scripts written in **Lua**.  
 
-Premake automates project setup for multiple platforms and [IDEs](https://terminalroot.com/the-32-best-ides-text-editors-for-cpp/). It **does not compile** directly but **generates** the appropriate build files for tools like:  
+Premake automates project setup for multiple platforms and [IDEs](https://en.terminalroot.com.br/the-32-best-ides-text-editors-for-cpp/). It **does not compile** directly but **generates** the appropriate build files for tools like:  
 
 * `make` (GNU)  
 * `Visual Studio`  
@@ -26,7 +26,7 @@ Premake automates project setup for multiple platforms and [IDEs](https://termin
 * `Code::Blocks`  
 * `CMake` (indirectly, with wrappers)  
 
-Most useful for cross-platform [C](https://terminalroot.com/tags#clanguage)/[C++](https://terminalroot.com/tags#cpp) projects.  
+Most useful for cross-platform [C](https://en.terminalroot.com.br/tags#clanguage)/[C++](https://en.terminalroot.com.br/tags#cpp) projects.  
 
 Different versions require different configurations in `premakeNUM.lua` files—meaning `premake4.lua` is **not** compatible with `premake5.lua`.  
 
@@ -44,7 +44,7 @@ data-ad-slot="5351066970"></ins>
 ---  
 
 ## Installation  
-On [Windows](https://terminalroot.com/tags#windows), version 5 is available via [WinGet](https://winget.run/pkg/Premake/Premake). Just run:  
+On [Windows](https://en.terminalroot.com.br/tags#windows), version 5 is available via [WinGet](https://winget.run/pkg/Premake/Premake). Just run:  
 
 {% highlight powershell %}
 winget install --id=Premake.Premake.5.Beta -e  

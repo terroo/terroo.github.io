@@ -10,7 +10,7 @@ tags:
 
 ![{{ page.title }}]({{ page.image }} '{{ page.description }}')
 
-I would like to make a very detailed text, but this tool in [Python](https://terminalroot.com/tags#python) is very simple and straight to the point!
+I would like to make a very detailed text, but this tool in [Python](https://en.terminalroot.com.br/tags#python) is very simple and straight to the point!
 
 Just install [pip](https://pypi.org/project/pip/) and with `pip` install the `rembg` package:
 

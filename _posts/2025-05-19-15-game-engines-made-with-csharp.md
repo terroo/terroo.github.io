@@ -13,7 +13,7 @@ tags:
 
 ---
 
-[C#](https://terminalroot.com/tags#csharp) is a popular language in [game development](https://terminalroot.com/tags#gamedev), widely used thanks to [Unity](https://terminalroot.com/top-100-cpp-game-engines#03-unity), but it is not limited to it.
+[C#](https://en.terminalroot.com.br/tags#csharp) is a popular language in [game development](https://en.terminalroot.com.br/tags#gamedev), widely used thanks to [Unity](https://en.terminalroot.com.br/top-100-cpp-game-engines#03-unity), but it is not limited to it.
 
 In this article, I present <b>15 game engines developed with C#</b>, showing various alternatives for those who want to explore new options beyond the most well-known ones, as well as a comparison table, more bindings and engines that have C# as a scripting language.
 
@@ -167,7 +167,7 @@ AR/VR framework in C# and C++. Support for OpenXR, HoloLens, Quest.
 ## Libraries that have *bindings* for C#
 > Or that have CSharp as their scripting language.
 
-### 01. [SFML](https://terminalroot.com/tags#sfml)
+### 01. [SFML](https://en.terminalroot.com.br/tags#sfml)
 [SFML.NET](https://www.sfml-dev.org/download/sfml.net/) is the official SFML binding for the .NET family of languages ​​(C#, VB.NET, C++/CLI, etc.).
 
 It is built on top of the C, CSFML binding, to ensure maximum compatibility between platforms. The SFML.NET API is close to C++ One, but in the .NET style: Naming conventions are different, event handling uses native event support, etc.
@@ -176,7 +176,7 @@ Official address: <https://www.sfml-dev.org/download/sfml.net/>
 
 ---
 
-### 02. [Raylib](https://terminalroot.com/tags#raylib)
+### 02. [Raylib](https://en.terminalroot.com.br/tags#raylib)
 There are several CSharp bindings for Raylib, among them:
 
 + [raylib-cs](https://github.com/raylib-cs/raylib-cs)
@@ -186,28 +186,28 @@ There are several CSharp bindings for Raylib, among them:
 
 ---
 
-### 03. [SDL](https://terminalroot.com/tags#sdl)
-[SDL](https://terminalroot.com/tags#sdl) also has bindings for CSharp, in two versions:
+### 03. [SDL](https://en.terminalroot.com.br/tags#sdl)
+[SDL](https://en.terminalroot.com.br/tags#sdl) also has bindings for CSharp, in two versions:
 
 + For **SDL2.0**: [SDL2-CS](https://github.com/flibitijibibo/SDL2-CS)
 + And for **SDL 3.0**: [SDL3-CS](https://github.com/flibitijibibo/SDL3-CS)
 
 ---
 
-### 04. [Allegro](https://terminalroot.com/tags#allegro)
+### 04. [Allegro](https://en.terminalroot.com.br/tags#allegro)
 [AllegroDotNet](https://github.com/sub-c/AllegroDotNet) is a library for .*NET Standard 2.0* or *.NET 6+* for Allegro 5. Compatible with native AOT (.NET 8).
 
 ---
 
 ### 05. Engines that have CSharp for scripting
-These are engines made with [C++](https://terminalroot.com/tags#cpp), but have CSharp as a scripting language for game development:
+These are engines made with [C++](https://en.terminalroot.com.br/tags#cpp), but have CSharp as a scripting language for game development:
 
 + [UnrealSharp](https://github.com/UnrealSharp/UnrealSharp)
-+ [Unity](https://terminalroot.com/top-100-cpp-game-engines/#03-unity)
++ [Unity](https://en.terminalroot.com.br/top-100-cpp-game-engines/#03-unity)
 + [Godot C#](https://docs.godotengine.org/en/stable/tutorials/scripting/c_sharp/index.html)
 
 ---
 
 ## See also
-### [Top 100 Game Engines C++](https://terminalroot.com/top-100-cpp-game-engines/)
+### [Top 100 Game Engines C++](https://en.terminalroot.com.br/top-100-cpp-game-engines/)
 

@@ -12,7 +12,7 @@ tags:
 
 ---
 
-After the post about [how to create progress bars with C++](https://terminalroot.com/easily-create-progress-bars-in-cpp/), some people asked me if there was a tool for [Python](https://terminalroot.com/tags#python), and of course there are several!
+After the post about [how to create progress bars with C++](https://en.terminalroot.com.br/easily-create-progress-bars-in-cpp/), some people asked me if there was a tool for [Python](https://en.terminalroot.com.br/tags#python), and of course there are several!
 
 The simplest and easiest to use is **tqdm** .
 
@@ -46,7 +46,7 @@ If you have a problem with the installation, try only for your user, for example
 pip install tqdm --user
 {% endhighlight %}
 
-There is also the possibility to install from the development [branch](https://terminalroot.com/tags#git)
+There is also the possibility to install from the development [branch](https://en.terminalroot.com.br/tags#git)
 {% highlight bash %}
 pip install "git+https://github.com/tqdm/tqdm.git@devel#egg=tqdm"
 {% endhighlight %}

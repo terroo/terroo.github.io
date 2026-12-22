@@ -13,12 +13,12 @@ tags:
 
 ---
 
-🔊 In this video I showed step by step the process to create a *kernel* which is the basis for an *Operating System*. The boot was performed on the **physical machine** and we were able to print directly to the **VGA** with a **32-bit** system made with [C++](https://terminalroot.com/tags#cpp) and [GNU Assembler](https://terminalroot.com/tags#assembly).
+🔊 In this video I showed step by step the process to create a *kernel* which is the basis for an *Operating System*. The boot was performed on the **physical machine** and we were able to print directly to the **VGA** with a **32-bit** system made with [C++](https://en.terminalroot.com.br/tags#cpp) and [GNU Assembler](https://en.terminalroot.com.br/tags#assembly).
 
 ---
 
 ## To build on your machine
-Use the package manager to install [GCC](https://terminalroot.com/tags#gcc), [make](https://terminalroot.com/tags#make), [as](https://terminalroot.com/tags#assembly) and [ld](https://terminalroot.com/tags#gnu)
+Use the package manager to install [GCC](https://en.terminalroot.com.br/tags#gcc), [make](https://en.terminalroot.com.br/tags#make), [as](https://en.terminalroot.com.br/tags#assembly) and [ld](https://en.terminalroot.com.br/tags#gnu)
 {% highlight bash %}
 sudo apt install build-essential
 {% endhighlight %}

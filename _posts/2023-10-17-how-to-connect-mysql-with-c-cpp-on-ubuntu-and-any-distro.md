@@ -15,13 +15,13 @@ tags:
 
 ---
 
-In this article we will see how to connect to [MySQL](https://terminalroot.com/tags#mysql) with [C](https://terminalroot.com/tags#clanguage) and [C++](https: //terminalroot.com/tags#cpp) in [Ubuntu](https://terminalroot.com/tags#ubuntu) and also an installation procedure that works for any [GNU] distro(https:// terminalroot.com/tags#gnu)/[Linux](https://terminalroot.com/tags#linux).
+In this article we will see how to connect to [MySQL](https://en.terminalroot.com.br/tags#mysql) with [C](https://en.terminalroot.com.br/tags#clanguage) and [C++](https: //terminalroot.com/tags#cpp) in [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu) and also an installation procedure that works for any [GNU] distro(https:// terminalroot.com/tags#gnu)/[Linux](https://en.terminalroot.com.br/tags#linux).
 
 ---
 
 # Installation
-First of all you need to have [MySQL/MariaDB](https://terminalroot.com/tags#mariadb) installed on your system, we show this in the correct way in the article:
-### [How to install MariaDB/MySQL on Ubuntu 22.10](https://terminalroot.com/how-to-install-mariadb-mysql-on-ubuntu-2210/)
+First of all you need to have [MySQL/MariaDB](https://en.terminalroot.com.br/tags#mariadb) installed on your system, we show this in the correct way in the article:
+### [How to install MariaDB/MySQL on Ubuntu 22.10](https://en.terminalroot.com.br/how-to-install-mariadb-mysql-on-ubuntu-2210/)
 
 You can find other necessary concepts in the article:
 ### [How to Connect to MySQL with C/C++ on Windows](https://terminalroot.com.br/2023/09/como-conectar-ao-mysql-com-c-cpp-no-windows.html)
@@ -221,7 +221,7 @@ sudo mv lib/libmysqlclient.* /usr/lib/x86_64-linux-gnu/
 
 ---
 
-We performed a CRUD, in addition to other tips with C++ using the MySQL Connector C in the [Advanced Modern C++ Course](https://terminalroot.com/cpp). Purchase to get full content!
+We performed a CRUD, in addition to other tips with C++ using the MySQL Connector C in the [Advanced Modern C++ Course](https://en.terminalroot.com.br/cpp). Purchase to get full content!
 
 ---
 

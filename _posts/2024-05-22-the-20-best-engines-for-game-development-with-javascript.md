@@ -13,9 +13,9 @@ tags:
 
 ---
 
-In the world of [game development](https://terminalroot.com/tags#gamedev), choosing the right engine can make all the difference between a successful project and one that never reaches its full potential.
+In the world of [game development](https://en.terminalroot.com.br/tags#gamedev), choosing the right engine can make all the difference between a successful project and one that never reaches its full potential.
 
-With the continued growth of the web as a robust gaming platform, [JavaScript](https://terminalroot.com/tags#javascript) has emerged as a foundational language for game developers.
+With the continued growth of the web as a robust gaming platform, [JavaScript](https://en.terminalroot.com.br/tags#javascript) has emerged as a foundational language for game developers.
 
 > Its versatile capabilities and wide range of available laries and engines make *JavaScript* an attractive choice for both beginners and experienced developers.
 
@@ -25,9 +25,9 @@ This article presents a selection of the **20 best game engines powered by JavaS
 
 Whether you're an indie developer looking for an easy-to-use engine, or a professional in need of a powerful and extensible engine, you'll find valuable options on this list.
 
-Get ready to explore the engines that can turn your ideas into reality, improving your skills and accelerating the [development of your games](https://terminalroot.com/tags#gamedev).
+Get ready to explore the engines that can turn your ideas into reality, improving your skills and accelerating the [development of your games](https://en.terminalroot.com.br/tags#gamedev).
 
-Let's dive into the world of JavaScript game engines and discover the best tools available for [creating stunning games](https://terminalroot.com/tags#gamedev) on the web.
+Let's dive into the world of JavaScript game engines and discover the best tools available for [creating stunning games](https://en.terminalroot.com.br/tags#gamedev) on the web.
 
 ---
 
@@ -47,7 +47,7 @@ Ideal for lightweight games and interactive applications, PixiJS is widely adopt
 # 02. [Phaser](https://phaser.io/)
 ![Phaser](/assets/img/js/js-gamedev/02.jpg)
 
-Phaser is one of the most popular [JavaScript](https://terminalroot.com/tags/#javascript) game engines, offering a rich collection of features for 2D game development.
+Phaser is one of the most popular [JavaScript](https://en.terminalroot.com.br/tags/#javascript) game engines, offering a rich collection of features for 2D game development.
 
 With a vast plugin lary and an active community, Phaser makes it easy to create games with physics, animations, interactivity, and cross-platform support.
 
@@ -87,7 +87,7 @@ With robust documentation and an active community, it is widely used in games, s
 # 06. [GDevelop](http://gdevelop.io/)
 ![GDevelop](/assets/img/js/js-gamedev/06.jpg)
 
-GDevelop is an open source platform, written with [C++](https://terminalroot.com/tags#cpp), which allows you to create 2D and 3D games without the need for programming.
+GDevelop is an open source platform, written with [C++](https://en.terminalroot.com.br/tags#cpp), which allows you to create 2D and 3D games without the need for programming.
 
 Using an intuitive visual interface, GDevelop makes it easy to develop games with predefined events and actions.
 
@@ -109,7 +109,7 @@ Its intuitive and extensible API makes game development fast and efficient, idea
 # 08. [Cocos2D-HTML5](https://www.cocos.com/)
 ![Cocos2D-HTML5](/assets/img/js/js-gamedev/08.jpg)
 
-Cocos2D-HTML5 is the [JavaScript](https://terminalroot.com/tags/#javascript) version of the popular Cocos2D game engine.
+Cocos2D-HTML5 is the [JavaScript](https://en.terminalroot.com.br/tags/#javascript) version of the popular Cocos2D game engine.
 
 Offering a wide range of functionality for 2D games, including physics, animations and resource management, Cocos2D-HTML5 is highly efficient and versatile.
 
@@ -160,7 +160,7 @@ Plank.js is a 2D physics lary based on the popular Box2D engine. Providing accur
 # 13. [Stage.js](https://piqnt.com/stage.js)
 ![Stage.js](/assets/img/js/js-gamedev/13.jpg)
 
-Stage.js is a lightweight [JavaScript](https://terminalroot.com/tags/#javascript) lary for creating animations and 2D games.
+Stage.js is a lightweight [JavaScript](https://en.terminalroot.com.br/tags/#javascript) lary for creating animations and 2D games.
 
 Focused on simplicity and performance, Stage.js allows you to create animated and interactive scenes with ease.
 
@@ -182,7 +182,7 @@ Ideal for beginning developers and quick game projects, Kaboom.js promotes creat
 # 15. [Cannon.js](https://github.com/schteppe/cannon.js)
 ![Cannon.js](/assets/img/js/js-gamedev/15.jpg)
 
-Cannon.js is a 3D physics lary written in [JavaScript](https://terminalroot.com/tags/#javascript), designed to simulate realistic physical interactions in 3D games and applications.
+Cannon.js is a 3D physics lary written in [JavaScript](https://en.terminalroot.com.br/tags/#javascript), designed to simulate realistic physical interactions in 3D games and applications.
 
 With support for collisions, gravity, forces, and other physical interactions, Cannon.js is ideal for developers who want to add advanced physics to their 3D projects.
 
@@ -213,7 +213,7 @@ Ideal for developers who want to create rich, immersive 3D experiences directly 
 ---
 
 # 18. [Ct.js](https://ctjs.rocks/)
-![Ct.js](https://terminalroot.com/assets/img/gamedev/ctjs.jpg)
+![Ct.js](https://en.terminalroot.com.br/assets/img/gamedev/ctjs.jpg)
 
 Ct.js is an accessible and beginner-friendly 2D game engine designed to make it easy to create games quickly and intuitively.
 
@@ -222,14 +222,14 @@ With a simple visual interface and a collection of useful plugins, Ct.js allows 
 Ideal for developers looking for an easy-to-use tool to create 2D games without the need for advanced programming.
 
 We have already published a post about Ct.js, see more details at:
-### [Create 2D Games with Ct.js](https://terminalroot.com/2023/10/crie-jogos-2d-com-ctjs.html)
+### [Create 2D Games with Ct.js](https://en.terminalroot.com.br/2023/10/crie-jogos-2d-com-ctjs.html)
 
 ---
 
 # 19. [BoardGame.IO](https://boardgame.io/)
 ![BoardGame.IO](/assets/img/js/js-gamedev/19.jpg)
 
-BoardGame.IO is a [JavaScript](https://terminalroot.com/tags/#javascript) lary designed to facilitate the development of online board games.
+BoardGame.IO is a [JavaScript](https://en.terminalroot.com.br/tags/#javascript) lary designed to facilitate the development of online board games.
 
 With specific features for state management, player synchronization and board game logic, BoardGame.IO is ideal for developers who want to create multiplayer board games.
 
@@ -240,7 +240,7 @@ Its intuitive and extensible API lets you create complex, interactive board game
 # 20. [Kontra.js](Kontra.js)
 ![KontraJS](/assets/img/js/js-gamedev/20.jpg)
 
-Kontra.js is a lightweight and efficient [JavaScript](https://terminalroot.com/tags/#javascript) lary for creating 2D games.
+Kontra.js is a lightweight and efficient [JavaScript](https://en.terminalroot.com.br/tags/#javascript) lary for creating 2D games.
 
 Focused on simplicity and performance, Kontra.js offers a collection of essential features such as sprites, scenes, animations and basic physics.
 
@@ -250,7 +250,7 @@ Ideal for developers looking for a quick and easy solution for creating 2D games
 
 I hope you liked this list!
 
-If you want to learn [Game Development](https://terminalroot.com/tags#gamedev), I would recommend entering this world with [C++](https://terminalroot.com/tags#cpp), as it is easier to understand how everything works and then move on to [JavaScript](https://terminalroot.com/tags#javascript), if you're not already into that.
+If you want to learn [Game Development](https://en.terminalroot.com.br/tags#gamedev), I would recommend entering this world with [C++](https://en.terminalroot.com.br/tags#cpp), as it is easier to understand how everything works and then move on to [JavaScript](https://en.terminalroot.com.br/tags#javascript), if you're not already into that.
 
 I've already made some games with JavaScript, one of them was [Gentoo Jump Game](https://github.com/terroo/gentoo-jump-game) a few years ago!
 

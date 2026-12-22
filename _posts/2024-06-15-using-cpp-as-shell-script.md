@@ -16,14 +16,14 @@ tags:
 
 ---
 
-A while ago I had created a *script* in [Bash](https://terminalroot.com/tags#bash)([Shell Script](https://terminalroot.com/tags#shellscript)) which cleaned up some things on my system, including:
+A while ago I had created a *script* in [Bash](https://en.terminalroot.com.br/tags#bash)([Shell Script](https://en.terminalroot.com.br/tags#shellscript)) which cleaned up some things on my system, including:
 + The cache of images that were viewed, including thumbnails;
-+ The cache of the browsers I had installed on my machine: [Google Chrome](https://terminalroot.com/tags#chrome), [Firefox](https://terminalroot.com/tags#firefox) and Opera;
++ The cache of the browsers I had installed on my machine: [Google Chrome](https://en.terminalroot.com.br/tags#chrome), [Firefox](https://en.terminalroot.com.br/tags#firefox) and Opera;
 + History with Bash;
 + Recent files;
 + And the trash can!
 
-The script worked normally, I just had to run the `limpeza` command in [terminal](https://terminalroot.com/tags#terminal).
+The script worked normally, I just had to run the `limpeza` command in [terminal](https://en.terminalroot.com.br/tags#terminal).
 
 However, one fine day when I ran this script, I noticed that it took a long time to execute. The reason for this was that in the trash there were several `.iso` files, together I think they were about 5GB in size!
 
@@ -31,11 +31,11 @@ And then I thought asking myself:
 > *— Why did Bash take so long to remove???*
 
 And I think:
-> *— If I wrote this script in [C++](https://terminalroot.com/tags#cpp), would it take so long?!*
+> *— If I wrote this script in [C++](https://en.terminalroot.com.br/tags#cpp), would it take so long?!*
 
-So, I decided to do it and test it! After finishing writing, I deleted about 10GB of `.iso` (I threw it in the trash) and ran the post-compiled code to test with the command [time](https://terminalroot.com/tested-the-performance-of-10-programming-languages/) and compared the result of the same command with that of the Bash script.
+So, I decided to do it and test it! After finishing writing, I deleted about 10GB of `.iso` (I threw it in the trash) and ran the post-compiled code to test with the command [time](https://en.terminalroot.com.br/tested-the-performance-of-10-programming-languages/) and compared the result of the same command with that of the Bash script.
 
-And the difference was BIG! In other words, the same script made in [C++](https://terminalroot.com/tags#cpp) was much faster!
+And the difference was BIG! In other words, the same script made in [C++](https://en.terminalroot.com.br/tags#cpp) was much faster!
 
 Well, it's been a long time, but I decided to post it here, because this "*script*" serves as an exercise for those who are training their C++ codes, it's a good idea to use: **C++ as Shell Script** to improve your skills!
 
@@ -53,7 +53,7 @@ data-ad-slot="5351066970"></ins>
 ---
 
 # Writing the code
-As we are going to compile with [CMake](https://terminalroot.com/tags#cmake), the ideal is to create a folder for the project:
+As we are going to compile with [CMake](https://en.terminalroot.com.br/tags#cmake), the ideal is to create a folder for the project:
 ```bash
 mkdir cleanup
 cd cleanup
@@ -328,11 +328,11 @@ set (CMAKE_CXX_STANDARD 23)
 add_executable(cleanup main.cpp cleanup.cpp)
 ```
 
-Note in `CMakeLists.txt` that we can pass the optional parameter: `-DCHECK_MEM=ON` to use `libasan` which is the library: [Google sanitizers](https://github.com/google/sanitizers/ ), for more information see the video: [10 Flags and Parameters Tips for GNU GCC](https://terminalroot.com/10-flags-and-parameters-tips-for-gnu-gcc/).
+Note in `CMakeLists.txt` that we can pass the optional parameter: `-DCHECK_MEM=ON` to use `libasan` which is the library: [Google sanitizers](https://github.com/google/sanitizers/ ), for more information see the video: [10 Flags and Parameters Tips for GNU GCC](https://en.terminalroot.com.br/10-flags-and-parameters-tips-for-gnu-gcc/).
 
 If you want to download all files click on the button below to download `cleanup.zip`:
 
-<a href="https://terminalroot.com/downloads/cleanup.zip" class="btn btn-danger btn-lg">Download <code>cleanup.zip</code></a>
+<a href="https://en.terminalroot.com.br/downloads/cleanup.zip" class="btn btn-danger btn-lg">Download <code>cleanup.zip</code></a>
 
 So you can use CMake like this (with `libasan`):
 ```bash
@@ -380,6 +380,6 @@ cleanup(){
 
 ---
 
-In the future I intend to show other *scripts* that I made with [C++](https://terminalroot.com/tags#cpp) and then organize them all and put them in a single repository on [GitHub](https://github.com/terroo).
+In the future I intend to show other *scripts* that I made with [C++](https://en.terminalroot.com.br/tags#cpp) and then organize them all and put them in a single repository on [GitHub](https://github.com/terroo).
 
 I hope you enjoyed this mini-adventure! 😎

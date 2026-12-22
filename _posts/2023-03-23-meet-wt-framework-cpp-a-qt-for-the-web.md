@@ -12,9 +12,9 @@ tags:
 
 ![{{ page.title }}]({{ page.image }} '{{ page.description }}')
 
-[Wt Framework](https://www.webtoolkit.eu/) is a toolkit library developed with [Modern C++](https://terminalroot.com/tags#cpp) that replaces the use of [JavaScript]( https://terminalroot.com/tags#javascript) on [Web](https://terminalroot.com/tags#web).
+[Wt Framework](https://www.webtoolkit.eu/) is a toolkit library developed with [Modern C++](https://en.terminalroot.com.br/tags#cpp) that replaces the use of [JavaScript]( https://en.terminalroot.com.br/tags#javascript) on [Web](https://en.terminalroot.com.br/tags#web).
 
-It has native security against [SQL](https://terminalroot.com/tags#sql) Injection, XSS and CSRF attacks. It is available for several platforms and operating systems, such as: [Windows](https://terminalroot.com/tags#windows), [macOS](https://terminalroot.com/tags#macos), [GNU](https://terminalroot.com/tags#gnu)/[Linux](https://terminalroot.com/tags#linux), [Android](https://terminalroot.com. br/tags#android), RaspberyPI, [FreeBSD](https://terminalroot.com/tags#freebsd) and OpenSolaris.
+It has native security against [SQL](https://en.terminalroot.com.br/tags#sql) Injection, XSS and CSRF attacks. It is available for several platforms and operating systems, such as: [Windows](https://en.terminalroot.com.br/tags#windows), [macOS](https://en.terminalroot.com.br/tags#macos), [GNU](https://en.terminalroot.com.br/tags#gnu)/[Linux](https://en.terminalroot.com.br/tags#linux), [Android](https://terminalroot.com. br/tags#android), RaspberyPI, [FreeBSD](https://en.terminalroot.com.br/tags#freebsd) and OpenSolaris.
 
 ---
 
@@ -22,7 +22,7 @@ It has native security against [SQL](https://terminalroot.com/tags#sql) Injectio
 You can install Wt Framework in several ways, using precompiled binaries or compiling source code.
 > [See procedure here](https://redmine.webtoolkit.eu/projects/wt/wiki/Wt_Installation) for all supported operating systems and platforms.
 
-Example for [Ubuntu](https://terminalroot.com/tags#ubuntu)
+Example for [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu)
 
 ---
 

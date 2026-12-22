@@ -12,15 +12,15 @@ tags:
 
 ---
 
-[TypeScript](https://terminalroot.com/tags#typescript) is an [open source](https://terminalroot.com/tags#opensource) programming language developed by **Microsoft** . 
+[TypeScript](https://en.terminalroot.com.br/tags#typescript) is an [open source](https://en.terminalroot.com.br/tags#opensource) programming language developed by **Microsoft** . 
 
 It is a strict syntactical superset of JavaScript and adds optional static typing to the language. 
 
-This tutorial is especially aimed at programmers who already know [JavaScript](https://terminalroot.com/tags#javascript), it will cover the fundamental concepts of [TypeScript](https://terminalroot.com/tags# typescript) and will highlight some of the most important "*gotchas*".
+This tutorial is especially aimed at programmers who already know [JavaScript](https://en.terminalroot.com.br/tags#javascript), it will cover the fundamental concepts of [TypeScript](https://en.terminalroot.com.br/tags# typescript) and will highlight some of the most important "*gotchas*".
 
-TypeScript was developed by Anders Hejlsberg, architect of the [C#] language (https://terminalroot.com/tags#csharp) and creator of the [Delphi] languages (https://www.embarcadero.com/products/delphi ) and [Turbo Pascal](https://terminalroot.com/install-turbo-editor-for-c-cpp-style-turbo-vision/).
+TypeScript was developed by Anders Hejlsberg, architect of the [C#] language (https://en.terminalroot.com.br/tags#csharp) and creator of the [Delphi] languages (https://www.embarcadero.com/products/delphi ) and [Turbo Pascal](https://en.terminalroot.com.br/install-turbo-editor-for-c-cpp-style-turbo-vision/).
 
-**TypeScript** supports definition files that can contain type information from existing *JavaScript* libraries, just as [C++](https://terminalroot.com/tags#cpp) header files can describe the structure of existing object files.
+**TypeScript** supports definition files that can contain type information from existing *JavaScript* libraries, just as [C++](https://en.terminalroot.com.br/tags#cpp) header files can describe the structure of existing object files.
 
 The official address of TypeScript is: <https://www.typescriptlang.org/>.
 
@@ -45,7 +45,7 @@ let firstName = "Camila"
 const theName = "Marcos"
 {% endhighlight %}
 
-But, in [JavaScript](https://terminalroot.com/tags#javascript) this is no problem, examples:
+But, in [JavaScript](https://en.terminalroot.com.br/tags#javascript) this is no problem, examples:
 {% highlight javascript %}
 var name = "Deborah"
 console.log(name)
@@ -68,12 +68,12 @@ However, if you come from other programming languages, you will still have some 
 ---
 
 ## How to Install TypeScript
-To test TypeScript codes, you can write to TypeScript's [Playground](https://www.typescriptlang.org/pt/play). Or install the `tsc` command on your machine using [NPM](https://terminalroot.com/tags#npm), like this:
+To test TypeScript codes, you can write to TypeScript's [Playground](https://www.typescriptlang.org/pt/play). Or install the `tsc` command on your machine using [NPM](https://en.terminalroot.com.br/tags#npm), like this:
 
 {% highlight bash %}
 sudo npm install -g typescript
 {% endhighlight %}
-> On [Windows](https://terminalroot.com/tags#windows) and [macOS](https://terminalroot.com/tags#macos) you do not need `sudo`.
+> On [Windows](https://en.terminalroot.com.br/tags#windows) and [macOS](https://en.terminalroot.com.br/tags#macos) you do not need `sudo`.
 
 Then create a basic code, for example, `main.ts` (`.ts` extension):
 {% highlight typescript %}
@@ -88,7 +88,7 @@ tsc main.ts --outFile index.js // Compiles to a different name
 
 After running this command it will create a file with the same name, but with the extension `.js`: `main.js`.
 
-And run using a *JavaScript runtime*, examples: [Bun](https://terminalroot.com/tags#nodejs), [Node](https://terminalroot.com/tags#nodejs) or [QuickJS](https://github.com/bellard/quickjs):
+And run using a *JavaScript runtime*, examples: [Bun](https://en.terminalroot.com.br/tags#nodejs), [Node](https://en.terminalroot.com.br/tags#nodejs) or [QuickJS](https://github.com/bellard/quickjs):
 {% highlight bash %}
 bun main.js
 node main.js
@@ -103,7 +103,7 @@ npm init -y
 npm install typescript --save-dev
 npx tsc --init
 {% endhighlight %}
-> This is more interesting for your LSP: [How to Configure the LSP for TypeScript in Neovim](https://terminalroot.com/2022/07/como-configurar-o-lsp-para-typescript-no-neovim. html).
+> This is more interesting for your LSP: [How to Configure the LSP for TypeScript in Neovim](https://en.terminalroot.com.br/2022/07/como-configurar-o-lsp-para-typescript-no-neovim. html).
 
 You can modify the `tsconfig.json` file, and leave it like this:
 {% highlight json %}
@@ -147,7 +147,7 @@ let userName: string = "John Doe";
 {% endhighlight %}
 > There is no `float` or `double` it's all `number`! But, there are [other types](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes-func.html#built-in-types) primitives like: `bigint`, `symbol` , `unknown`, ...
 
-In my case, I have [OpenGL](https://terminalroot.com/tags#opengl) installed and it defined types for TypeScript, so the `GLfloat` type is available:
+In my case, I have [OpenGL](https://en.terminalroot.com.br/tags#opengl) installed and it defined types for TypeScript, so the `GLfloat` type is available:
 > My LSP lists all the types for me!
 ![OpenGL TypeScript 1](./glfloat-opengl-ts-1.png) 
 ![OpenGL TypeScript 2](./glfloat-opengl-ts-2.png) 

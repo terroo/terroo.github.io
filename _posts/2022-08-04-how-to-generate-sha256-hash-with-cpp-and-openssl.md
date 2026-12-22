@@ -16,7 +16,7 @@ tags:
 
 [OpenSSL](https://www.openssl.org/) is a software library for applications that protect communications over computer networks from eavesdropping or the need to identify the party at the other end. It is widely used by Internet servers, including most HTTPS sites.
 
-A **Hash** function is any function that can be used to map data of arbitrary size to values of fixed size. Values are often used to index a fixed-size table called a hash table. We talk more about Hash in this video: [What is it and how to generate a HASH ?](https://terminalroot.com/what-is-and-how-to-generate-a-hash/) .
+A **Hash** function is any function that can be used to map data of arbitrary size to values of fixed size. Values are often used to index a fixed-size table called a hash table. We talk more about Hash in this video: [What is it and how to generate a HASH ?](https://en.terminalroot.com.br/what-is-and-how-to-generate-a-hash/) .
 
 **SHA-2** ( Secure Hash Algorithm 2 ) is a set of cryptographic hash functions designed by the United States National Security Agency (NSA) and first published in 2001.
 
@@ -32,8 +32,8 @@ sudo apt install libssl-dev
 
 ---
 
-# Using with [C++](https://terminalroot.com/tags#cpp)
-There are other libraries that can do the same thing, but OpenSSL is the most widely used mainly for code written in [C++](https://terminalroot.com/tags#cpp) and [C](https://terminalroot. com/tags#clanguage).
+# Using with [C++](https://en.terminalroot.com.br/tags#cpp)
+There are other libraries that can do the same thing, but OpenSSL is the most widely used mainly for code written in [C++](https://en.terminalroot.com.br/tags#cpp) and [C](https://terminalroot. com/tags#clanguage).
 
 For this example, we are going to hash the word **Terminal Root** .
 
@@ -83,7 +83,7 @@ That is the encrypted **Terminal Root** word.
 # Checking if the Hash is correct
 Do not use ~~`echo 'Terminal Root' | sha256sum`~~ because `echo` has a `\n`.
 
-Use `printf` if you want to compare by [terminal](https://terminalroot.com/tags#terminal), example:
+Use `printf` if you want to compare by [terminal](https://en.terminalroot.com.br/tags#terminal), example:
 
 {% highlight sh %}
 printf "Terminal Root" | sha256sum

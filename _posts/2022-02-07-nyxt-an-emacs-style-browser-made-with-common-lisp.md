@@ -19,9 +19,9 @@ tags:
 It was written in [Lisp](https://nyxt.atlas.engineer/) and based on [Emacs](https://www.gnu.org/software/emacs/) style commands .
 
 # Installation
-There are several ways to install Nyxt on your system. Despite being officially available for [Linux](https://terminalroot.com/tags#linux), it can also be installed on [macOS](https://terminalroot.com/tags#macos) and [ FreeBSD](https://terminalroot.com/tags#freebsd) .
+There are several ways to install Nyxt on your system. Despite being officially available for [Linux](https://en.terminalroot.com.br/tags#linux), it can also be installed on [macOS](https://en.terminalroot.com.br/tags#macos) and [ FreeBSD](https://en.terminalroot.com.br/tags#freebsd) .
 
-For Linux, the way of installation may depend on your distribution, however, regardless of your [distribution](https://terminalroot.com/tags#distros) there is a way that fits all and does not need any dependency and is the way I recommend, but at the end of this article there are links that you can see how to install in another way.
+For Linux, the way of installation may depend on your distribution, however, regardless of your [distribution](https://en.terminalroot.com.br/tags#distros) there is a way that fits all and does not need any dependency and is the way I recommend, but at the end of this article there are links that you can see how to install in another way.
 
 + First create a local directory named `nyxt` and enter it:
 {% highlight sh %}
@@ -81,7 +81,7 @@ sudo ln -s /opt/nyxt/usr/local/bin/nyxt /usr/local/bin/nyxt
 
 ---
 
-+ Make it possible to access it via [Launcher](https://terminalroot.com/12-best-launchers-for-linux/) or your system's Dashboard and copy the `.desktop ` for Launcher:
++ Make it possible to access it via [Launcher](https://en.terminalroot.com.br/12-best-launchers-for-linux/) or your system's Dashboard and copy the `.desktop ` for Launcher:
 {% highlight sh %}
 find /opt/nyxt/ -name "nyxt.desktop" -exec sudo cp {} /usr/share/applications/ \;
 {% endhighlight %}
@@ -103,7 +103,7 @@ sudo cp $(find /opt/nyxt/ -name "nyxt.png" | grep 256x256) /usr/share/pixmaps/
 ---
 
 Now test by trying to find it and opening it from your Launcher/Dashboard.
-> In my case I use [Rofi](https://terminalroot.com/how-to-install-rofi-in-gentoo-and-create-shortcut-for-it-in-bspwm/):
+> In my case I use [Rofi](https://en.terminalroot.com.br/how-to-install-rofi-in-gentoo-and-create-shortcut-for-it-in-bspwm/):
 [![Nyxt Launcher Rofi](/assets/img/web/nyxt-rofi.jpg)](/assets/img/web/nyxt-rofi.jpg)
 > Click on the image to open in a new tab for a larger view.
 
@@ -125,9 +125,9 @@ data-ad-slot="8549252987"></ins>
 
 # Usage
 As soon as you open Nyxt for the first time, the home page already offers you links to: **Keyboard shortcuts**, **Tutorials** and others, but the basic procedures for navigating are:
-> Remember that in [Emacs](https://terminalroot.com/top-10-best-code-editors-for-linux/) almost everything is combinations with the keys **Ctrl** and **Alt**, where **C** is *Ctrl* and **M** is *Alt* .
+> Remember that in [Emacs](https://en.terminalroot.com.br/top-10-best-code-editors-for-linux/) almost everything is combinations with the keys **Ctrl** and **Alt**, where **C** is *Ctrl* and **M** is *Alt* .
 
-+ `C-l` (Ctrl + L): Open a URL , if you do not enter the protocol, eg `https://terminalroot.com/` it will search by default in [DuckDuckGo](https://duckduckgo.com/?q=https%3A%2F%2Fterminalroot.com%2F&t=h_&ia=web) the name/URL entered.
++ `C-l` (Ctrl + L): Open a URL , if you do not enter the protocol, eg `https://en.terminalroot.com.br/` it will search by default in [DuckDuckGo](https://duckduckgo.com/?q=https%3A%2F%2Fterminalroot.com%2F&t=h_&ia=web) the name/URL entered.
 + `C-r`: Refresh the page (Reload the buffer)
 + `M-l`(Alt + L): Open the URL in a new buffer
 + `C-[, C-]`: Toggle buffer

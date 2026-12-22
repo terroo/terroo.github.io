@@ -14,11 +14,11 @@ tags:
 
 ---
 
-I had created an [application](https://terminalroot.com/automate-sfml-projects-with-propp/) that automatically generates [C++](https://terminalroot.com/tags#cpp) projects with [SFML](https://terminalroot.com/tags#sfml) and compiles them with the programming language I created: [Terlang](https://github.com/terroo/terlang).
+I had created an [application](https://en.terminalroot.com.br/automate-sfml-projects-with-propp/) that automatically generates [C++](https://en.terminalroot.com.br/tags#cpp) projects with [SFML](https://en.terminalroot.com.br/tags#sfml) and compiles them with the programming language I created: [Terlang](https://github.com/terroo/terlang).
 
-For more information about this command, which is called `pro++`, [see this article](https://terminalroot.com/automate-sfml-projects-with-propp/).
+For more information about this command, which is called `pro++`, [see this article](https://en.terminalroot.com.br/automate-sfml-projects-with-propp/).
 
-This article contains the same code, but written in [Rust](https://terminalroot.com/tags#rust). We will see how to *download*, *compile* and *install* them on your system.
+This article contains the same code, but written in [Rust](https://en.terminalroot.com.br/tags#rust). We will see how to *download*, *compile* and *install* them on your system.
 
 ---
 
@@ -27,7 +27,7 @@ This article contains the same code, but written in [Rust](https://terminalroot.
 Just download the `.zip`, compile and install it:
 
 ```bash
-wget https://terminalroot.com/downloads/propp.zip
+wget https://en.terminalroot.com.br/downloads/propp.zip
 unzip propp
 cd propp
 cargo build --release

@@ -16,7 +16,7 @@ tags:
 
 **Wren** is a small, fast, class-based, concurrent scripting language.
 
-Think of [Smalltalk](https://www.gnu.org/software/smalltalk/) in a package the size of [Lua](https://terminalroot.com/tags#lua) with a dash of [Erlang] (https://www.erlang.org/) and wrapped in familiar, modern syntax, so this is Wren!
+Think of [Smalltalk](https://www.gnu.org/software/smalltalk/) in a package the size of [Lua](https://en.terminalroot.com.br/tags#lua) with a dash of [Erlang] (https://www.erlang.org/) and wrapped in familiar, modern syntax, so this is Wren!
 
 ---
 

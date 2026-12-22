@@ -16,9 +16,9 @@ tags:
 Who has never had the (dis)pleasure of reading in some *social media* some "elderly" say: **In my time...**.
 > But in his day, elderly weren't on social media! 😃
 
-So it is! **Orthodox C++** is a way of writing that says "*older was better*"! 😮 , or almost. It's about *ignoring* all the new [C++](https://terminalroot.com/tags#cpp) features and writing it like this: NEANDERTAL!
+So it is! **Orthodox C++** is a way of writing that says "*older was better*"! 😮 , or almost. It's about *ignoring* all the new [C++](https://en.terminalroot.com.br/tags#cpp) features and writing it like this: NEANDERTAL!
 
-C++ as we all know is a *superset* of the [Language C](https://terminalroot.com/tags#clanguage), but that was just in the old days! Because, nowadays, not everything that is from C works in C++.
+C++ as we all know is a *superset* of the [Language C](https://en.terminalroot.com.br/tags#clanguage), but that was just in the old days! Because, nowadays, not everything that is from C works in C++.
 
 But in most cases (99.5% of the time) if you write code in C and use the C++ compiler, it will work fine!
 
@@ -77,7 +77,7 @@ But even so, there is the return of those who didn't go!
 # What is Orthodox C++?
 In other words, orthodox C++, in short, is writing C++ like old C. Or by the very definition of his followers it would be:
 
-> Orthodox C++ (sometimes referred to as **C+**, one + only) is a minimal subset of C++ that improves on C but avoids all the unnecessary stuff of so-called [Modern C++](https://terminalroot.com/how-to-parse-csv-with-modern-cpp/). It's the exact opposite of what modern C++ is supposed to be.
+> Orthodox C++ (sometimes referred to as **C+**, one + only) is a minimal subset of C++ that improves on C but avoids all the unnecessary stuff of so-called [Modern C++](https://en.terminalroot.com.br/how-to-parse-csv-with-modern-cpp/). It's the exact opposite of what modern C++ is supposed to be.
 
 ---
 

@@ -12,9 +12,9 @@ tags:
 
 ---
 
-Generating random passwords is one of the initial exercises for anyone who wants to advance in system security. We have already written an article explaining how you can generate passwords, for more details read the full post: [23 Ways to Generate and Save STRONG PASSWORDS; see command explanations](https://terminalroot.com/18-ways-to-generate-and-store-strong-passwords/).
+Generating random passwords is one of the initial exercises for anyone who wants to advance in system security. We have already written an article explaining how you can generate passwords, for more details read the full post: [23 Ways to Generate and Save STRONG PASSWORDS; see command explanations](https://en.terminalroot.com.br/18-ways-to-generate-and-store-strong-passwords/).
 
-In this article we will learn about the logic of generating passwords with [C++](https://terminalroot.com/tags#cpp). It will be a simple code using only alphanumeric passwords, but you can improve it by adding special characters to make the code even more complete.
+In this article we will learn about the logic of generating passwords with [C++](https://en.terminalroot.com.br/tags#cpp). It will be a simple code using only alphanumeric passwords, but you can improve it by adding special characters to make the code even more complete.
 
 Let's go step by step!
 
@@ -106,7 +106,7 @@ class GenPass {
 
 ---
 
-# Implementing our *Password Generator* with [C++](https://terminalroot.com/tags#cpp)
+# Implementing our *Password Generator* with [C++](https://en.terminalroot.com.br/tags#cpp)
 Let's create a new file `main.cpp` and include our `genpass.hpp`, and call the member function `gen_pass()` with the number of characters we want our password to have, in this example: Generating an alphanumeric password with 8 characters!
 
 {% highlight cpp %}

@@ -15,7 +15,7 @@ tags:
 
 ---
 
-[In the previous post](https://terminalroot.com/use-a-command-for-mysql-with-autocomplete/) we published about a *wrapper* for the *mysql command* for [MySQL or MariaDB](https://terminalroot.com/tags#mariadb) with autocomplete and syntax highlighting.
+[In the previous post](https://en.terminalroot.com.br/use-a-command-for-mysql-with-autocomplete/) we published about a *wrapper* for the *mysql command* for [MySQL or MariaDB](https://en.terminalroot.com.br/tags#mariadb) with autocomplete and syntax highlighting.
 
 Today we are going to get to know a graphical alternative that has a friendly and modern interface, it is **Beekeeper Studio** .
 
@@ -23,11 +23,11 @@ With **Beekeeper Studio** you can easily connect to your database, edit your SQL
 
 It is available for many databases for free, including: MariaDB and MySQL, and others through the paid version.
 
-Also available for [Windows](https://terminalroot.com/tags#windows), [macOS](https://terminalroot.com/tags#macos) and [Linux](https://terminalroot.com/#tagslinux) and made with [Vue.js](https://terminalroot.com/tags#vue) and [TypeScript](https://terminalroot.com/tags#typescript) .
+Also available for [Windows](https://en.terminalroot.com.br/tags#windows), [macOS](https://en.terminalroot.com.br/tags#macos) and [Linux](https://en.terminalroot.com.br/#tagslinux) and made with [Vue.js](https://en.terminalroot.com.br/tags#vue) and [TypeScript](https://en.terminalroot.com.br/tags#typescript) .
 
 # Installation
 To install, just access the [Beekeeper Studio website](https://www.beekeeperstudio.io/), it will recognize your operating system and provide the download link:
-> In my case, it recognized for [Linux](https://terminalroot.com/tags#linux) .
+> In my case, it recognized for [Linux](https://en.terminalroot.com.br/tags#linux) .
 
 Just click on *Download for Linux*
 
@@ -37,7 +37,7 @@ You will be redirected to the download page. You can choose the **Ultimate Editi
 
 ![AppImage Beekeeper Studio](/assets/img/mysql/appimage-beetkeeper.png)
 
-If you prefer, use [GNU Wget](https://terminalroot.com/#tags#commands) via command line:
+If you prefer, use [GNU Wget](https://en.terminalroot.com.br/#tags#commands) via command line:
 
 {% highlight bash %}
 wget https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v3.6.2/Beekeeper-Studio-3.6.2.AppImage

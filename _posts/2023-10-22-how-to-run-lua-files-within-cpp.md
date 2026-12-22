@@ -13,7 +13,7 @@ tags:
 
 ---
 
-In this article we will see the reverse process that we saw in the video: [How to Incorporate C/C++ Functions in Lua](https://terminalroot.com/how-to-embed-c-cpp-functions-in-lua/).
+In this article we will see the reverse process that we saw in the video: [How to Incorporate C/C++ Functions in Lua](https://en.terminalroot.com.br/how-to-embed-c-cpp-functions-in-lua/).
 
 We will see how to run and obtain variable values from Lua code in C++. This concept is widely used in Game Development.
 

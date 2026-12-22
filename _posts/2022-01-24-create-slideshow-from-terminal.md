@@ -14,18 +14,18 @@ tags:
 
 ---
 
-Sometimes having a different presentation makes all the difference . **mdp** is a [markdown](https://terminalroot.com/tags#markdown) presentation tool via [command line](https://terminalroot.com/tags#terminal ).
+Sometimes having a different presentation makes all the difference . **mdp** is a [markdown](https://en.terminalroot.com.br/tags#markdown) presentation tool via [command line](https://en.terminalroot.com.br/tags#terminal ).
 
 ---
 
 # Installation
 First of all make sure you have dependencies such as:
-+ [Git](https://terminalroot.com/tags#git)
-+ [gcc](https://terminalroot.com/tags#gcc)
-+ [GNU Make](https://terminalroot.com/tags#make)
-+ [Ncurses](https://terminalroot.com/ncurses)
++ [Git](https://en.terminalroot.com.br/tags#git)
++ [gcc](https://en.terminalroot.com.br/tags#gcc)
++ [GNU Make](https://en.terminalroot.com.br/tags#make)
++ [Ncurses](https://en.terminalroot.com.br/ncurses)
 
-There are a few ways to install depending on your operating system or [distribution](https://terminalroot.com/tags#distros) [Linux](https://terminalroot.com/tags#linux).
+There are a few ways to install depending on your operating system or [distribution](https://en.terminalroot.com.br/tags#distros) [Linux](https://en.terminalroot.com.br/tags#linux).
 
 However, among all of them I recommend you to compile, which by the way is very fast.
 
@@ -36,7 +36,7 @@ git clone https://github.com/visit1985/mdp
 cd mdp
 {% endhighlight %}
 
-I had tried to compile, but it gave an error and I realized that the problem is in the compilation of the [Ncurses] library (https://terminalroot.com/ncurses), but I managed to reslver .
+I had tried to compile, but it gave an error and I realized that the problem is in the compilation of the [Ncurses] library (https://en.terminalroot.com.br/ncurses), but I managed to reslver .
 
 
 <!-- SQUARE - GAMES ROOT -->
@@ -51,12 +51,12 @@ data-ad-slot="5351066970"></ins>
 
 ---
 
-I didn't send a [PR](https://terminalroot.com/top-5-best-git-clients-for-linux-mac-and-windows/) because it would take a long time for the guy to accept, so before compiling run this command below inside the *mdp/* directory
+I didn't send a [PR](https://en.terminalroot.com.br/top-5-best-git-clients-for-linux-mac-and-windows/) because it would take a long time for the guy to accept, so before compiling run this command below inside the *mdp/* directory
 
 {% highlight sh %}
 sed -i 's/\-l\$(CURSES)/-l$(CURSES) -ltinfow/g' Makefile
 {% endhighlight %}
-> This command will replace the line that compiles only Ncurses of type unicode and also add to [terminfo](https://terminalroot.com/tags#shellscript), remembering that the **w** of the ` -ltinfo` is extremely important, if you remove it even compiles, but there will be [segmentation failure](https://en.wikipedia.org/wiki/Segmentation_fault) .
+> This command will replace the line that compiles only Ncurses of type unicode and also add to [terminfo](https://en.terminalroot.com.br/tags#shellscript), remembering that the **w** of the ` -ltinfo` is extremely important, if you remove it even compiles, but there will be [segmentation failure](https://en.wikipedia.org/wiki/Segmentation_fault) .
 
 And now just compile:
 {% highlight sh %}

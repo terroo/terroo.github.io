@@ -14,11 +14,11 @@ tags:
 
 ---
 
-Unity is a multiplatform [game engine](https://terminalroot.com/games) developed by Unity Technologies.
+Unity is a multiplatform [game engine](https://en.terminalroot.com.br/games) developed by Unity Technologies.
 
 The engine can be used to create three-dimensional (3D) and two-dimensional (2D) games, as well as interactive simulations and other experiences. It is commonly used for game development, but there is activity in other areas.
 
-In this article we will see how to install on [Ubuntu](https://terminalroot.com/tags#ubuntu) **22.04**, however, you can adapt the instructions for any other version or even another distribution.
+In this article we will see how to install on [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu) **22.04**, however, you can adapt the instructions for any other version or even another distribution.
 
 ---
 

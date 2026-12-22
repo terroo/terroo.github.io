@@ -17,12 +17,12 @@ tags:
 
 ---
 
-We have already [published once about flags for GCC/Clang](https://terminalroot.com/10-flags-and-parameters-tips-for-gnu-gcc/) that talks about the fundamental flags for building software, which are:
+We have already [published once about flags for GCC/Clang](https://en.terminalroot.com.br/10-flags-and-parameters-tips-for-gnu-gcc/) that talks about the fundamental flags for building software, which are:
 {% highlight bash %}
 g -Wpedantic -Wall -Werror -Wextra -fsanitize=address
 {% endhighlight %}
 
-However, although they already help a lot, you can still improve your code with [Static Analyzers](https://terminalroot.com/how-to-do-static-analysis-of-c-cpp-with-cppcheck/) and also flags to check conversions and other possible bugs.
+However, although they already help a lot, you can still improve your code with [Static Analyzers](https://en.terminalroot.com.br/how-to-do-static-analysis-of-c-cpp-with-cppcheck/) and also flags to check conversions and other possible bugs.
 
 An ideal compiler for this is [clang++](https://terminalroot.com./tags#clang), as it displays more *warnings* than [g++](https://terminalroot.com./tags#gcc).
 

@@ -15,7 +15,7 @@ tags:
 
 ---
 
-Many times we are developing portable programs with [C++](https://terminalroot.com/tags#cpp) that we need to create a single code that works on different platforms.
+Many times we are developing portable programs with [C++](https://en.terminalroot.com.br/tags#cpp) that we need to create a single code that works on different platforms.
 
 And for that we need to use PRE PROCESSING DIRECTIVES: `#ifdef`, `#if defined()`, ...
 
@@ -27,7 +27,7 @@ In this case there are specific **MACROS** for each operating system, for exampl
 ---
 
 # Checking if it's Linux or Windows
-Below is an example of [C++](https://terminalroot.com/tags#cpp) code that runs on both operating systems and emits a "Hello, World!" depending on the operating system:
+Below is an example of [C++](https://en.terminalroot.com.br/tags#cpp) code that runs on both operating systems and emits a "Hello, World!" depending on the operating system:
 
 {% highlight cpp %}
 #include <iostream>
@@ -86,7 +86,7 @@ data-ad-slot="5351066970"></ins>
 ---
 
 # Checking various operating systems
-You can still detect all operating systems. Below is another example that not only detects Linux and Windows, but also checks if it is: [macOS](https://terminalroot.com/tags#macos), [FreeBSD](https://terminalroot.com/tags#freebsd), [Android](https://terminalroot.com/tags#android):
+You can still detect all operating systems. Below is another example that not only detects Linux and Windows, but also checks if it is: [macOS](https://en.terminalroot.com.br/tags#macos), [FreeBSD](https://en.terminalroot.com.br/tags#freebsd), [Android](https://en.terminalroot.com.br/tags#android):
 
 {% highlight cpp %}
 #include <iostream>
@@ -110,24 +110,24 @@ int main(){
 }
 {% endhighlight %}
 
-You can still check if it is [UNIX](https://terminalroot.com/tags#unix) type (Linux or BSD, macOS NOT): `unix`, `__unix` or `__unix__` .
+You can still check if it is [UNIX](https://en.terminalroot.com.br/tags#unix) type (Linux or BSD, macOS NOT): `unix`, `__unix` or `__unix__` .
 
 For a complete list of all macros for operating systems you can see [here](https://sourceforge.net/p/predef/wiki/OperatingSystems/).
 
 ---
 
-# Using [gcc](https://terminalroot.com/tags#gcc) to detect macro names
+# Using [gcc](https://en.terminalroot.com.br/tags#gcc) to detect macro names
 To have a list of macros you can detect, use `gcc` or `g++`:
 > It may be that `clang` and `clang++` also have these options, but I haven't reinstalled them for testing yet.
 
-+ On [GNU/Linux](https://terminalroot.com/tags#gnu):
++ On [GNU/Linux](https://en.terminalroot.com.br/tags#gnu):
 {% highlight bash %}
 g++ -dM -E - </dev/null
 # Or
 gcc -dM -E - </dev/null
 {% endhighlight %}
 
-+ On [Windows](https://terminalroot.com/tags#windows)
++ On [Windows](https://en.terminalroot.com.br/tags#windows)
 {% highlight bash %}
 g++ -dM -E - <NUL:
 # Or

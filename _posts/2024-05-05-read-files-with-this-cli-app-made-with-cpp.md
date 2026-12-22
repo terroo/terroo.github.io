@@ -13,18 +13,18 @@ tags:
 
 ---
 
-If you want a good alternative to the `less` command of [Unix](https://terminalroot.com/tags#unix)/[GNU](https://terminalroot.com/tags#gnu), **ftxuiFileReader** is a good alternative.
+If you want a good alternative to the `less` command of [Unix](https://en.terminalroot.com.br/tags#unix)/[GNU](https://en.terminalroot.com.br/tags#gnu), **ftxuiFileReader** is a good alternative.
 
-It is a simple software made with [C++](https://terminalroot.com/tags#cpp) and the [FTXUI](https://terminalroot.com/create-graphical-programs-in-terminal-with-ftxui/) library!
+It is a simple software made with [C++](https://en.terminalroot.com.br/tags#cpp) and the [FTXUI](https://en.terminalroot.com.br/create-graphical-programs-in-terminal-with-ftxui/) library!
 
 ---
 
 # Compiling and installing ftxuiFileReader
 To install, of course, you will need the basic dependencies, they are:
-+ [Git](https://terminalroot.com/tags#git)
-+ [G++](https://terminalroot.com/tags#gcc) or [Clang++](https://terminalroot.com/tags#clang)
-+ [GNU Make](https://terminalroot.com/tags#make)
-+ and [CMake](https://terminalroot.com/tags#cmake)
++ [Git](https://en.terminalroot.com.br/tags#git)
++ [G++](https://en.terminalroot.com.br/tags#gcc) or [Clang++](https://en.terminalroot.com.br/tags#clang)
++ [GNU Make](https://en.terminalroot.com.br/tags#make)
++ and [CMake](https://en.terminalroot.com.br/tags#cmake)
 > The FTXUI library is automatically cloned as a dependency when running CMake!
 
 Just clone, compile and run:
@@ -99,9 +99,9 @@ ftx-file-reader main.cpp
 Any questions or improvement tips (getting the default cursor automatically and resetting it when exiting, for example) visit the [official repository](https://github.com/J0sephDavis/ftxuiFileReader).
 
 There is other software made with FTXUI that we have already published here on the blog, you can read them by clicking on the links below:
-+ [Listen to Music on Terminal with Spectrum](https://terminalroot.com/listen-to-music-in-terminal-with-spectrum/)
-+ [View JSON interactively from the terminal](https://terminalroot.com/view-json-interactively-from-the-terminal/)
-+ [Select Colors in Terminal with RGB-TUI](https://terminalroot.com/select-colors-in-terminal-with-rgb-tui/)
-+ [Create Graphical Programs in Terminal with FTXUI](https://terminalroot.com/create-graphical-programs-in-terminal-with-ftxui/)
++ [Listen to Music on Terminal with Spectrum](https://en.terminalroot.com.br/listen-to-music-in-terminal-with-spectrum/)
++ [View JSON interactively from the terminal](https://en.terminalroot.com.br/view-json-interactively-from-the-terminal/)
++ [Select Colors in Terminal with RGB-TUI](https://en.terminalroot.com.br/select-colors-in-terminal-with-rgb-tui/)
++ [Create Graphical Programs in Terminal with FTXUI](https://en.terminalroot.com.br/create-graphical-programs-in-terminal-with-ftxui/)
 
 

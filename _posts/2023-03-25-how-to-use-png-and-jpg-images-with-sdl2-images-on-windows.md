@@ -16,17 +16,17 @@ tags:
 
 # Introduction
 
-The [SDL2](https://terminalroot.com/tags#sdl2), natively, image formats `png` and `jpg/jpeg` are not supported, only ` bmp`.
+The [SDL2](https://en.terminalroot.com.br/tags#sdl2), natively, image formats `png` and `jpg/jpeg` are not supported, only ` bmp`.
 
-However, there is an additional package made available by the SDL2 development team itself that allows you to use PNG and JPG in your [games](https://terminalroot.com/tags#gamedev).
+However, there is an additional package made available by the SDL2 development team itself that allows you to use PNG and JPG in your [games](https://en.terminalroot.com.br/tags#gamedev).
 
-In this article we will see how to use these formats in SDL2 on [Windows](https://terminalroot.com/tags#windows).
+In this article we will see how to use these formats in SDL2 on [Windows](https://en.terminalroot.com.br/tags#windows).
 
 ---
 
 ## Dependencies
-First, first of all, you must have [GCC MinGW](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/) properly installed on your Windows, see the article below to see how to do this:
-### [How to Install GCC/G++ MinGW on Windows](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/)
+First, first of all, you must have [GCC MinGW](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/) properly installed on your Windows, see the article below to see how to do this:
+### [How to Install GCC/G++ MinGW on Windows](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/)
 
 After properly installed on your system and working correctly, download SDL2 [at this link](https://github.com/libsdl-org/SDL/releases/), choose version `SDL2-devel-X.XX.X -mingw.zip`, where `X.XX.X` is the latest version number.
 
@@ -70,7 +70,7 @@ To run our example we will use this PNG image below:
 
 Save it inside your project!
 
-Now copy the code below and paste it inside a `main.cpp` file (Do not use *Notepad* to create it, use a code editor: [VS Code](https://terminalroot.com/tags#vscode), for example).
+Now copy the code below and paste it inside a `main.cpp` file (Do not use *Notepad* to create it, use a code editor: [VS Code](https://en.terminalroot.com.br/tags#vscode), for example).
 > Of course, in the same place as the `SDL2` folder (with the files copied from **SDL2_image**) and the image.
 
 {% highlight cpp %}
@@ -169,9 +169,9 @@ To speed it up and type less when compiling, you can create a file (no extension
 all:
 	g++ .\main.cpp -I .\SDL2\x86_64-w64-mingw32\include\ -L .\SDL2\x86_64-w64-mingw32\lib\ -lmingw32 -lSDL2main -lSDL2
 {% endhighlight %}
-> Remember: A [Makefile](https://terminalroot.com/tags#make) must respect the `tabs` as the code is here, otherwise it won't work.
+> Remember: A [Makefile](https://en.terminalroot.com.br/tags#make) must respect the `tabs` as the code is here, otherwise it won't work.
 
-After saving, still inside your project folder, such as [PowerShell](https://terminalroot.com/tags#powershell) or `CMD`, run the command:
+After saving, still inside your project folder, such as [PowerShell](https://en.terminalroot.com.br/tags#powershell) or `CMD`, run the command:
 > Also remember to have previously renamed the `mingw32-make` file to just `make` in the path: `C:\mingw64\bin\`
 
 {% highlight bash %}
@@ -180,12 +180,12 @@ make
 
 ---
 
-## Using a script [Lua](https://terminalroot.com/tags#lua)
+## Using a script [Lua](https://en.terminalroot.com.br/tags#lua)
 The cool thing about using a `script` from some scripting language, is that you can check if files exist and with that it helps you *debug* which step you forgot.
 
-If you want to use a script: [Python](https://terminalroot.com/tags#python), `Batch`, ... feel free!
+If you want to use a script: [Python](https://en.terminalroot.com.br/tags#python), `Batch`, ... feel free!
 
-In this example I used [Lua](https://terminalroot.com/lua), to find out how to install Lua on Windows see the file: [How to install Lua on Windows 10](https://terminalroot.com.br/2022/07/lua-windows.html)(Article in Portuguese)
+In this example I used [Lua](https://en.terminalroot.com.br/lua), to find out how to install Lua on Windows see the file: [How to install Lua on Windows 10](https://terminalroot.com.br/2022/07/lua-windows.html)(Article in Portuguese)
 
 Create a file named `build.lua` still inside your project and insert the code below:
 {% highlight lua %}
@@ -215,12 +215,12 @@ Any questions comment on the SDL2 video on the channel:  .
 ---
 
 # See too
-+ [How to install CMake on Windows](https://terminalroot.com/how-to-install-cmake-on-windows/)
-+ [How to Transform Your C/C++ Games to the Web with Emscripten (SDL2)](https://terminalroot.com/how-to-transform-your-games-into-c-cpp-for-the-web-with-emscripten-sdl2/)
-+ [How to install Lua on Windows 10](https://terminalroot.com/2022/07/lua-windows.html)
-+ [Lua Definitive Guide](https://terminalroot.com/definitive-guide-to-lua-for-beginners/)
-+ [Create Games for Windows, Linux and Web with Raylib C/C++](https://terminalroot.com/create-games-for-windows-linux-and-web-with-raylib-c-cpp/)
-+ [Learn to Create Games with Allegro C/C++ on Windows and Linux](https://terminalroot.com/learn-to-create-games-with-allegro-c-cpp-on-windows-and-linux/)
-+ [Learn to Create Games with C++ and SFML](https://terminalroot.com/how-to-make-flappy-bird-with-cpp/)
-+ [SDL2 Video for Beginners](https://terminalroot.com/how-to-transform-your-games-into-c-cpp-for-the-web-with-emscripten-sdl2/)(Portuguese)
++ [How to install CMake on Windows](https://en.terminalroot.com.br/how-to-install-cmake-on-windows/)
++ [How to Transform Your C/C++ Games to the Web with Emscripten (SDL2)](https://en.terminalroot.com.br/how-to-transform-your-games-into-c-cpp-for-the-web-with-emscripten-sdl2/)
++ [How to install Lua on Windows 10](https://en.terminalroot.com.br/2022/07/lua-windows.html)
++ [Lua Definitive Guide](https://en.terminalroot.com.br/definitive-guide-to-lua-for-beginners/)
++ [Create Games for Windows, Linux and Web with Raylib C/C++](https://en.terminalroot.com.br/create-games-for-windows-linux-and-web-with-raylib-c-cpp/)
++ [Learn to Create Games with Allegro C/C++ on Windows and Linux](https://en.terminalroot.com.br/learn-to-create-games-with-allegro-c-cpp-on-windows-and-linux/)
++ [Learn to Create Games with C++ and SFML](https://en.terminalroot.com.br/how-to-make-flappy-bird-with-cpp/)
++ [SDL2 Video for Beginners](https://en.terminalroot.com.br/how-to-transform-your-games-into-c-cpp-for-the-web-with-emscripten-sdl2/)(Portuguese)
 

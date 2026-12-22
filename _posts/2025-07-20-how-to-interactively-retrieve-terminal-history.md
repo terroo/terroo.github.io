@@ -36,15 +36,15 @@ data-ad-slot="5351066970"></ins>
 ### 🪟 Windows
 + [Fonts](https://github.com/terroo/fonts)
 + [Git](https://terminalroot.com.br/2023/03/como-instalar-git-e-git-bash-no-windows.html)
-+ [GCC](https://terminalroot.com/how-to-install-the-new-version-of-gcc-mingw-on-windows/) or [Clang](https://terminalroot.com/how-to-install-the-new-version-of-clang-llvm-on-windows/)
-+ [PDCurses](https://terminalroot.com/how-to-install-pdcurses-ncurses-on-windows/)
++ [GCC](https://en.terminalroot.com.br/how-to-install-the-new-version-of-gcc-mingw-on-windows/) or [Clang](https://en.terminalroot.com.br/how-to-install-the-new-version-of-clang-llvm-on-windows/)
++ [PDCurses](https://en.terminalroot.com.br/how-to-install-pdcurses-ncurses-on-windows/)
 
 ### 🐂 GNU/Linux
 + [Fonts](https://github.com/terroo/fonts)
-+ [Git](https://terminalroot.com/tags#git)
-+ [GCC](https://terminalroot.com/tags#gcc) or [Clang](https://terminalroot.com/tags#clang)
++ [Git](https://en.terminalroot.com.br/tags#git)
++ [GCC](https://en.terminalroot.com.br/tags#gcc) or [Clang](https://en.terminalroot.com.br/tags#clang)
 + [NCurses](https://terminalroot.com.br/ncurses)
-+ [CMake](https://terminalroot.com/tags#cmake)
++ [CMake](https://en.terminalroot.com.br/tags#cmake)
 
 Example using APT:
 {% highlight bash %}
@@ -57,7 +57,7 @@ sudo apt install build-essential cmake libncurses-dev git
 ## 🚧 Build
 
 ### 🪟 Windows
-> [PowerShell](https://terminalroot.com/customize-your-powershell-like-a-pro/)
+> [PowerShell](https://en.terminalroot.com.br/customize-your-powershell-like-a-pro/)
 
 {% highlight powershell %}
 git clone https://github.com/terroo/his

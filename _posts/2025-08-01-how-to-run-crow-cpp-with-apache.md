@@ -19,8 +19,8 @@ tags:
 ## 📦 Dependencies  
 First, of course, you need to have [Crow C++](https://youtu.be/5gyQ5MLhVIs) installed on your system. To do this, install the dependencies:  
 
-### On [Windows](https://terminalroot.com/tags#windows)  
-See here: [How to Install Crow C++ on Windows](https://terminalroot.com/how-to-install-crow-cpp-on-windows/). It’s more interesting to run it without Apache, using Crow’s built-in server by running the binary directly!  
+### On [Windows](https://en.terminalroot.com.br/tags#windows)  
+See here: [How to Install Crow C++ on Windows](https://en.terminalroot.com.br/how-to-install-crow-cpp-on-windows/). It’s more interesting to run it without Apache, using Crow’s built-in server by running the binary directly!  
 
 ### On Ubuntu:  
 {% highlight bash %}

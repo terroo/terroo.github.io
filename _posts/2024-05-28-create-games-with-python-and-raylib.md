@@ -14,11 +14,11 @@ tags:
 
 ---
 
-In the world of [game development](https://terminalroot.com/tags#gamedev), finding the right tools can be a real differentiator in turning your ideas into reality. 
+In the world of [game development](https://en.terminalroot.com.br/tags#gamedev), finding the right tools can be a real differentiator in turning your ideas into reality. 
 
-[Python](https://terminalroot.com/tags#python), with its simple and powerful syntax, is a popular choice among developers of all experience levels. 
+[Python](https://en.terminalroot.com.br/tags#python), with its simple and powerful syntax, is a popular choice among developers of all experience levels. 
 
-When combined with the versatility of [Raylib](https://terminalroot.com/tags#raylib), a lightweight and user-friendly game development library, the potential for creating amazing games becomes even greater. 
+When combined with the versatility of [Raylib](https://en.terminalroot.com.br/tags#raylib), a lightweight and user-friendly game development library, the potential for creating amazing games becomes even greater. 
 
 In this article, we'll explore how **Python and Raylib** can be used together to create engaging games, offering hands-on insight from setting up your development environment to creating your first project. 
 

@@ -14,7 +14,7 @@ tags:
 
 ---  
 
-In the world of task automation, mastering the command line is an essential skill. Whether using traditional **[GNU commands](https://terminalroot.com/tags#gnu)** or navigating the [Windows](https://terminalroot.com/tags#windows) ecosystem with the powerful **[PowerShell](https://terminalroot.com/tags#powershell)**, knowing the right tools can transform your productivity.  
+In the world of task automation, mastering the command line is an essential skill. Whether using traditional **[GNU commands](https://en.terminalroot.com.br/tags#gnu)** or navigating the [Windows](https://en.terminalroot.com.br/tags#windows) ecosystem with the powerful **[PowerShell](https://en.terminalroot.com.br/tags#powershell)**, knowing the right tools can transform your productivity.  
 
 In this post, we’ll compare **50 GNU commands** with their **PowerShell equivalents**.  
 
@@ -853,8 +853,8 @@ Invoke-WebRequest -Uri "https://url.com/file.zip" -OutFile "file.zip"
 {% endhighlight %}
 
 ## 👓 See Also:  
-### 🔗 [7 PowerShell Usage Examples](https://terminalroot.com/7-powershell-usage-examples/)  
-### 🔗 [Discover 7 GNU Tools That Power the Command Line](https://terminalroot.com/meet-7-gnu-tools-that-are-the-power-of-the-command-line/)  
-### 🔗 [10 Tips for GNU GCC Flags and Parameters](https://terminalroot.com/10-flags-and-parameters-tips-for-gnu-gcc/)  
-### 🔗 [Customize Your PowerShell Like a Pro](https://terminalroot.com/customize-your-powershell-like-a-pro/)  
+### 🔗 [7 PowerShell Usage Examples](https://en.terminalroot.com.br/7-powershell-usage-examples/)  
+### 🔗 [Discover 7 GNU Tools That Power the Command Line](https://en.terminalroot.com.br/meet-7-gnu-tools-that-are-the-power-of-the-command-line/)  
+### 🔗 [10 Tips for GNU GCC Flags and Parameters](https://en.terminalroot.com.br/10-flags-and-parameters-tips-for-gnu-gcc/)  
+### 🔗 [Customize Your PowerShell Like a Pro](https://en.terminalroot.com.br/customize-your-powershell-like-a-pro/)  
 

@@ -13,16 +13,16 @@ tags:
 
 ---
 
-There are numerous [CSS](https://terminalroot.com/solar-system-made-with-html-css-and-pure-javascript/) frameworks throughout the world wide web ecosystem.
+There are numerous [CSS](https://en.terminalroot.com.br/solar-system-made-with-html-css-and-pure-javascript/) frameworks throughout the world wide web ecosystem.
 
-But [Ubuntu](https://terminalroot.com/tags#ubuntu) is not far behind. Canonical is the company responsible for this [distribution](https://terminalroot.com/tags#distro) [GNU](https://terminalroot.com/tags#gnu)/[Linux](https: //terminalroot.com/tags#linux) also their framework for you to use the same resources they use on [their website](https://ubuntu.com/).
+But [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu) is not far behind. Canonical is the company responsible for this [distribution](https://en.terminalroot.com.br/tags#distro) [GNU](https://en.terminalroot.com.br/tags#gnu)/[Linux](https: //terminalroot.com/tags#linux) also their framework for you to use the same resources they use on [their website](https://ubuntu.com/).
 
 It's **Vanilla CSS**, a versatile, beautiful and easy-to-use framework.
 
 ---
 
 # Installation
-You can install via [command line](https://terminalroot.com/tags#commands) for interdependent projects and use one of the package managers below:
+You can install via [command line](https://en.terminalroot.com.br/tags#commands) for interdependent projects and use one of the package managers below:
 
 > Via [yarn](https://yarnpkg.com/)
 {% highlight bash %}

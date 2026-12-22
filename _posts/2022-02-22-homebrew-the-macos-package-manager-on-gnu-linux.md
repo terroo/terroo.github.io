@@ -13,17 +13,17 @@ tags:
 
 ---
 
-Homebrew package manager can be used in [Linux](https://terminalroot.com/tags#linux) and [Windows Subsystem for Linux (WSL)](https://terminalroot.com/tags#windows). **Homebrew** was formerly known as **Linuxbrew** when running under [Linux](https://terminalroot.com/tags#linux) or WSL.
+Homebrew package manager can be used in [Linux](https://en.terminalroot.com.br/tags#linux) and [Windows Subsystem for Linux (WSL)](https://en.terminalroot.com.br/tags#windows). **Homebrew** was formerly known as **Linuxbrew** when running under [Linux](https://en.terminalroot.com.br/tags#linux) or WSL.
 
 **It can be installed in your home directory, in which case it doesn't use sudo.**
 
-It does not use any libraries provided by your host system, except [glibc](https://www.gnu.org/software/libc/) and [gcc](https://terminalroot.com/2019/12/ gcc-vs-llvm-which-is-the-best-compiler.html) if they are new enough.
+It does not use any libraries provided by your host system, except [glibc](https://www.gnu.org/software/libc/) and [gcc](https://en.terminalroot.com.br/2019/12/ gcc-vs-llvm-which-is-the-best-compiler.html) if they are new enough.
 
 Homebrew can install its own current versions of glibc and gcc for older Linux distributions.
 
 # Installation
 First of all, install the dependencies if you don't have them, examples:
-+ [Debian](https://terminalroot.com/tags#debian), [Ubuntu](https://terminalroot.com/tags#ubuntu), [ Linux Mint](https://terminalroot.com/tags#mint) and derivatives:
++ [Debian](https://en.terminalroot.com.br/tags#debian), [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu), [ Linux Mint](https://en.terminalroot.com.br/tags#mint) and derivatives:
 
 {% highlight bash %}
 sudo apt-get install build-essential procps curl file git
@@ -42,7 +42,7 @@ data-ad-slot="5351066970"></ins>
 
 ---
 
-+ [Fedora](https://terminalroot.com/tags#redhat) and derivatives:
++ [Fedora](https://en.terminalroot.com.br/tags#redhat) and derivatives:
 {% highlight bash %}
 sudo dnf groupinstall 'Development Tools'
 sudo dnf install procps-ng curl file git

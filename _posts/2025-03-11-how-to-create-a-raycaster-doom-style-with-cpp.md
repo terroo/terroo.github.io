@@ -20,7 +20,7 @@ tags:
 
 Ray casting is actually used by the game: **Wolfenstein 3D**. **DOOM**, in fact, uses "*Column-based rendering*" which is a more advanced approach, where the environment is divided into sectors and lines of sight, but the result is very similar to Ray casting, since both are 2D, but DOOM is more considered a pseudo-3D.
 
-In this tutorial we will see the development from scratch with [C++](https://terminalroot.com/tags#cpp) and [SFML](https://terminalroot.com/tags#sfml) step by step of how **Ray casting** works.
+In this tutorial we will see the development from scratch with [C++](https://en.terminalroot.com.br/tags#cpp) and [SFML](https://en.terminalroot.com.br/tags#sfml) step by step of how **Ray casting** works.
 
 ---
 

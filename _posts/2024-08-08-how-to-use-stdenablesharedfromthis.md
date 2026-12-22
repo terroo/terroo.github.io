@@ -13,7 +13,7 @@ tags:
 
 ---
 
-`std::enable_shared_from_this` is a [C++](https://terminalroot.com/tags#cpp) functionality, added since **C++11**, that allows a class to create shared *instances* `shared_ptr` of itself.
+`std::enable_shared_from_this` is a [C++](https://en.terminalroot.com.br/tags#cpp) functionality, added since **C++11**, that allows a class to create shared *instances* `shared_ptr` of itself.
 
 This mechanism is useful when you need to create a `shared_ptr` inside a method of the class itself, especially to avoid duplication and maintain the correct reference count.
 

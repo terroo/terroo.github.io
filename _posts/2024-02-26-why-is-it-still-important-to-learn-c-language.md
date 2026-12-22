@@ -12,13 +12,13 @@ tags:
 
 ---
 
-The [C language](https://terminalroot.com/tags#c) is a general-purpose programming language created by **Dennis Ritchie** in 1972 at the Bell Telephone laboratory. It was developed to write the [UNIX](https://terminalroot.com/tags#unix) operating system, since then becoming one of the most influential languages in the history of computing.
+The [C language](https://en.terminalroot.com.br/tags#c) is a general-purpose programming language created by **Dennis Ritchie** in 1972 at the Bell Telephone laboratory. It was developed to write the [UNIX](https://en.terminalroot.com.br/tags#unix) operating system, since then becoming one of the most influential languages in the history of computing.
 
-The [C language](https://terminalroot.com/tags#clanguage) is known for its efficiency and portability. It allows programmers to directly access and efficiently manipulate computer memory, making it ideal for operating systems and applications that require high performance.
+The [C language](https://en.terminalroot.com.br/tags#clanguage) is known for its efficiency and portability. It allows programmers to directly access and efficiently manipulate computer memory, making it ideal for operating systems and applications that require high performance.
 
 > Additionally, C is a mid-level language, which means it offers a good balance between high-level features (like data abstraction) and low-level features (like direct memory manipulation).
 
-Over the years, the C language has influenced many other programming languages, such as [C++](https://terminalroot.com/tags#cpp), [C#](https://terminalroot.com/tags#csharp), Objective-C and many others. It remains a popular and widely used language in embedded systems, system software development, and high-performance applications.
+Over the years, the C language has influenced many other programming languages, such as [C++](https://en.terminalroot.com.br/tags#cpp), [C#](https://en.terminalroot.com.br/tags#csharp), Objective-C and many others. It remains a popular and widely used language in embedded systems, system software development, and high-performance applications.
 
 It is still widely used today for several reasons, and is still highly demanded in the job market.
 
@@ -42,7 +42,7 @@ Programs written in C are highly portable, meaning they can be compiled and run 
 ---
 
 # Learning Other Languages:
-The C language is often recommended as a starting language for those who want to learn to program, as many concepts learned in C are transferable to other languages, such as [C++](https://terminalroot.com/tags#cpp), [Java](https://terminalroot.com/tags#java), [C#](https://terminalroot.com/tags#csharp) and others.
+The C language is often recommended as a starting language for those who want to learn to program, as many concepts learned in C are transferable to other languages, such as [C++](https://en.terminalroot.com.br/tags#cpp), [Java](https://en.terminalroot.com.br/tags#java), [C#](https://en.terminalroot.com.br/tags#csharp) and others.
 
 ---
 

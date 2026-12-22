@@ -17,11 +17,11 @@ tags:
 
 ---
 
-For a while now, I've been doing a lot of things with [SFML](https://terminalroot.com/tags#sfml) such as tests for the [game](https://terminalroot.com/tags#gamedev) that I'm developing, as well as animations, tests, ... and other things.
+For a while now, I've been doing a lot of things with [SFML](https://en.terminalroot.com.br/tags#sfml) such as tests for the [game](https://en.terminalroot.com.br/tags#gamedev) that I'm developing, as well as animations, tests, ... and other things.
 
-And tired of creating projects from scratch, I created a [command](https://terminalroot.com/tags#commands) that automates the creation of [SFML](https://terminalroot.com/tags#sfml) and [C++](https://terminalroot.com/tags#cpp) projects.
+And tired of creating projects from scratch, I created a [command](https://en.terminalroot.com.br/tags#commands) that automates the creation of [SFML](https://en.terminalroot.com.br/tags#sfml) and [C++](https://en.terminalroot.com.br/tags#cpp) projects.
 
-This is a basic code that for now only works for SFML, but in the future I intend to expand it to several types of libraries, examples: [Raylib](https://terminalroot.com/tags#raylib), [OpenGL](https://terminalroot.com/tags#opengl)(with **GLFW**), [Dear ImGui](https://terminalroot.com/tags#imgui)(with *OpenGL* with *GLFW*), [SDL](https://terminalroot.com/tags#sdl)(`2` and `3`), [SFML3](https://www.reddit.com/r/sfml/comments/1hjhs2n/sfml_300_released/) and others.
+This is a basic code that for now only works for SFML, but in the future I intend to expand it to several types of libraries, examples: [Raylib](https://en.terminalroot.com.br/tags#raylib), [OpenGL](https://en.terminalroot.com.br/tags#opengl)(with **GLFW**), [Dear ImGui](https://en.terminalroot.com.br/tags#imgui)(with *OpenGL* with *GLFW*), [SDL](https://en.terminalroot.com.br/tags#sdl)(`2` and `3`), [SFML3](https://www.reddit.com/r/sfml/comments/1hjhs2n/sfml_300_released/) and others.
 
 <!-- SQUARE - GAMES ROOT -->
 <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>

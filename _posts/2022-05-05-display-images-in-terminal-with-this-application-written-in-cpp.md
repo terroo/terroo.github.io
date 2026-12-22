@@ -16,12 +16,12 @@ tags:
 
 If you have an idea in mind of some TUI mode app that needs to display images in the terminal, such as similar ones: [Ranger](https://ranger.github.io/), fetch,... the TerminalImageViewer can be a good alternative.
 
-**TerminalImageViewer** is a small program made with [C++](https://terminalroot.com/tags#cpp) to display images in a (modern) terminal using ANSI RGB codes and unicode block graphics characters.
+**TerminalImageViewer** is a small program made with [C++](https://en.terminalroot.com.br/tags#cpp) to display images in a (modern) terminal using ANSI RGB codes and unicode block graphics characters.
 
 ---
 
 # Installation
-First you will need the following dependencies installed on your system: [Git](https://terminalroot.com/tags#git), [gcc](https://terminalroot.com/tags#gcc), [GNU Make](https://terminalroot.com/tags#make) and [Image Magick](https://imagemagick.org/).
+First you will need the following dependencies installed on your system: [Git](https://en.terminalroot.com.br/tags#git), [gcc](https://en.terminalroot.com.br/tags#gcc), [GNU Make](https://en.terminalroot.com.br/tags#make) and [Image Magick](https://imagemagick.org/).
 
 After that run the commands in order:
 
@@ -32,7 +32,7 @@ make
 sudo make install
 {% endhighlight %}
 
-You can also install via [Brew](https://terminalroot.com/homebrew-the-macos-package-manager-on-gnu-linux/) and [Snap](https://snapcraft.io/):
+You can also install via [Brew](https://en.terminalroot.com.br/homebrew-the-macos-package-manager-on-gnu-linux/) and [Snap](https://snapcraft.io/):
 
 {% highlight sh %}
 brew install tiv
@@ -85,7 +85,7 @@ Example:
 
 ![tiv -w 40](/assets/img/cppdaily/tiv-w40.png)
 
-There is also a version in [Java](https://terminalroot.com/tags#java), but it is outdated and not compiling.
+There is also a version in [Java](https://en.terminalroot.com.br/tags#java), but it is outdated and not compiling.
 
 For more information go to [repository](https://github.com/stefanhaustein/TerminalImageViewer) .
 

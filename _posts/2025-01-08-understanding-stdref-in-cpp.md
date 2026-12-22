@@ -13,14 +13,14 @@ tags:
 
 ---
 
-`std::ref` is a powerful and flexible feature in the [C++](https://terminalroot.com/tags#cpp)([STL](https://terminalroot.com/tags#cppdaily)) standard library, introduced in **C++11**.
+`std::ref` is a powerful and flexible feature in the [C++](https://en.terminalroot.com.br/tags#cpp)([STL](https://en.terminalroot.com.br/tags#cppdaily)) standard library, introduced in **C++11**.
 
 It is used to create objects that act as references, allowing values to be passed by reference in scenarios where the default behavior is to create copies. This feature is especially useful in contexts such as multithreading, STL algorithms, and lambdas.
 
 ---
 
 ## Why use std::ref?
-In C++, when we pass arguments to functions or higher-order functions (such as [lambdas](https://terminalroot.com/10-examples-of-using-lambda-functions-in-cpp/) or `std::bind`), the values are usually copied. However, in many situations it may be desirable to pass the argument by reference to avoid unnecessary copying or modifying the original variable.
+In C++, when we pass arguments to functions or higher-order functions (such as [lambdas](https://en.terminalroot.com.br/10-examples-of-using-lambda-functions-in-cpp/) or `std::bind`), the values are usually copied. However, in many situations it may be desirable to pass the argument by reference to avoid unnecessary copying or modifying the original variable.
 
 `std::ref` solves this by creating a "wrapped reference" that ensures that the variable is treated as a reference and not a copy.
 
@@ -63,7 +63,7 @@ void increment(int& value){
     }
 {% endhighlight %}
 
-### Example 2: Using `std::ref` with [std::bind](https://terminalroot.com/cppdaily-episode002-stdbind-e-stdplaceholders-10-examples/)
+### Example 2: Using `std::ref` with [std::bind](https://en.terminalroot.com.br/cppdaily-episode002-stdbind-e-stdplaceholders-10-examples/)
 `std::bind` is a higher-order function that allows you to create partially applied functions. By default, it copies the arguments provided. However, we can use `std::ref` to avoid this.
 
 {% highlight cpp %}
@@ -131,6 +131,6 @@ auto b = ref.get();
 
 ---
 
-`std::ref` is a powerful tool for flexibly handling references in [C++](https://terminalroot.com/tags#cpp). It helps to <u>avoid unnecessary copies and is essential in scenarios that require the use of arguments by reference</u>. Understanding its use can significantly improve the efficiency and clarity of your code.
+`std::ref` is a powerful tool for flexibly handling references in [C++](https://en.terminalroot.com.br/tags#cpp). It helps to <u>avoid unnecessary copies and is essential in scenarios that require the use of arguments by reference</u>. Understanding its use can significantly improve the efficiency and clarity of your code.
 
 

@@ -14,9 +14,9 @@ tags:
 
 ---
 
-We already published about generating [cryptographic hash](https://terminalroot.com/what-is-and-how-to-generate-a-hash/) with the function [SHA256](https://terminalroot.com/how-to-generate-sha256-hash-with-cpp-and-openssl/) . So, to better understand this article, I recommend you read, if you haven’t already, the other article:
+We already published about generating [cryptographic hash](https://en.terminalroot.com.br/what-is-and-how-to-generate-a-hash/) with the function [SHA256](https://en.terminalroot.com.br/how-to-generate-sha256-hash-with-cpp-and-openssl/) . So, to better understand this article, I recommend you read, if you haven’t already, the other article:
 
-## [How to Generate SHA256 Hash with C++ and OpenSSL](https://terminalroot.com/how-to-generate-sha256-hash-with-cpp-and-openssl/)
+## [How to Generate SHA256 Hash with C++ and OpenSSL](https://en.terminalroot.com.br/how-to-generate-sha256-hash-with-cpp-and-openssl/)
 
 You will notice many similarities with the previous implementation, the only difference in itself is that the function is different, in this case we will use [MD5](https://en.wikipedia.org/wiki/MD5) .
 

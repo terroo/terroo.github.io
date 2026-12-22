@@ -17,7 +17,7 @@ tags:
 
 **Beef** is an open-source, compiled, high-performance language specifically designed for real-time applications like games, combining performance with productivity.  
 
-• Syntax inspired by [C#](https://terminalroot.com/tags#csharp), with manual memory management from [C](https://terminalroot.com/tags#clanguage) and [C++](https://terminalroot.com/tags#cpp), and modern ergonomics inspired by [Swift](https://terminalroot.com/tags#swift) and [Go](https://terminalroot.com/tags#go).  
+• Syntax inspired by [C#](https://en.terminalroot.com.br/tags#csharp), with manual memory management from [C](https://en.terminalroot.com.br/tags#clanguage) and [C++](https://en.terminalroot.com.br/tags#cpp), and modern ergonomics inspired by [Swift](https://en.terminalroot.com.br/tags#swift) and [Go](https://en.terminalroot.com.br/tags#go).  
 
 + Well-designed project with its own IDE (Windows);  
 + CLI compiler (Linux/macOS);  
@@ -29,11 +29,11 @@ Beef is ideal for those who need rapid development and fine-grained resource con
 + Game and Game Engine Developers (console, desktop, WASM).  
 + Projects requiring efficient debugging, hot-reload, and productivity-focused ergonomics.  
 
-Precompiled binaries are available for [Windows](https://terminalroot.com/tags#windows)—just download and run the `.exe`.  
+Precompiled binaries are available for [Windows](https://en.terminalroot.com.br/tags#windows)—just download and run the `.exe`.  
 
-But on [macOS](https://terminalroot.com/tags#macos) and [GNU/Linux](https://terminalroot.com/tags#gnulinux) distros, you’ll need to compile from source.  
+But on [macOS](https://en.terminalroot.com.br/tags#macos) and [GNU/Linux](https://en.terminalroot.com.br/tags#gnulinux) distros, you’ll need to compile from source.  
 
-Below, we’ll cover the steps to compile and install on [GNU](https://terminalroot.com/tags#gnu)/Linux distros.  
+Below, we’ll cover the steps to compile and install on [GNU](https://en.terminalroot.com.br/tags#gnu)/Linux distros.  
 
 
 <!-- SQUARE - GAMES ROOT -->
@@ -51,14 +51,14 @@ data-ad-slot="5351066970"></ins>
 ## [Dependencies](https://www.beeflang.org/docs/getting-start/building/#building-on-linux-and-macos)  
 First, you’ll need the following tools installed on your system:  
 
-+ [CMake](https://terminalroot.com/tags#cmake) version `3.15` or newer  
-+ [LLVM](https://terminalroot.com/tags#llvm) version `18` or newer  
-+ [Git](https://terminalroot.com/tags#git)  
++ [CMake](https://en.terminalroot.com.br/tags#cmake) version `3.15` or newer  
++ [LLVM](https://en.terminalroot.com.br/tags#llvm) version `18` or newer  
++ [Git](https://en.terminalroot.com.br/tags#git)  
 + [LibFFI](https://github.com/libffi/libffi)  
 + [LibEdit](https://github.com/cdesjardins/libedit)  
-+ [ZLIB](https://terminalroot.com/how-to-use-the-zlib-library-with-cpp/)  
++ [ZLIB](https://en.terminalroot.com.br/how-to-use-the-zlib-library-with-cpp/)  
 + [zstd](https://github.com/facebook/zstd)  
-+ [LibCurl++](https://terminalroot.com/how-to-consume-apis-with-curl-and-cpp-in-the-terminal/)  
++ [LibCurl++](https://en.terminalroot.com.br/how-to-consume-apis-with-curl-and-cpp-in-the-terminal/)  
 + and [LibXML2](https://github.com/GNOME/libxml2)  
 
 Example of dependency installation using `APT`:  
@@ -238,7 +238,7 @@ Run:
 beef -run  
 {% endhighlight %}  
 
-I [tested the performance](https://terminalroot.com/tested-the-performance-of-10-programming-languages/) of a million-loop [for loop](https://www.beeflang.org/docs/language-guide/statements/#for) with this code:  
+I [tested the performance](https://en.terminalroot.com.br/tested-the-performance-of-10-programming-languages/) of a million-loop [for loop](https://www.beeflang.org/docs/language-guide/statements/#for) with this code:  
 {% highlight csharp %}  
 for(int i = 0; i <= 1000000; ++i){  
   Console.Write(scope $"{i}Ok\r");  

@@ -45,7 +45,7 @@ patch [file you want to patch] [the patch]
 {% endhighlight %}
 
 # Practical example
-Suppose you have the following file in [C++](https://terminalroot.com/tags#cpp):
+Suppose you have the following file in [C++](https://en.terminalroot.com.br/tags#cpp):
 
 > `vim hello.cpp`
 {% highlight cpp %}
@@ -73,7 +73,7 @@ int main( int argc , char **argv ){
 }
 {% endhighlight %}
 
-When you run the command [diff](https://terminalroot.com/meet-meld-an-easier-to-view-diff/) with the parameter `-u` you and generate a patch file: `file.patch`:
+When you run the command [diff](https://en.terminalroot.com.br/meet-meld-an-easier-to-view-diff/) with the parameter `-u` you and generate a patch file: `file.patch`:
 
 {% highlight bash %}
 diff -u hello.cpp new_hello.cpp > file.patch
@@ -110,5 +110,5 @@ man patch
 {% endhighlight %}
 
 ### See too
-#### [Command cp with Progress Bar](https://terminalroot.com/command-cp-with-progress-bar/)
+#### [Command cp with Progress Bar](https://en.terminalroot.com.br/command-cp-with-progress-bar/)
 > Just applying a **patch**.

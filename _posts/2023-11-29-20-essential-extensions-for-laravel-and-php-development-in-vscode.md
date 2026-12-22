@@ -14,9 +14,9 @@ tags:
 
 ---
 
-[Visual Studio Code (VSCode)](https://terminalroot.com/tags#vscode) is a powerful tool for developers, and its flexibility is expanded through extensions.
+[Visual Studio Code (VSCode)](https://en.terminalroot.com.br/tags#vscode) is a powerful tool for developers, and its flexibility is expanded through extensions.
 
-If you are a [Laravel](https://terminalroot.com/tags#laravel) developer, there are a number of extensions available that can make your coding experience more efficient and enjoyable.
+If you are a [Laravel](https://en.terminalroot.com.br/tags#laravel) developer, there are a number of extensions available that can make your coding experience more efficient and enjoyable.
 
 Here are 21 essential extensions for Laravel development in VSCode:
 

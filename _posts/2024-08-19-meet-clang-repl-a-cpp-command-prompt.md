@@ -15,13 +15,13 @@ tags:
 
 ---
 
-We have already published about [Cling](https://terminalroot.com/cling-run-c-cpp-as-script/) which has similar features to **Clang REPL**, but Clang [REPL](https://terminalroot.com/what-is-the-readline-library-for-installation-and-use/) is an alternative already available for those who already have [Clang/LLVM](https://terminalroot.com/tags#clang) installed on their own system. If you don't have it installed yet, see the links below:
-+ [How to Install Clang on Windows with a Single Command](https://terminalroot.com/how-to-install-clang-on-windows-with-a-single-command/)
-+ [How to Install Clang Binary on Any GNU/Linux Distro](https://terminalroot.com/how-to-install-binary-clang-on-any-gnu-linux-distro/)
+We have already published about [Cling](https://en.terminalroot.com.br/cling-run-c-cpp-as-script/) which has similar features to **Clang REPL**, but Clang [REPL](https://en.terminalroot.com.br/what-is-the-readline-library-for-installation-and-use/) is an alternative already available for those who already have [Clang/LLVM](https://en.terminalroot.com.br/tags#clang) installed on their own system. If you don't have it installed yet, see the links below:
++ [How to Install Clang on Windows with a Single Command](https://en.terminalroot.com.br/how-to-install-clang-on-windows-with-a-single-command/)
++ [How to Install Clang Binary on Any GNU/Linux Distro](https://en.terminalroot.com.br/how-to-install-binary-clang-on-any-gnu-linux-distro/)
 
-**Clang-Repl** is an interactive [C++](https://terminalroot.com/tags#cpp) interpreter that allows incremental compilation.
+**Clang-Repl** is an interactive [C++](https://en.terminalroot.com.br/tags#cpp) interpreter that allows incremental compilation.
 
-Clang-Repl is suitable for exploratory programming and in places where time to gain insights is important. Clang-Repl is a project inspired by the work of [Cling](https://terminalroot.com/cling-run-c-cpp-as-script/), a [C](https://terminalroot.com/tags#clanguage)/C++ interpreter based on [LLVM](https://terminalroot.com/tags#llvm).
+Clang-Repl is suitable for exploratory programming and in places where time to gain insights is important. Clang-Repl is a project inspired by the work of [Cling](https://en.terminalroot.com.br/cling-run-c-cpp-as-script/), a [C](https://en.terminalroot.com.br/tags#clanguage)/C++ interpreter based on [LLVM](https://en.terminalroot.com.br/tags#llvm).
 
 
 <!-- SQUARE - GAMES ROOT -->
@@ -61,7 +61,7 @@ To exit `clang-repl` just press `%quit`:
 clang-repl> %quit
 {% endhighlight %}
 
-In other words, simple and intuitive! > Remember that `clang-repl` does not interpret [Backspace] and does not use the [readline](https://terminalroot.com/what-is-the-readline-library-for-installation-and-use/) lib to store commands in the history.
+In other words, simple and intuitive! > Remember that `clang-repl` does not interpret [Backspace] and does not use the [readline](https://en.terminalroot.com.br/what-is-the-readline-library-for-installation-and-use/) lib to store commands in the history.
 
 ---
 

@@ -15,13 +15,13 @@ tags:
 
 ---
 
-CGI for the Web is the basis of how everything works in real life. You can enable support for [C++](https://terminalroot.com/tags#cpp) on any operating system.
+CGI for the Web is the basis of how everything works in real life. You can enable support for [C++](https://en.terminalroot.com.br/tags#cpp) on any operating system.
 
-In [Gentoo](https://terminalroot.com/gentoo) it's the same process but with different paths and addition tools, let's see how to do it!
+In [Gentoo](https://en.terminalroot.com.br/gentoo) it's the same process but with different paths and addition tools, let's see how to do it!
 
 ---
 
-# Enabling Apache to interpret binaries created by [C++](https://terminalroot.com/tags#cpp)
+# Enabling Apache to interpret binaries created by [C++](https://en.terminalroot.com.br/tags#cpp)
 First of all. Of course, you need Apache installed:
 {% highlight bash %}
 emerge apache
@@ -47,7 +47,7 @@ Leave it like this:
 AddHandler cgi-script .cgi
 {%endhighlight%}
 
-If you want Apache to also run URLs with the `.cpp` extension (by default it only reads `.html` and for those who have [PHP](https://terminalroot.com/php) installed, it also reads `.php `), add it to the end of the line, like this:
+If you want Apache to also run URLs with the `.cpp` extension (by default it only reads `.html` and for those who have [PHP](https://en.terminalroot.com.br/php) installed, it also reads `.php `), add it to the end of the line, like this:
 {% highlight bash %}
 AddHandler cgi-script .cgi .cpp
 {%endhighlight%}
@@ -166,7 +166,7 @@ It is possible to do absolutely everything: *GET*, *POST*, *Authentication*, *Se
 
 ---
 
-# Watch a video with [C++](https://terminalroot.com/tags#cpp), Vue.js 3 and TailwindCSS running on Apache
+# Watch a video with [C++](https://en.terminalroot.com.br/tags#cpp), Vue.js 3 and TailwindCSS running on Apache
 > The video is in Portuguese, but you can follow the code regardless of your language!
 ## <https://youtu.be/kTySQQT7_Sg>
 

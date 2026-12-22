@@ -14,11 +14,11 @@ tags:
 
 ---
 
-In one of the articles here on the blog we published about [clang-format](https://terminalroot.com/format-your-code-with-clang-format/), today we are going to know another [Clang](https://terminalroot.com/tags#clang)/[LLVM](https://terminalroot.com/tags#llvm) application collection tool: `clang-tidy`.
+In one of the articles here on the blog we published about [clang-format](https://en.terminalroot.com.br/format-your-code-with-clang-format/), today we are going to know another [Clang](https://en.terminalroot.com.br/tags#clang)/[LLVM](https://en.terminalroot.com.br/tags#llvm) application collection tool: `clang-tidy`.
 
-**Clang-Tidy** is a [linter](https://en.wikipedia.org/wiki/Lint_(software)) for [C++](https://terminalroot.com/tags#cpp). Its purpose is to provide an extensible framework for diagnosing and correcting typical programming errors such as style violations, interface misuse, or bugs that can be deduced through static analysis.
+**Clang-Tidy** is a [linter](https://en.wikipedia.org/wiki/Lint_(software)) for [C++](https://en.terminalroot.com.br/tags#cpp). Its purpose is to provide an extensible framework for diagnosing and correcting typical programming errors such as style violations, interface misuse, or bugs that can be deduced through static analysis.
 
-To install `clang-tidy` just use the same procedures described [in the clang-format article](https://terminalroot.com/format-your-code-with-clang-format/).
+To install `clang-tidy` just use the same procedures described [in the clang-format article](https://en.terminalroot.com.br/format-your-code-with-clang-format/).
 
 ---
 
@@ -64,12 +64,12 @@ clang-tidy main.cpp -checks=-*,clang-analyzer-*,-clang-analyzer-cplusplus*
 
 ---
 
-In summary, it is a useful tool and used by default in most configurations for [LSP](https://terminalroot.com/how-to-install-lua-lsp-on-neovim/).
+In summary, it is a useful tool and used by default in most configurations for [LSP](https://en.terminalroot.com.br/how-to-install-lua-lsp-on-neovim/).
 
 For more information use `clang-tidy --help` and read the [official documentation](https://clang.llvm.org/extra/clang-tidy/).
 
 ## Some alternatives to `clang-tidy`:
-+ [CppCheck](https://terminalroot.com/how-to-do-static-analysis-of-c-cpp-with-cppcheck/)
++ [CppCheck](https://en.terminalroot.com.br/how-to-do-static-analysis-of-c-cpp-with-cppcheck/)
 + [flint++](https://github.com/JossWhittle/FlintPlusPlus)
 + [cpplint](https://github.com/google/styleguide/tree/gh-pages/cpplint)
 + [Frame-C](https://www.frama-c.com/)

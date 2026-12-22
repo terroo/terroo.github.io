@@ -16,14 +16,14 @@ tags:
 
 ---
 
-We have already made a [article](https://terminalroot.com/create-games-for-windows-linux-and-web-with-raylib-c-cpp/) that shows how to install (after compiling) the [Raylib](https://terminalroot.com/tags#raylib) library, but that procedure is with a [dynamic](https://terminalroot.com/difference-between-static-and-dynamic-libraries/) library, but it is not suitable for using Raylib for the web.
+We have already made a [article](https://en.terminalroot.com.br/create-games-for-windows-linux-and-web-with-raylib-c-cpp/) that shows how to install (after compiling) the [Raylib](https://en.terminalroot.com.br/tags#raylib) library, but that procedure is with a [dynamic](https://en.terminalroot.com.br/difference-between-static-and-dynamic-libraries/) library, but it is not suitable for using Raylib for the web.
 
 So, in this post we will show you how to compile and install Raylib, in addition to being able to use it for desktop, also to use your development to run in the browser.
 
 ---
 
 ## Dependencies
-To use as a basis, we will focus on the [Ubuntu](https://terminalroot.com/tags#ubuntu) operating system using *APT*, however, the procedure can be adapted to any other operating system, simply by finding the corresponding package names for your package manager and/or installation paths.
+To use as a basis, we will focus on the [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu) operating system using *APT*, however, the procedure can be adapted to any other operating system, simply by finding the corresponding package names for your package manager and/or installation paths.
 
 First, you must have the following packages properly installed on your system:
 {% highlight bash %}
@@ -32,10 +32,10 @@ libxi-dev xorg-dev libgl1-mesa-dev libglu1-mesa-dev \
 build-essential cmake make g++ \
 freeglut3-dev libglfw3 libglfw3-dev
 {% endhighlight %}
-> The session must have been started by X11, if it is on Wayland, end the session and log in again choosing [Xorg](https://terminalroot.com/5-quick-tips-for-cpp/).
+> The session must have been started by X11, if it is on Wayland, end the session and log in again choosing [Xorg](https://en.terminalroot.com.br/5-quick-tips-for-cpp/).
 
-Then, it is very important to have [Emscripten](https://terminalroot.com/how-to-transform-your-games-into-c-cpp-for-the-web-with-emscripten-sdl2/) installed, we show you how to do this in a video, but in short, just run these commands below:
-> Remember to have [Git](https://terminalroot.com/tags#git) installed and updated.
+Then, it is very important to have [Emscripten](https://en.terminalroot.com.br/how-to-transform-your-games-into-c-cpp-for-the-web-with-emscripten-sdl2/) installed, we show you how to do this in a video, but in short, just run these commands below:
+> Remember to have [Git](https://en.terminalroot.com.br/tags#git) installed and updated.
 
 {% highlight bash %}
 cd
@@ -81,7 +81,7 @@ Install the project...
 
 </details>
 
-The above procedure installs the dependencies only for Web, however, it is still necessary to also install for Desktop, using [CMake](https://terminalroot.com/tags#cmake):
+The above procedure installs the dependencies only for Web, however, it is still necessary to also install for Desktop, using [CMake](https://en.terminalroot.com.br/tags#cmake):
 > Note that the argument was not used: ~~-DBUILD_SHARED_LIBS=ON~~.
 
 {% highlight bash %}
@@ -111,7 +111,7 @@ sudo cmake --install build/
 ---
 
 ## Testing and running
-Now just create an example file: `main.cpp` with the [C++](https://terminalroot.com/tags#cpp) and [Raylib](https://terminalroot.com/tags#raylib) code below:
+Now just create an example file: `main.cpp` with the [C++](https://en.terminalroot.com.br/tags#cpp) and [Raylib](https://en.terminalroot.com.br/tags#raylib) code below:
 
 {% highlight cpp %}
 #include "raylib.h"

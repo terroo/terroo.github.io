@@ -12,7 +12,7 @@ tags:
 
 ---
 
-If you are one of those who like [Python](https://terminalroot.com/tags#python), but find the *indentation errors* and lack of [C-style](https://terminalroot.com/tags#clanguage) with the use of *curly braces* (`{ }`) annoying, then **Bython** is for you.
+If you are one of those who like [Python](https://en.terminalroot.com.br/tags#python), but find the *indentation errors* and lack of [C-style](https://en.terminalroot.com.br/tags#clanguage) with the use of *curly braces* (`{ }`) annoying, then **Bython** is for you.
 
 In other words, Bython is a **B**rackets Python, a Python with curly braces!
 

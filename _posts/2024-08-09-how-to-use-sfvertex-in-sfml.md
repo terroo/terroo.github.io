@@ -14,9 +14,9 @@ tags:
 
 ---
 
-In the future, I intend to bring more content about [OpenGL](https://terminalroot.com/tags#opengl) and [Vulkan](https://terminalroot.com/tags#vulkan), however, one of the best tools to "*prepare*" for these upcoming realities is [SFML](https://terminalroot.com/tags#sfml).
+In the future, I intend to bring more content about [OpenGL](https://en.terminalroot.com.br/tags#opengl) and [Vulkan](https://en.terminalroot.com.br/tags#vulkan), however, one of the best tools to "*prepare*" for these upcoming realities is [SFML](https://en.terminalroot.com.br/tags#sfml).
 
-By the way, [SFML](https://terminalroot.com/tags#sfml) is also interesting to enter the world of [game and graphics development](https://terminalroot.com/tags#games), besides you getting to better understand other libraries, such as: [SDL2](https://terminalroot.com/tags#sdl2), [Raylib](https://terminalroot.com/tags#raylib), [Allegro](https://terminalroot.com/tags#allegro), besides also facilitating the learning of graphics engines such as: [Godot](https://terminalroot.com/tags#godot), [Unity](https://terminalroot.com/tags#unity) and among others.
+By the way, [SFML](https://en.terminalroot.com.br/tags#sfml) is also interesting to enter the world of [game and graphics development](https://en.terminalroot.com.br/tags#games), besides you getting to better understand other libraries, such as: [SDL2](https://en.terminalroot.com.br/tags#sdl2), [Raylib](https://en.terminalroot.com.br/tags#raylib), [Allegro](https://en.terminalroot.com.br/tags#allegro), besides also facilitating the learning of graphics engines such as: [Godot](https://en.terminalroot.com.br/tags#godot), [Unity](https://en.terminalroot.com.br/tags#unity) and among others.
 
 And one of the interesting tools of SFML, to use, is `sf::Vertex`.
 
@@ -70,7 +70,7 @@ vertex.color = sf::Color::Red;
 sf::Vertex vertex(sf::Vector2f(100.f, 100.f), sf::Color::Red);
 {% endhighlight %}
 
-+ **1.4.** You noticed that the constructor is overloaded like most declarations in [SFML](https://terminalroot.com/tags#sfml). ​​And there is one more argument for the constructor which is the *union structure*: `.texCoords`.
++ **1.4.** You noticed that the constructor is overloaded like most declarations in [SFML](https://en.terminalroot.com.br/tags#sfml). ​​And there is one more argument for the constructor which is the *union structure*: `.texCoords`.
 ![coordinates](/assets/img/sfml/textCoords.png)
 
 As the name suggests, it is used to define **coordinates** for a possible **text**ture that you want to "*fit*" to your vertex. In addition to being able to pass it directly in the constructor, you can also define it later:
@@ -159,7 +159,7 @@ data-full-width-responsive="true"></ins>
 
 ## Examples
 
-### 01. Drawing colored triangle like the basic example of [OpenGL](https://terminalroot.com/tags#opengl)
+### 01. Drawing colored triangle like the basic example of [OpenGL](https://en.terminalroot.com.br/tags#opengl)
 {% highlight cpp %}
 ...
 sf::Vertex vertex[3] = {
@@ -175,7 +175,7 @@ window.draw(vertex, 3, sf::Triangles);
 
 ![Colored Triangle](/assets/img/sfml/triangle-colored.png) 
 
-### 02. Creating an "*almost*" [C++](https://terminalroot.com/tags#cpp)
+### 02. Creating an "*almost*" [C++](https://en.terminalroot.com.br/tags#cpp)
 
 {% highlight cpp %}
 #include <SFML/Graphics.hpp>

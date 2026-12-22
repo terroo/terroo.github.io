@@ -17,7 +17,7 @@ tags:
 
 The [`flow`](https://github.com/programmersd21/flow) is a real-time network traffic monitor for the terminal.
 
-It is written in **Go**, uses [Bubble Tea](https://terminalroot.com/2025/07/crie-lindas-interfaces-para-o-terminal-com-essa-lib-go.html) for the [TUI](https://terminalroot.com/tags#tui) interface, and works on [GNU/Linux](https://terminalroot.com/tags#gnulinux), [macOS](https://terminalroot.com/tags#macos), and [Windows](https://terminalroot.com/tags#windows).
+It is written in **Go**, uses [Bubble Tea](https://en.terminalroot.com.br/2025/07/crie-lindas-interfaces-para-o-terminal-com-essa-lib-go.html) for the [TUI](https://en.terminalroot.com.br/tags#tui) interface, and works on [GNU/Linux](https://en.terminalroot.com.br/tags#gnulinux), [macOS](https://en.terminalroot.com.br/tags#macos), and [Windows](https://en.terminalroot.com.br/tags#windows).
 
 Features:
 + Download speed
@@ -45,7 +45,7 @@ If you use Arch Linux, you can install it through the AUR:
 yay -S flow-network-monitor-bin
 ```
 
-### Using [Go](https://terminalroot.com/tags#go)
+### Using [Go](https://en.terminalroot.com.br/tags#go)
 With Go installed:
 ```bash
 go install github.com/programmersd21/flow/cmd/flow@latest

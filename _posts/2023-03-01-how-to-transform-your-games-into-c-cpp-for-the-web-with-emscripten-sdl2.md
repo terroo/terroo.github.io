@@ -13,16 +13,16 @@ tags:
 
 ![{{ page.title }}]({{ page.image }} '{{ page.description }}')
 
-[Emscripten](https://emscripten.org/) is a compiler that translates code written in [C](https://terminalroot.com/tags#clanguage) and [C++](https://terminalroot.com/tags#cpp) to **WebAssembly**, or to a subset of [JavaScript](https://terminalroot.com/tags#javascript) known as `asm.js`).
+[Emscripten](https://emscripten.org/) is a compiler that translates code written in [C](https://en.terminalroot.com.br/tags#clanguage) and [C++](https://en.terminalroot.com.br/tags#cpp) to **WebAssembly**, or to a subset of [JavaScript](https://en.terminalroot.com.br/tags#javascript) known as `asm.js`).
 
 Applications compiled with Emscripten are more performant and therefore faster than interpreted or dynamically compiled JavaScript.
 
 ---
 
 # How to install Emscripten
-Dependencies: [CMake](https://terminalroot.com/tags#cmake), [gcc](https://terminalroot.com/tags#gcc) and [Python](https://terminalroot.com/tags#python).
+Dependencies: [CMake](https://en.terminalroot.com.br/tags#cmake), [gcc](https://en.terminalroot.com.br/tags#gcc) and [Python](https://en.terminalroot.com.br/tags#python).
 
-On [Unix](https://terminalroot.com/tags#unix)-based systems:
+On [Unix](https://en.terminalroot.com.br/tags#unix)-based systems:
 
 {% highlight bash %}
 git clone https://github.com/emscripten-core/emsdk ~/.emsdk
@@ -39,7 +39,7 @@ Test with the command:
 em++ --version
 {% endhighlight %}
 
-If using [Windows](https://terminalroot.com/tags#windows), see [here](https://emscripten.org/docs/getting_started/downloads.html).
+If using [Windows](https://en.terminalroot.com.br/tags#windows), see [here](https://emscripten.org/docs/getting_started/downloads.html).
 
 ---
 

@@ -13,27 +13,27 @@ tags:
 
 ---
 
-In the article about [std::any](https://terminalroot.com/use-modern-cpp-stdany-in-your-projects/) we show, in addition to other information, how complicated it can be to convert `enum` to `std::string` and other types of operations. In this article we will learn about a *header-only*: **magic_enum**, which can greatly facilitate operations with `enum`
+In the article about [std::any](https://en.terminalroot.com.br/use-modern-cpp-stdany-in-your-projects/) we show, in addition to other information, how complicated it can be to convert `enum` to `std::string` and other types of operations. In this article we will learn about a *header-only*: **magic_enum**, which can greatly facilitate operations with `enum`
 
-The `magic_enum` library is a useful tool for working with enums in [C++](https://terminalroot.com/tags#cpp). It provides advanced functionality that is not natively offered by the language. Here are some of the main features that `magic_enum` offers we will see in the examples.
+The `magic_enum` library is a useful tool for working with enums in [C++](https://en.terminalroot.com.br/tags#cpp). It provides advanced functionality that is not natively offered by the language. Here are some of the main features that `magic_enum` offers we will see in the examples.
 
 ---
 
 ## Implementation
 Download the `.hpp` file:
 
-+ Using [cURL](https://terminalroot.com/tags#curl):
++ Using [cURL](https://en.terminalroot.com.br/tags#curl):
 {% highlight bash %}
 curl -LO https://github.com/Neargye/magic_enum/raw/master/include/magic_enum/magic_enum.hpp
 {% endhighlight %}
-> Install [cURL](https://terminalroot.com/tags#curl), e.g.: `sudo apt install curl`
+> Install [cURL](https://en.terminalroot.com.br/tags#curl), e.g.: `sudo apt install curl`
 
-+ Using [GNU wget](https://terminalroot.com/tags#wget), you need to force IPv4:
++ Using [GNU wget](https://en.terminalroot.com.br/tags#wget), you need to force IPv4:
 {% highlight bash %}
 wget -4 https://github.com/Neargye/magic_enum/raw/master/include/magic_enum/magic_enum.hpp
 {% endhighlight %}
 
-+ Or using [PowerShell](https://terminalroot.com/tags#powershell) on [Windows](https://terminalroot.com/tags#windows)
++ Or using [PowerShell](https://en.terminalroot.com.br/tags#powershell) on [Windows](https://en.terminalroot.com.br/tags#windows)
 {% highlight bash %}
 Invoke-WebRequest -Uri "https://github.com/Neargye/magic_enum/raw/master/include/magic_enum/magic_enum.hpp" -OutFile "magic_enum.hpp"
 {% endhighlight %}

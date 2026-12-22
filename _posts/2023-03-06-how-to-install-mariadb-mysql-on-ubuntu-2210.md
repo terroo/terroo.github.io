@@ -12,9 +12,9 @@ tags:
 
 ![{{ page.title }}]({{ page.image }} '{{ page.description }}')
 
-Here at [blog](https://terminalroot.com/) there is a lot of content about [MySQL/MariaDB](https://terminalroot.com/tags#mysql).
+Here at [blog](https://en.terminalroot.com.br/) there is a lot of content about [MySQL/MariaDB](https://en.terminalroot.com.br/tags#mysql).
 
-As several software constantly update their ways of configuring due to security reasons and others, today we will see how to install MariaDB/MySQL on [Ubuntu](https://terminalroot.com/tags#ubuntu) 22.10 that will most likely serve for newer and even older versions.
+As several software constantly update their ways of configuring due to security reasons and others, today we will see how to install MariaDB/MySQL on [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu) 22.10 that will most likely serve for newer and even older versions.
 
 ---
 
@@ -184,7 +184,7 @@ mysql -u root -p
 
 # Tip for managing MariaDB/MySQL
 You can install [PHPMyAdmin](https://www.phpmyadmin.net/), but it's easier to install and use the one from the link below:
-## [Install this SQL Client that has a Modern Interface](https://terminalroot.com/install-this-sql-client-which-has-a-modern-interface/)
+## [Install this SQL Client that has a Modern Interface](https://en.terminalroot.com.br/install-this-sql-client-which-has-a-modern-interface/)
 
 ---
 
@@ -192,7 +192,7 @@ You can install [PHPMyAdmin](https://www.phpmyadmin.net/), but it's easier to in
 {% highlight bash %}
 sudo apt install libsqlite3-dev sqlite3
 {% endhighlight %}
-> Learn more: [How to use SQLite](https://terminalroot.com/tags#sqlite)
+> Learn more: [How to use SQLite](https://en.terminalroot.com.br/tags#sqlite)
 
 ---
 

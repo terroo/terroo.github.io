@@ -15,23 +15,23 @@ tags:
 
 [GNU Emacs](https://www.gnu.org/software/emacs/), or just Emacs, is a text editor, used by programmers and users who need to develop technical documents, on different operating systems. The first version of Emacs was written in 1976 by [Richard Stallman](https://stallman.org/).
 
-Emacs is based on [Lisp](https://terminalroot.com/get-to-know-the-wisp-programming-language-lisp-written-in-cpp/), specifically a dialect of Lisp called [Emacs Lisp](https://terminalroot.com/tags#lisp). This allows it to become configurable to the point of becoming a kind of *Swiss Army knife* for writers, analysts and programmers.
+Emacs is based on [Lisp](https://en.terminalroot.com.br/get-to-know-the-wisp-programming-language-lisp-written-in-cpp/), specifically a dialect of Lisp called [Emacs Lisp](https://en.terminalroot.com.br/tags#lisp). This allows it to become configurable to the point of becoming a kind of *Swiss Army knife* for writers, analysts and programmers.
 
 Some features available in Emacs:
 + Syntax highlighting for multiple languages
 + Accepts configurations for shell commands (the [EShell](https://www.gnu.org/software/emacs/manual/html_mono/eshell.html))
-+ Programmable in [Emacs Lisp](https://terminalroot.com/tags/#lisp)
++ Programmable in [Emacs Lisp](https://en.terminalroot.com.br/tags/#lisp)
 
 In this article we will see how to **install**, **use** and **configure** **GNU Emacs**!
 
 ---
 
 # Installation
-GNU Emacs is available for any operating system, including: [Windows](https://terminalroot.com/tags#windows), [macOS](https://terminalroot.com/tags#macos) , [GNU/Linux](https://terminalroot.com/tags#gnulinux), [BSD](https://terminalroot.com/tags#bsd), [Haiku](https://terminalroot.com/meet-haiku-an-operating-system-written-in-cpp/) and among others!
+GNU Emacs is available for any operating system, including: [Windows](https://en.terminalroot.com.br/tags#windows), [macOS](https://en.terminalroot.com.br/tags#macos) , [GNU/Linux](https://en.terminalroot.com.br/tags#gnulinux), [BSD](https://en.terminalroot.com.br/tags#bsd), [Haiku](https://en.terminalroot.com.br/meet-haiku-an-operating-system-written-in-cpp/) and among others!
 
 To install, you can do [direct download from the official GNU Emacs page](https://www.gnu.org/software/emacs/) or use your operating system's package manager.
 
-Installation example on [Ubuntu](https://terminalroot.com/tags#ubuntu):
+Installation example on [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu):
 {% highlight bash %}
 sudo apt install emacs
 {% endhighlight %}
@@ -61,7 +61,7 @@ That's where (commands) we're going!
 ---
 
 # GNU Emacs commands
-An important thing is also that there is the [TUI](https://terminalroot.com/tags#tui) version of Emacs. In other words, you don't necessarily need to use it graphically, despite it being easier and more intuitive. However, it is possible to use it directly through the terminal!
+An important thing is also that there is the [TUI](https://en.terminalroot.com.br/tags#tui) version of Emacs. In other words, you don't necessarily need to use it graphically, despite it being easier and more intuitive. However, it is possible to use it directly through the terminal!
 
 And to make this topic cooler, let's open it in the terminal with the command:
 {% highlight bash %}
@@ -80,7 +80,7 @@ emacs -nw file.md main.cpp
 If there are multiple files, it will automatically split the screen, for example:
 
 ![GNU Emacs multiple files](/assets/img/gnu/gnu-emacs-multiple-files.png)
-> Note that I am creating this article with GNU Emacs(*raw*) via the terminal. **Also note** that my [Markdown](https://terminalroot.com/tags#markdown) file has *Syntax Highlight*, most likely yours won't have it, but in the configuration topic I show how to achieve this.
+> Note that I am creating this article with GNU Emacs(*raw*) via the terminal. **Also note** that my [Markdown](https://en.terminalroot.com.br/tags#markdown) file has *Syntax Highlight*, most likely yours won't have it, but in the configuration topic I show how to achieve this.
 
 ## Quick Keys
 + `C-x o` → Means: `Ctrl + x` and then press `o` → **Changes between open files**, if there is more than one open;
@@ -146,8 +146,8 @@ Open a Markdown file in Emacs and `markdown-mode` will be activated automaticall
 
 ---
 
-# Add Auto-complete for [C++](https://terminalroot.com/tags#cpp)
-You can add auto-complete for any [programming language](https://terminalroot.com/hello-world-in-25-programming-languages-proposal-docs-and-links/), however we will see this example that works for C++, but if you type words from the buffer in any file, note that what we will add, install and enable here will be used for several cases including auto-complete (with TAB) for Markdown type files!
+# Add Auto-complete for [C++](https://en.terminalroot.com.br/tags#cpp)
+You can add auto-complete for any [programming language](https://en.terminalroot.com.br/hello-world-in-25-programming-languages-proposal-docs-and-links/), however we will see this example that works for C++, but if you type words from the buffer in any file, note that what we will add, install and enable here will be used for several cases including auto-complete (with TAB) for Markdown type files!
 
 Open the configuration file:
 
@@ -179,7 +179,7 @@ And paste the content below, in the lines there are *comments* starting with `;;
 ;; FINAL C++ AUTO COMPLETE
 {% endhighlight %}
 
-Now save and exit and open a file [C++](https://terminalroot.com/tags#cpp) or any other file and test the auto-complete!
+Now save and exit and open a file [C++](https://en.terminalroot.com.br/tags#cpp) or any other file and test the auto-complete!
 
 Example images:
 
@@ -210,7 +210,7 @@ cp ~/.emacs BKP-emacs
 rm -rf ~/.emacs*
 {% endhighlight %}
 
-### 3.° Clone the repository with [Git](https://terminalroot.com/tags#git)
+### 3.° Clone the repository with [Git](https://en.terminalroot.com.br/tags#git)
 {% highlight bash %}
 cd ~
 git clone https://github.com/Likhon-baRoy/.emacs.d

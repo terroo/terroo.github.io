@@ -14,16 +14,16 @@ tags:
 ![{{ page.title }}]({{ page.image }} '{{ page.description }}')
 
 **ImTUI** is a library written in C++ with user-friendly and text-based interfaces out of the box.
-> Available for [Windows](https://terminalroot.com/tags#windows), [macOS](https://terminalroot.com/tags#window) and [GNU/Linux](https://terminalroot.com/tags#gnu) .
+> Available for [Windows](https://en.terminalroot.com.br/tags#windows), [macOS](https://en.terminalroot.com.br/tags#window) and [GNU/Linux](https://en.terminalroot.com.br/tags#gnu) .
 
 ---
 
 # Dependencies
-+ [gcc/g++](https://terminalroot.com/tags#gcc)
-+ [Make](https://terminalroot.com/tags#make)
-+ [CMake](https://terminalroot.com/tags#cmake)
-+ [Ncurses](https://terminalroot.com/tags#ncurses)
-+ [Git](https://terminalroot.com/tags#git)
++ [gcc/g++](https://en.terminalroot.com.br/tags#gcc)
++ [Make](https://en.terminalroot.com.br/tags#make)
++ [CMake](https://en.terminalroot.com.br/tags#cmake)
++ [Ncurses](https://en.terminalroot.com.br/tags#ncurses)
++ [Git](https://en.terminalroot.com.br/tags#git)
 
 ---
 

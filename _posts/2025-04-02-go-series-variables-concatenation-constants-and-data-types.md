@@ -13,7 +13,7 @@ tags:
 
 ---
 
-Today we will continue the [Go Series](https://terminalroot.com/tags/#series-go). In the [previous episode](https://terminalroot.com/go-series-an-approach-to-the-golang-programming-language/) we saw an introduction and the first steps.
+Today we will continue the [Go Series](https://en.terminalroot.com.br/tags/#series-go). In the [previous episode](https://en.terminalroot.com.br/go-series-an-approach-to-the-golang-programming-language/) we saw an introduction and the first steps.
 
 In this episode we will see:
 + Variables;

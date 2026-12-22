@@ -13,7 +13,7 @@ tags:
 
 ---
 
-**Posting** is a [command line](https://terminalroot.com/tags#commands) tool for making *HTTP* requests, being a lightweight alternative to [Postman](https://terminalroot.com/drogon-cpp-the-fastest-web-framework-in-the-world/). It allows you to send requests intuitively, without the need for a graphical interface, making it ideal for developers who prefer to work directly in the terminal.
+**Posting** is a [command line](https://en.terminalroot.com.br/tags#commands) tool for making *HTTP* requests, being a lightweight alternative to [Postman](https://en.terminalroot.com.br/drogon-cpp-the-fastest-web-framework-in-the-world/). It allows you to send requests intuitively, without the need for a graphical interface, making it ideal for developers who prefer to work directly in the terminal.
 
 
 <!-- SQUARE - GAMES ROOT -->
@@ -31,26 +31,26 @@ data-ad-slot="5351066970"></ins>
 ## Installation
 Installing Posting is simple and can be done on different operating systems:
 
-### [Windows](https://terminalroot.com/tags#windows)
-Make sure you have [Python 3](https://terminalroot.com/tags#python) installed. In the terminal (cmd or [PowerShell](https://terminalroot.com/tags#powershell)), run:
+### [Windows](https://en.terminalroot.com.br/tags#windows)
+Make sure you have [Python 3](https://en.terminalroot.com.br/tags#python) installed. In the terminal (cmd or [PowerShell](https://en.terminalroot.com.br/tags#powershell)), run:
 {% highlight sh %}
 pip install posting
 {% endhighlight %}
 
-### [macOS](https://terminalroot.com/tags#macos)
+### [macOS](https://en.terminalroot.com.br/tags#macos)
 Install with [Homebrew](https://terminalroot.com.br/2021/07/homebrew-o-gerenciador-de-pacotes-do-macos-no-gnu-linux.html):
 {% highlight sh %}
 brew install posting
 {% endhighlight %}
 
-### [Ubuntu](https://terminalroot.com/tags#ubuntu)
+### [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu)
 1. Install with the `pip` manager:
 {% highlight sh %}
 pip install posting
 {% endhighlight %}
 
 Confirm the installation:
-> In the [operating system](https://terminalroot.com/tags#so) that you installed
+> In the [operating system](https://en.terminalroot.com.br/tags#so) that you installed
 
 {% highlight sh %}
 posting --help
@@ -66,7 +66,7 @@ After installation, Posting can be used to quickly make HTTP requests.
 posting get https://jsonplaceholder.typicode.com/posts/1
 {% endhighlight %}
 
-### Sending a POST request with [JSON](https://terminalroot.com/tags#json)
+### Sending a POST request with [JSON](https://en.terminalroot.com.br/tags#json)
 {% highlight sh %}
 posting post https://jsonplaceholder.typicode.com/posts -d '{"title": "foo", "body": "bar", "userId": 1}' -H "Content-Type: application/json"
 {% endhighlight %}

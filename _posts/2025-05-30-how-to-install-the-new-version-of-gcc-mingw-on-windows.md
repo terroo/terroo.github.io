@@ -15,7 +15,7 @@ tags:
 
 ---
 
-We previously published a post about installing [GCC MinGW on Windows](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/), but it has become outdated — it was the old version: ~~8.1.0~~.
+We previously published a post about installing [GCC MinGW on Windows](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/), but it has become outdated — it was the old version: ~~8.1.0~~.
 
 In this short article, we’ll see how to update or install it (if you haven’t already) the easy way.
 
@@ -38,7 +38,7 @@ data-ad-slot="5351066970"></ins>
 
 First, remove (or rename) the folder:
 
-> Open [PowerShell](https://terminalroot.com/tags#powershell) with administrator privileges.
+> Open [PowerShell](https://en.terminalroot.com.br/tags#powershell) with administrator privileges.
 
 To rename:
 
@@ -115,7 +115,7 @@ Rename-Item -Path "C:\mingw64\bin\mingw32-make" -NewName "make"
 
 ## See also:
 
-* [How to Install the New Version of Clang/LLVM on Windows](https://terminalroot.com/how-to-install-the-new-version-of-clang-llvm-on-windows/)
-* [How to Use Tmxlite for Game Maps (Windows and Linux)](https://terminalroot.com/how-to-use-tmxlite-for-game-maps-windows-and-linux/)
+* [How to Install the New Version of Clang/LLVM on Windows](https://en.terminalroot.com.br/how-to-install-the-new-version-of-clang-llvm-on-windows/)
+* [How to Use Tmxlite for Game Maps (Windows and Linux)](https://en.terminalroot.com.br/how-to-use-tmxlite-for-game-maps-windows-and-linux/)
 
 

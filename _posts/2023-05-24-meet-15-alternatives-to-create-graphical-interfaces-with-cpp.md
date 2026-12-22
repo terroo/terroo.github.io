@@ -14,18 +14,18 @@ tags:
 
 ---
 
-We already made an [article](https://terminalroot.com/the-7-best-cpp-frameworks-for-creating-graphical-interfaces/) that detailed about:
-## [The 7 Best C++ Frameworks to Create Graphical Interfaces](https://terminalroot.com/the-7-best-cpp-frameworks-for-creating-graphical-interfaces/)
+We already made an [article](https://en.terminalroot.com.br/the-7-best-cpp-frameworks-for-creating-graphical-interfaces/) that detailed about:
+## [The 7 Best C++ Frameworks to Create Graphical Interfaces](https://en.terminalroot.com.br/the-7-best-cpp-frameworks-for-creating-graphical-interfaces/)
 Where there were many details including tutorial videos.
 
-In this article we are going to know more **15 ALTERNATIVES** not so well known, but also very efficient to create **Graphic Interfaces** with [C++](https://terminalroot.com/tags#cpp)
+In this article we are going to know more **15 ALTERNATIVES** not so well known, but also very efficient to create **Graphic Interfaces** with [C++](https://en.terminalroot.com.br/tags#cpp)
 
 ---
 
 # 01. [XTD](https://github.com/gammasoft71/xtd)
 **xtd** is a free and open source modern framework built with C++17 and C++20 for creating GUI Graphical Interfaces and unit testing applications.
 
-It is available for: [Microsoft Windows](https://terminalroot.com/tags#windows), [Apple macOS](https://terminalroot.com/tags#macos), iOS, [Android]( https://terminalroot.com/tags#android) and also for [GNU/Linux](https://terminalroot.com/tags#gnu).
+It is available for: [Microsoft Windows](https://en.terminalroot.com.br/tags#windows), [Apple macOS](https://en.terminalroot.com.br/tags#macos), iOS, [Android]( https://en.terminalroot.com.br/tags#android) and also for [GNU/Linux](https://en.terminalroot.com.br/tags#gnu).
 
 ![xtd](/assets/img/cpp/alts-ui-cpp/xtdc-gui.png)
 
@@ -35,7 +35,7 @@ For more information, visit the GitHub repository:
 ---
 
 # 02. [NanoGUI](https://github.com/wjakob/nanogui)
-**NanoGUI** is a minimalist cross-platform widget library for OpenGL 3.x and above. It supports automatic layout generation, callbacks with [lambdas](https://terminalroot.com/10-examples-of-using-lambda-functions-in-cpp/), a variety of useful widget types, and Retina-compatible rendering on Apple devices.
+**NanoGUI** is a minimalist cross-platform widget library for OpenGL 3.x and above. It supports automatic layout generation, callbacks with [lambdas](https://en.terminalroot.com.br/10-examples-of-using-lambda-functions-in-cpp/), a variety of useful widget types, and Retina-compatible rendering on Apple devices.
 
 ![NanoGUI](/assets/img/cpp/alts-ui-cpp/nanogui.png)
 
@@ -60,7 +60,7 @@ For more information about Nuklear, visit the repository:
 # 04. [RayGUI](https://github.com/raysan5/raygui)
 **RayGUI** is a simple and easy to use instant mode GUI library. It was originally inspired by Unity IMGUI (immediate mode GUI API).
 
-raygui was designed as a helper module for [raylib](https://terminalroot.com/create-games-for-windows-linux-and-web-with-raylib-c-cpp/) to create simple GUI interfaces using the raylib graphical style (simple colors, simple rectangular shapes, wide borders...), but can be adapted to other engines/frameworks.
+raygui was designed as a helper module for [raylib](https://en.terminalroot.com.br/create-games-for-windows-linux-and-web-with-raylib-c-cpp/) to create simple GUI interfaces using the raylib graphical style (simple colors, simple rectangular shapes, wide borders...), but can be adapted to other engines/frameworks.
 
 ![RayGUI](/assets/img/cpp/alts-ui-cpp/raygui.png)
 
@@ -71,7 +71,7 @@ For more information about RayGUI, access the repository:
 
 # 05. [TGUI](https://github.com/texus/TGUI)
 **TGUI** is a cross-platform modern C++ GUI library.
-Although originally a library for [SFML](https://terminalroot.com/tags#sfml), it now also has back-ends for [SDL](https://terminalroot.com/tags#sdl2) and GLFW.
+Although originally a library for [SFML](https://en.terminalroot.com.br/tags#sfml), it now also has back-ends for [SDL](https://en.terminalroot.com.br/tags#sdl2) and GLFW.
 
 ![TGUI](/assets/img/cpp/alts-ui-cpp/tgui.png)
 
@@ -82,8 +82,8 @@ For more information about the TGUI, access the links:
 ---
 
 # 06. [SDL GUI](https://github.com/mozeal/SDL_gui)
-**SDL GUI** is a new concept for creating graphical interfaces for [games](https://terminalroot.com/games) and in general. While still in development, there is support for:
-[MacOS](https://terminalroot.com/tags#macos), [Windows](https://terminalroot.com/tags#windows), [iOS](https://terminalroot.com/how-to-install-swift-programming-language-on-ubuntu/), [Android](https://terminalroot.com/tags#android), [WebAssembly (via Emscripten)](https://terminalroot.com/tags/#webassembly), Raspberry Pi and [GNU/Linux](https://terminalroot.com/tags#linux).
+**SDL GUI** is a new concept for creating graphical interfaces for [games](https://en.terminalroot.com.br/games) and in general. While still in development, there is support for:
+[MacOS](https://en.terminalroot.com.br/tags#macos), [Windows](https://en.terminalroot.com.br/tags#windows), [iOS](https://en.terminalroot.com.br/how-to-install-swift-programming-language-on-ubuntu/), [Android](https://en.terminalroot.com.br/tags#android), [WebAssembly (via Emscripten)](https://en.terminalroot.com.br/tags/#webassembly), Raspberry Pi and [GNU/Linux](https://en.terminalroot.com.br/tags#linux).
 
 ![SDL GUI](/assets/img/cpp/alts-ui-cpp/SDL_gui.png)
 
@@ -115,7 +115,7 @@ For more information about Sciter, access the links:
 ---
 
 # 09. [NoesisGUI](https://www.noesisengine.com/)
-**NoesisGUI** is a library for creating graphical interfaces for cross-platform games. It is lightweight and available to use lightweight for [C++](https://terminalroot.com/tags#cpp) and [NET](https://terminalroot.com/tags#csharp).
+**NoesisGUI** is a library for creating graphical interfaces for cross-platform games. It is lightweight and available to use lightweight for [C++](https://en.terminalroot.com.br/tags#cpp) and [NET](https://en.terminalroot.com.br/tags#csharp).
 
 ![NoesisGUI](/assets/img/cpp/alts-ui-cpp/alts-cpp-gui.jpg)
 
@@ -189,7 +189,7 @@ For more information about MyGUI, access the repository:
 
 In other words, there is no shortage of alternatives! The ideal is to choose the one that best suits you and also fits your project.
 ### Be sure to check out the other article with the 7 most used ones on the market:
-# [The 7 Best C++ Frameworks to Create Graphical Interfaces](https://terminalroot.com/the-7-best-cpp-frameworks-for-creating-graphical-interfaces/)
+# [The 7 Best C++ Frameworks to Create Graphical Interfaces](https://en.terminalroot.com.br/the-7-best-cpp-frameworks-for-creating-graphical-interfaces/)
 
 <!-- 
 More: https://cpp.libhunt.com/categories/698-gui

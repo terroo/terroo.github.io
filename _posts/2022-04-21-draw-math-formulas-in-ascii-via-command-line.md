@@ -17,12 +17,12 @@ tags:
 
 **Diagon** is an interactive interpreter. It transforms the expression of markdown style into an ascii art representation.
 
-It was written in [C++](https://terminalroot.com/tags#cpp) and uses WebAssembly, [HTML](https://terminalroot.com/tags#html) and [CSS](https: //terminalroot.com/tags#css) to make a Web application, in addition to being able to use it via the command line.
+It was written in [C++](https://en.terminalroot.com.br/tags#cpp) and uses WebAssembly, [HTML](https://en.terminalroot.com.br/tags#html) and [CSS](https: //terminalroot.com/tags#css) to make a Web application, in addition to being able to use it via the command line.
 
 ---
 
 # Installation
-Use [Git](https://terminalroot.com/tags#git), [CMake](https://terminalroot.com/tags#cmake), [GNU Make](https://terminalroot .com/tags#make) and of course [GCC](https://terminalroot.com/tags#gcc) or [clang](https://terminalroot.com/tags#clang) to build:
+Use [Git](https://en.terminalroot.com.br/tags#git), [CMake](https://en.terminalroot.com.br/tags#cmake), [GNU Make](https://terminalroot .com/tags#make) and of course [GCC](https://en.terminalroot.com.br/tags#gcc) or [clang](https://en.terminalroot.com.br/tags#clang) to build:
 
 {% highlight sh %}
 git clone https://github.com/ArthurSonzogni/Diagon

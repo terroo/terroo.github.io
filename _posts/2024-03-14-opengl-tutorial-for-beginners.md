@@ -24,7 +24,7 @@ GLFW, SDL2, SFML or similar can be used in conjunction with OpenGL to make it ea
 ---
 
 # Installation on Windows
-You must have [MinGW](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/) installed, if not, use [this link](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/): [How to Install GCC/G++ MinGW on Windows](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/).
+You must have [MinGW](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/) installed, if not, use [this link](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/): [How to Install GCC/G++ MinGW on Windows](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/).
 
 ## Download GLAD: <https://glad.dav1d.de/>
 - → Language: C/C++;
@@ -134,7 +134,7 @@ And `task.json`:
 }
 {% endhighlight %}
 
-To compile, open the built-in [VSCode](https://terminalroot.com/tags#vscode) terminal, enter your project: `cd OpenGLProject\` and run the command below:
+To compile, open the built-in [VSCode](https://en.terminalroot.com.br/tags#vscode) terminal, enter your project: `cd OpenGLProject\` and run the command below:
 
 {% highlight bash %}
 g++ -g -std=c++17 -I include -L lib main.cpp src/glad.c -lglfw3dll

@@ -17,7 +17,7 @@ tags:
 **Tetris** (Russian: Тетрис)[a] is a multimedia franchise originating from a puzzle video game created by Soviet software engineer Alexey Pajitnov in 1984.
 > *Video games with Tetris' core mechanics have been published by several companies for multiple platforms, most prominently during a dispute over the appropriation of the rights in the late 1980s. After a significant period of publication by Nintendo, the rights reverted to Pajitnov in 1996, who co-founded the Tetris Company with Henk Rogers to manage licensing. The franchise has since expanded into film, television, books, and music singles.* 
 
-In this article we will create Tetris with [C++](https://terminalroot.com/tags#cpp) and [SFML](https://terminalroot.com/tags#sfml) adding **score** and **game over** .
+In this article we will create Tetris with [C++](https://en.terminalroot.com.br/tags#cpp) and [SFML](https://en.terminalroot.com.br/tags#sfml) adding **score** and **game over** .
 
 #### At the end of the article there is a video and also the link to the source code on GitHub .
 

@@ -15,7 +15,7 @@ tags:
 
 ---
 
-We have also published about [CppCheck](https://terminalroot.com/how-to-do-static-analysis-of-c-cpp-with-cppcheck/) which serves to perform static analysis.
+We have also published about [CppCheck](https://en.terminalroot.com.br/how-to-do-static-analysis-of-c-cpp-with-cppcheck/) which serves to perform static analysis.
 
 In this article we are going to know and learn how to use **Valgrind**, which is a programming tool for memory debugging, memory leak detection and "profiling".
 
@@ -25,16 +25,16 @@ Valgrind was originally designed to be a free memory debugging tool for x86 arch
 
 Valgrind is, in essence, a virtual machine that uses just-in-time compilation techniques, including dynamic recompilation.
 
-Valgrind is [Free Software](https://terminalroot.com/tags#freesoftware) licensed under the terms of the license: [GNU GPLv2](http://www.gnu.org/licenses/gpl-2.0.html).
+Valgrind is [Free Software](https://en.terminalroot.com.br/tags#freesoftware) licensed under the terms of the license: [GNU GPLv2](http://www.gnu.org/licenses/gpl-2.0.html).
 
 ---
 
 # Installation
 
-On [Windows](https://terminalroot.com/tags#windows) you will need to have [MinGW](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/) installed([see here how](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/)) and then download (or compile) accordingly with [this procedure](https://sourceforge.net/p/valgrind4win/wiki/DevelopmentEnvironment/).
+On [Windows](https://en.terminalroot.com.br/tags#windows) you will need to have [MinGW](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/) installed([see here how](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/)) and then download (or compile) accordingly with [this procedure](https://sourceforge.net/p/valgrind4win/wiki/DevelopmentEnvironment/).
 
 
-On [GNU](https://terminalroot.com/tags#gnu)/[Linux](https://terminalroot.com/tags#linux) distributions
+On [GNU](https://en.terminalroot.com.br/tags#gnu)/[Linux](https://en.terminalroot.com.br/tags#linux) distributions
 {% highlight bash %}
 # Debian, Ubuntu, Mint and similar
 sudo apt install valgrind

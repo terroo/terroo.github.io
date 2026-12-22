@@ -15,7 +15,7 @@ tags:
 
 ---
 
-[C++](https://terminalroot.com/tags#cpp) and [C](https://terminalroot.com/tags#clanguage) are the only high-level programming languages that give you complete freedom and permission to work the way you see fit.
+[C++](https://en.terminalroot.com.br/tags#cpp) and [C](https://en.terminalroot.com.br/tags#clanguage) are the only high-level programming languages that give you complete freedom and permission to work the way you see fit.
 
 Lately, we've been hearing, or reading, the mantra a lot:
 
@@ -489,9 +489,9 @@ Using these terms in your software documentation confuses C++ programmers who ar
 Whenever possible use additional tools to debug, optimize and test your code, such as:
 + GNU GDB <https://www.sourceware.org/gdb/>
 + Tracy Profiler <https://github.com/wolfpld/tracy>
-+ [CMake](https://terminalroot.com/tags#cmake)
-+ [Autotools](https://terminalroot.com/tags#autotools)
-+ [Xmake](https://terminalroot.com/tags#cxmake)
++ [CMake](https://en.terminalroot.com.br/tags#cmake)
++ [Autotools](https://en.terminalroot.com.br/tags#autotools)
++ [Xmake](https://en.terminalroot.com.br/tags#cxmake)
 + And among others
 
 ---

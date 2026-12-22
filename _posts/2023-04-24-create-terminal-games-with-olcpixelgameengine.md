@@ -16,20 +16,20 @@ tags:
 
 ---
 
-**olcPixelGameEngine** is a single file library for [game development](https://terminalroot.com/tags#gamedev) created in [C++](https://terminalroot.com/tags#cpp).
+**olcPixelGameEngine** is a single file library for [game development](https://en.terminalroot.com.br/tags#gamedev) created in [C++](https://en.terminalroot.com.br/tags#cpp).
 
-It is cross-platform, compiling on [Windows](https://terminalroot.com/tags#windows) via [Visual Studio](https://terminalroot.com/the-32-best-ides-text-editors-for-cpp/#23-visual-studio), [MinGW](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/) and [Code::Blocks](https://terminalroot.com/the-32-best-ides-text-editors-for-cpp/#09-codeblocks) , and in [GNU/Linux](https://terminalroot.com/tags#gnu) with a [modern g++](https://terminalroot.com/tags#gcc).
+It is cross-platform, compiling on [Windows](https://en.terminalroot.com.br/tags#windows) via [Visual Studio](https://en.terminalroot.com.br/the-32-best-ides-text-editors-for-cpp/#23-visual-studio), [MinGW](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/) and [Code::Blocks](https://en.terminalroot.com.br/the-32-best-ides-text-editors-for-cpp/#09-codeblocks) , and in [GNU/Linux](https://en.terminalroot.com.br/tags#gnu) with a [modern g++](https://en.terminalroot.com.br/tags#gcc).
 
-The `olcPixelGameEngine` was developed by the legendary programmer [C++](https://terminalroot.com/tags#cpp) and youtuber: [javidx9](http://youtube.com/javidx9).
+The `olcPixelGameEngine` was developed by the legendary programmer [C++](https://en.terminalroot.com.br/tags#cpp) and youtuber: [javidx9](http://youtube.com/javidx9).
 
 ---
 
 # How to use
 
 On Linux based systems you will need the following dependencies:
-+ Compiler: [gcc/g++](https://terminalroot.com/tags#gcc) or [clang](https://terminalroot.com/tags#clang);
-+ [X11/Xorg](https://terminalroot.com/tags#xorg) and have logged in with it;
-+ [OpenGL](https://terminalroot.com/tags#opengl)
++ Compiler: [gcc/g++](https://en.terminalroot.com.br/tags#gcc) or [clang](https://en.terminalroot.com.br/tags#clang);
++ [X11/Xorg](https://en.terminalroot.com.br/tags#xorg) and have logged in with it;
++ [OpenGL](https://en.terminalroot.com.br/tags#opengl)
 
 Example of installing dependencies on some GNU/Linux distros:
 {% highlight bash %}
@@ -99,7 +99,7 @@ After running `./a.out` if a window appears like "*no channel tuning on old TVs*
 
 ---
 
-To run on [Windows](https://terminalroot.com/tags#windows) via Visual Studio, watch the video below:
+To run on [Windows](https://en.terminalroot.com.br/tags#windows) via Visual Studio, watch the video below:
 + <https://www.youtube.com/watch?v=eTGSTTxR-Ss>
 
 To run on Windows with MinGW:

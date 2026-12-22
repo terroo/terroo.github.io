@@ -13,9 +13,9 @@ tags:
 
 ---
 
-*JUCE* is a [C++](https://terminalroot.com/tags#cpp) framework available for [Windows](https://terminalroot.com/tags#windows), [macOS](https ://terminalroot.com/tags#macos), [GNU/Linux](https://terminalroot.com/tags#gnulinux), [Android](https://terminalroot.com/tags#android) and [iOS](https://terminalroot.com/tags#swift), open source, used for the development of desktop and mobile applications.
+*JUCE* is a [C++](https://en.terminalroot.com.br/tags#cpp) framework available for [Windows](https://en.terminalroot.com.br/tags#windows), [macOS](https ://terminalroot.com/tags#macos), [GNU/Linux](https://en.terminalroot.com.br/tags#gnulinux), [Android](https://en.terminalroot.com.br/tags#android) and [iOS](https://en.terminalroot.com.br/tags#swift), open source, used for the development of desktop and mobile applications.
 
-JUCE is used in particular for its [GUI](https://terminalroot.com/tags#gui) and **plug-ins** libraries. It has a dual license under [GPLv3](https://terminalroot.com/tags#gnu) and a commercial license.
+JUCE is used in particular for its [GUI](https://en.terminalroot.com.br/tags#gui) and **plug-ins** libraries. It has a dual license under [GPLv3](https://en.terminalroot.com.br/tags#gnu) and a commercial license.
 
 The purpose of JUCE is to allow software to be written in such a way that the same source code compiles and runs identically regardless of platform.
 
@@ -29,7 +29,7 @@ As said, the [source code is available on GitHub](https://github.com/juce-framew
 But, there are also pre-compiled binaries that run on your machine. You can access the official download address:
 #### <https://juce.com/get-juce/>
 
-Choose the plan (there is **Free**), choose for your [operating system](https://terminalroot.com/tags#so), unzip and run the binary.
+Choose the plan (there is **Free**), choose for your [operating system](https://en.terminalroot.com.br/tags#so), unzip and run the binary.
 
 On GNU/Linux distros, it can be:
 {% highlight bash %}
@@ -41,7 +41,7 @@ unzip juce-latest.zip
 ---
 
 # Running the Projucer
-**Projucer** is an [IDE](https://terminalroot.com/the-32-best-ides-text-editors-for-cpp/) for JUCE. Its binary is available inside the `JUCE/` directory that you unzipped, to run it if you are on Windows or macOS, just click on the binary, in GNU/Linux distros, enter via [terminal](https://terminalroot.com/tags#terminal) and run with `./`:
+**Projucer** is an [IDE](https://en.terminalroot.com.br/the-32-best-ides-text-editors-for-cpp/) for JUCE. Its binary is available inside the `JUCE/` directory that you unzipped, to run it if you are on Windows or macOS, just click on the binary, in GNU/Linux distros, enter via [terminal](https://en.terminalroot.com.br/tags#terminal) and run with `./`:
 
 {% highlight bash %}
 cd JUCE

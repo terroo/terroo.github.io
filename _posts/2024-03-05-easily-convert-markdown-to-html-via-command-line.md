@@ -13,14 +13,14 @@ tags:
 
 ---
 
-For those of you who periodically need to convert from [Markdown](https://terminalroot.com/tags#markdown) to [HTML](https://terminalroot.com/tags#html), there is a very intuitive and easy to use for the command line, written in [C++](https://terminalroot.com/tags#cpp) that will help you.
+For those of you who periodically need to convert from [Markdown](https://en.terminalroot.com.br/tags#markdown) to [HTML](https://en.terminalroot.com.br/tags#html), there is a very intuitive and easy to use for the command line, written in [C++](https://en.terminalroot.com.br/tags#cpp) that will help you.
 
 **Markdown-CLI** is a CLI markdown parser that easily converts Markdown to HTML quickly!
 
 ---
 
 # Installation
-To install, simply use [Git](https://terminalroot.com/tags#git), a [compiler](https://terminalroot.com/tags#gcc) and the command [make]( https://terminalroot.com/tags#make), to do this run:
+To install, simply use [Git](https://en.terminalroot.com.br/tags#git), a [compiler](https://en.terminalroot.com.br/tags#gcc) and the command [make]( https://en.terminalroot.com.br/tags#make), to do this run:
 
 {% highlight bash %}
 git clone https://github.com/margual56/Markdown-CLI
@@ -38,7 +38,7 @@ bin/MarkdownCLI -i testing.md index.html
 {% endhighlight %}
 
 Now just open it in the browser and see the result:
-> In distros [GNU/LInux](https://terminalroot.com/tags#gnulinux)
+> In distros [GNU/LInux](https://en.terminalroot.com.br/tags#gnulinux)
 
 {% highlight bash %}
 gio open index.html

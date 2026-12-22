@@ -13,11 +13,11 @@ tags:
 
 ---
 
-In [C++](https://terminalroot.com/tags#cpp), an "`operator`" is a special function that is used to perform operations on objects.
+In [C++](https://en.terminalroot.com.br/tags#cpp), an "`operator`" is a special function that is used to perform operations on objects.
 
 Operators can be overloaded, which means you can set or redefine the way operators work for user-defined data types.
 
-Let's see some common examples of operators and how they can be overloaded in [C++](https://terminalroot.com/cpp)!
+Let's see some common examples of operators and how they can be overloaded in [C++](https://en.terminalroot.com.br/cpp)!
 
 ---
 
@@ -198,7 +198,7 @@ int main() {
 
 ---
 
-These are just some examples of operators in [C++](https://terminalroot.com/tags#cpp) and how they can be overloaded. Operator overloading allows you to define the behavior of operators for custom data types, making your code more intuitive and readable.
+These are just some examples of operators in [C++](https://en.terminalroot.com.br/tags#cpp) and how they can be overloaded. Operator overloading allows you to define the behavior of operators for custom data types, making your code more intuitive and readable.
 
 ---
 

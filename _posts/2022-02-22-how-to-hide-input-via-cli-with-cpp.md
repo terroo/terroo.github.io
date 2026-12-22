@@ -15,7 +15,7 @@ tags:
 
 <b style="font-size:24px;">O</b>ften we are developing an application that interacts with the user asking for the password and if he is doing it in the presence of someone or recording a video, the password will appear.
 
-On most systems like [UNIX](https://terminalroot.com/tags#unix) this is already hidden by default. So let's see how to do it with [C++](https://terminalroot.com/tags#cpp) .
+On most systems like [UNIX](https://en.terminalroot.com.br/tags#unix) this is already hidden by default. So let's see how to do it with [C++](https://en.terminalroot.com.br/tags#cpp) .
 
 ---
 
@@ -29,9 +29,9 @@ For this we will need to include the following headers:
 
 `iostream` is already known and commonly used by us.
 
-`termios.h` is a library that contains the definitions used by the I/O interfaces of [terminal](https://terminalroot.com/tags#terminal) , it will be with it that we will hide the typed.
+`termios.h` is a library that contains the definitions used by the I/O interfaces of [terminal](https://en.terminalroot.com.br/tags#terminal) , it will be with it that we will hide the typed.
 
-And `unistd.h` is a library that provides access to the POSIX operating system API and makes it compatible with any [operating system](https://terminalroot.com/tags#os) and [compiler](https: //terminalroot.com/tags#gcc).
+And `unistd.h` is a library that provides access to the POSIX operating system API and makes it compatible with any [operating system](https://en.terminalroot.com.br/tags#os) and [compiler](https: //terminalroot.com/tags#gcc).
 
 After adding the headers, just:
 + Instantiate `termios`
@@ -122,7 +122,7 @@ We can see that the command in the terminal `stty -echo` (to hide the data typed
 ---
 
 # Displaying asterisks instead of empty or letters
-I see a lot of people asking this question on [StackOverflow](https://stackoverflow.com/) and honestly I've never seen an effective solution that actually solves it the way one wants, not even using the `curses.h` library(Note, `curses.h`, also compiles with: `-lcurses -ltinfo`, not [NCURSES](https://terminalroot.com/tags#ncurses)) .
+I see a lot of people asking this question on [StackOverflow](https://stackoverflow.com/) and honestly I've never seen an effective solution that actually solves it the way one wants, not even using the `curses.h` library(Note, `curses.h`, also compiles with: `-lcurses -ltinfo`, not [NCURSES](https://en.terminalroot.com.br/tags#ncurses)) .
 
 So, I created a way that solves this in a simple way, using `do while`, excluding `getline()` and using `getchar()` instead:
 > Only the magic is on the line: `newt.c_lflag &= 'a';`, I replaced the `~ECHO` with any letter/character, in this `'a'`.

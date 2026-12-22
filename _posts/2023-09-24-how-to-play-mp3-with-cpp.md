@@ -11,7 +11,7 @@ tags:
 
 ![{{ page.title }}]({{ page.image }} '{{ page.description }}')
 
-In this article/video we will see a code with [OOP](https://en.wikipedia.org/wiki/Object-oriented_programming) on how to play [MP3](https://terminalroot.com/tags#multimidia) with [C++](https://terminalroot.com/tags#cpp), there are other libraries that also do this, some others only play [WAV](https://pt.wikipedia.org/wiki/WAV), for example, the [gamedev](https://terminalroot.com/tags#gamedev) libraries.
+In this article/video we will see a code with [OOP](https://en.wikipedia.org/wiki/Object-oriented_programming) on how to play [MP3](https://en.terminalroot.com.br/tags#multimidia) with [C++](https://en.terminalroot.com.br/tags#cpp), there are other libraries that also do this, some others only play [WAV](https://pt.wikipedia.org/wiki/WAV), for example, the [gamedev](https://en.terminalroot.com.br/tags#gamedev) libraries.
 
 First of all we need to know which libraries we need to know the differences between: [Mpg123](https://www.mpg123.de/), [LibMPG123](https://www.mpg123.de/api/) and [Libao](https://xiph.org/ao/):
 

@@ -20,10 +20,10 @@ TUI (Terminal User Interface) applications are growing day by day. And for you t
 To use Tabulate in your applications, just install it on your system and for that you will need the following dependencies:
 > Usually C++ programmers already have them all installed, but just in case... 😃
 
-+ Compiler [C++](https://terminalroot.com/tags#cpp): [g++](https://terminalroot.com/tags#gcc) or [clang++](https://terminalroot.com/tags#clang)
-+ [CMake](https://terminalroot.com/tags#cmake)
-+ [GNU Make](https://terminalroot.com/tags#make)
-+ [Git](https://terminalroot.com/tags#git)
++ Compiler [C++](https://en.terminalroot.com.br/tags#cpp): [g++](https://en.terminalroot.com.br/tags#gcc) or [clang++](https://en.terminalroot.com.br/tags#clang)
++ [CMake](https://en.terminalroot.com.br/tags#cmake)
++ [GNU Make](https://en.terminalroot.com.br/tags#make)
++ [Git](https://en.terminalroot.com.br/tags#git)
 
 After that, just clone and install with the following commands:
 

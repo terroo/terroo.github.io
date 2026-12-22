@@ -13,7 +13,7 @@ tags:
 
 ---
 
-In the previous post: [How to Connect to SQLite with Lua](https://terminalroot.com/how-to-connect-to-sqlite-with-lua/) we did the same procedure with [Lua](https://terminalroot.com/tags#lua). 
+In the previous post: [How to Connect to SQLite with Lua](https://en.terminalroot.com.br/how-to-connect-to-sqlite-with-lua/) we did the same procedure with [Lua](https://en.terminalroot.com.br/tags#lua). 
 
 In this article I will be a little shorter. That is, I will only post the code, as you can get SQLite installation and usage tips [here](https://www.sqlite.org/).
 

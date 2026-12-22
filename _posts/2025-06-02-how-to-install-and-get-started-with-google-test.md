@@ -13,7 +13,7 @@ tags:
 
 ---
 
-[Google Test](https://github.com/google/googletest) is a [C++](https://terminalroot.com/tags#sfml) unit testing framework developed by Google. It allows you to write automated tests, check conditions, group tests, use fixtures, and more.
+[Google Test](https://github.com/google/googletest) is a [C++](https://en.terminalroot.com.br/tags#sfml) unit testing framework developed by Google. It allows you to write automated tests, check conditions, group tests, use fixtures, and more.
 
 
 <!-- SQUARE - GAMES ROOT -->
@@ -29,22 +29,22 @@ data-ad-slot="5351066970"></ins>
 ---
 
 ## Installation
-**Dependencies**: Compiler: [Clang](https://terminalroot.com/how-to-install-the-new-version-of-clang-llvm-on-windows/), [GNU GCC](https://terminalroot.com/how-to-install-the-new-version-of-gcc-mingw-on-windows/), or [MSVC](https://terminalroot.com/how-to-compile-with-msvc-via-command-line/)
+**Dependencies**: Compiler: [Clang](https://en.terminalroot.com.br/how-to-install-the-new-version-of-clang-llvm-on-windows/), [GNU GCC](https://en.terminalroot.com.br/how-to-install-the-new-version-of-gcc-mingw-on-windows/), or [MSVC](https://en.terminalroot.com.br/how-to-compile-with-msvc-via-command-line/)
 
-### On [Windows](https://terminalroot.com/tags#windows)
+### On [Windows](https://en.terminalroot.com.br/tags#windows)
 > Via [WinGet](https://winstall.app/apps/Google.GoogleDrive)
 
 {% highlight bash %}
 winget install --id=Google.GoogleDrive  -e
 `{% endhighlight %}
 
-### On [Ubuntu](https://terminalroot.com/tags#gnulinux)
+### On [Ubuntu](https://en.terminalroot.com.br/tags#gnulinux)
 
 {% highlight bash %}
 sudo apt install googletest libgtest-dev
 {% endhighlight %}
 
-### On [Arch](https://terminalroot.com/meet-the-arch-hurd/)
+### On [Arch](https://en.terminalroot.com.br/meet-the-arch-hurd/)
 
 {% highlight bash %}
 sudo pacman -S googletest
@@ -135,7 +135,7 @@ Expected equality of these values:
 
 ---
 
-You can test all your functions, classes, and structs from any project, e.g., [SFML](https://terminalroot.com/sfml), [SDL](https://terminalroot.com/sdl), ... or any other type of project.
+You can test all your functions, classes, and structs from any project, e.g., [SFML](https://en.terminalroot.com.br/sfml), [SDL](https://en.terminalroot.com.br/sdl), ... or any other type of project.
 
 For more information, visit the repository: [https://github.com/google/googletest](https://github.com/google/googletest).
 

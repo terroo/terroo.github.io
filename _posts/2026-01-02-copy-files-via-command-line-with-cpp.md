@@ -16,7 +16,7 @@ tags:
 
 ---
 
-How about the convenience of copying files via the command line? You can quickly create your own command with [C++](https://terminalroot.com/tags#cpp).
+How about the convenience of copying files via the command line? You can quickly create your own command with [C++](https://en.terminalroot.com.br/tags#cpp).
 
 See the step-by-step guide below!
 

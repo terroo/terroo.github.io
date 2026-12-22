@@ -48,9 +48,9 @@ Below is an example video of Hyrland working:
 
 # Installation
 You can build Hyprland from scratch, for that you will need the build dependencies:
-+ [Git](https://terminalroot.com/tags#git)
-+ [g++](https://terminalroot.com/tags#gcc)
-+ [GNU Make](https://terminalroot.com/tags#make)
++ [Git](https://en.terminalroot.com.br/tags#git)
++ [g++](https://en.terminalroot.com.br/tags#gcc)
++ [GNU Make](https://en.terminalroot.com.br/tags#make)
 
 And then just clone, compile and install:
 
@@ -60,7 +60,7 @@ cd Hyrland
 sudo make install
 {% endhighlight %}
 
-There are binary packages for [Arch](https://terminalroot.com/how-to-install-aur-packages-via-yay-on-arch-linux/) and [NixOS](https://www.youtube.com/watch?v=J8uH_6WY3WA) see [here](https://github.com/vaxerski/Hyprland/wiki/Installation) more Details.
+There are binary packages for [Arch](https://en.terminalroot.com.br/how-to-install-aur-packages-via-yay-on-arch-linux/) and [NixOS](https://www.youtube.com/watch?v=J8uH_6WY3WA) see [here](https://github.com/vaxerski/Hyprland/wiki/Installation) more Details.
 
 ---
 

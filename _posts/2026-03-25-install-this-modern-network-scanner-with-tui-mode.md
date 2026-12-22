@@ -17,7 +17,7 @@ tags:
 
 If you've used tools like [nmap](https://terminalroot.com.br/2018/07/escaneado-redes-com-nmap.html) and found them heavy, verbose, or too slow for simple tasks, **Nibble** solves exactly that problem.
 
-**Nibble** is an open-source network scanner focused on simplicity, speed, and usability. It allows you to discover devices and services on your local network without needing to memorize complex commands or configure anything manually. It works on [GNU/Linux](https://terminalroot.com/tags#gnulinux), [macOS](https://terminalroot.com/tags#macos), and [Windows](https://terminalroot.com/tags#windows) (x86 and ARM).
+**Nibble** is an open-source network scanner focused on simplicity, speed, and usability. It allows you to discover devices and services on your local network without needing to memorize complex commands or configure anything manually. It works on [GNU/Linux](https://en.terminalroot.com.br/tags#gnulinux), [macOS](https://en.terminalroot.com.br/tags#macos), and [Windows](https://en.terminalroot.com.br/tags#windows) (x86 and ARM).
 
 ---
 

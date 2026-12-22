@@ -13,8 +13,8 @@ tags:
 
 ---
 
-Many people don't know, but it is possible to convert [C++](https://terminalroot.com/tags#cpp) code to [JavaScript](https://terminalroot.com/tags#javascript) using EmScripten. We have a video that shows how to install and use EmScripten:
-### [How to Transform your C/C++ Games into the Web with Emscripten (SDL2)](https://terminalroot.com/how-to-transform-your-games-into-c-cpp-for-the-web- with-emscripten-sdl2/).
+Many people don't know, but it is possible to convert [C++](https://en.terminalroot.com.br/tags#cpp) code to [JavaScript](https://en.terminalroot.com.br/tags#javascript) using EmScripten. We have a video that shows how to install and use EmScripten:
+### [How to Transform your C/C++ Games into the Web with Emscripten (SDL2)](https://en.terminalroot.com.br/how-to-transform-your-games-into-c-cpp-for-the-web- with-emscripten-sdl2/).
 
 However, the process requires a little more skill. For more information, access the Documentation on the Emscripten website about `bind.h`:
 + <https://emscripten.org/docs/api_reference/bind.h.html>

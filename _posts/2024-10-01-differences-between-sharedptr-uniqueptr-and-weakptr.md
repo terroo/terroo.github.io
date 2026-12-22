@@ -11,7 +11,7 @@ tags:
 
 ---
 
-Smart pointers in [C++](https://terminalroot.com/tags#cpp) (`std::shared_ptr`, `std::unique_ptr` and `std::weak_ptr`) are used to manage the automatic allocation and deallocation of memory, helping to avoid problems such as memory leaks and *dangling pointers* (pointers that point to a memory location that has already been deallocated).
+Smart pointers in [C++](https://en.terminalroot.com.br/tags#cpp) (`std::shared_ptr`, `std::unique_ptr` and `std::weak_ptr`) are used to manage the automatic allocation and deallocation of memory, helping to avoid problems such as memory leaks and *dangling pointers* (pointers that point to a memory location that has already been deallocated).
 
 Let's see the difference between the main smart pointers!
 

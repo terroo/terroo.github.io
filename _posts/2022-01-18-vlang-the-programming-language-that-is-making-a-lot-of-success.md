@@ -15,7 +15,7 @@ tags:
 
 ---
 
-**V** or **Vlang** is a [programming language](https://terminalroot.com/hello-world-in-25-programming-languages-proposal-docs-and-links/) : compiled, general-purpose and statically typed . Launched as an open source project in June 2019 by Alex Medvedniko.
+**V** or **Vlang** is a [programming language](https://en.terminalroot.com.br/hello-world-in-25-programming-languages-proposal-docs-and-links/) : compiled, general-purpose and statically typed . Launched as an open source project in June 2019 by Alex Medvedniko.
 
 Designed for performance, security and fast compilation. The compiler is written in **V** and is less than 1MB, it is capable of compiling in less than a second about 1 million lines of code with zero library dependencies.
 
@@ -23,7 +23,7 @@ You can learn everything about the language just by reading the documentation in
 
 This results in simple, readable and maintainable code.
 
-Although simple, V gives a lot of power to the developer and can be used in practically all fields, including systems programming: [Web Development](https://terminalroot.com/tags#desenvolvimentoweb), [Game Development](https://terminalroot.com/tags#games), [Graphic Interfaces](https://terminalroot.com/tags/#gui), Mobile, [Science](https://terminalroot.com .br/tags/#ciencia), Embedded Systems, Tools, etc.
+Although simple, V gives a lot of power to the developer and can be used in practically all fields, including systems programming: [Web Development](https://en.terminalroot.com.br/tags#desenvolvimentoweb), [Game Development](https://en.terminalroot.com.br/tags#games), [Graphic Interfaces](https://en.terminalroot.com.br/tags/#gui), Mobile, [Science](https://en.terminalroot.com.br .br/tags/#ciencia), Embedded Systems, Tools, etc.
 
 
 <!-- SQUARE - GAMES ROOT -->
@@ -39,8 +39,8 @@ data-ad-slot="5351066970"></ins>
 ---
 
 # Installation
-You can install using V on almost all possible operating systems, such as: [Linux](https://terminalroot.com/tags#linux), [macOS](https://terminalroot.com/tags# macos), [Windows](https://terminalroot.com/tags#windows), [\*BSD](https://terminalroot.com/tags#bsd), Solaris, WSL, Android, Raspbian , ...
-> You will need: [Git](https://terminalroot.com/tags#git), [gcc](https://terminalroot.com/tags#gcc) and [Make](https:/ /terminalroot.com/tags#make) .
+You can install using V on almost all possible operating systems, such as: [Linux](https://en.terminalroot.com.br/tags#linux), [macOS](https://en.terminalroot.com.br/tags# macos), [Windows](https://en.terminalroot.com.br/tags#windows), [\*BSD](https://en.terminalroot.com.br/tags#bsd), Solaris, WSL, Android, Raspbian , ...
+> You will need: [Git](https://en.terminalroot.com.br/tags#git), [gcc](https://en.terminalroot.com.br/tags#gcc) and [Make](https:/ /terminalroot.com/tags#make) .
 
 To install use the commands below in order:
 {% highlight sh %}
@@ -62,7 +62,7 @@ v version
 ---
 
 # Hello Vlang!
-Let's test a [Hello, World!](https://terminalroot.com/hello-world-in-25-programming-languages-proposal-docs-and-links/) . Create a `.v` file, eg `nvim hello.v` and insert this code:
+Let's test a [Hello, World!](https://en.terminalroot.com.br/hello-world-in-25-programming-languages-proposal-docs-and-links/) . Create a `.v` file, eg `nvim hello.v` and insert this code:
 {% highlight vlang %}
 fn main() {
   println('Hello Vlang!')
@@ -84,8 +84,8 @@ v hello.v
 ---
 
 # Customizing your IDE/Editor with Highlight for Vlang
-+ For [Vim](https://terminalroot.com/tags#vim) or [Neovim](https://terminalroot.com/tags#neovim) install [this plugin](https://github. com/ollykel/v-vim);
-+ For [VSCode](https://terminalroot.com/tags#vscode) use [this](https://marketplace.visualstudio.com/items?itemName=vlanguage.vscode-vlang) extension;
++ For [Vim](https://en.terminalroot.com.br/tags#vim) or [Neovim](https://en.terminalroot.com.br/tags#neovim) install [this plugin](https://github. com/ollykel/v-vim);
++ For [VSCode](https://en.terminalroot.com.br/tags#vscode) use [this](https://marketplace.visualstudio.com/items?itemName=vlanguage.vscode-vlang) extension;
 + And also for [Emacs](https://github.com/damon-kwok/v-mode) and for [Sublime](https://github.com/elliotchance/vlang-sublime).
 
 
@@ -104,7 +104,7 @@ data-ad-slot="8549252987"></ins>
 ---
 
 # Translating according to other languages
-If you are used to [C++](https://terminalroot.com/tags#cpp) this mini table shows operations in Vlang similar to C++:
+If you are used to [C++](https://en.terminalroot.com.br/tags#cpp) this mini table shows operations in Vlang similar to C++:
 
 | C++ | Vlang |
 |---|---|
@@ -113,7 +113,7 @@ If you are used to [C++](https://terminalroot.com/tags#cpp) this mini table show
 | `s.push_back("awesome");` | `s << 'awesome'` |
 | `std::cout << s.size();` | `println(s.len)` |
 
-You may notice that Vlang is very similar to [Go/Golang](https://terminalroot.com/tags#go) . See [this table](https://github.com/vlang/v/wiki/V-for-Go-developers) for comparison.
+You may notice that Vlang is very similar to [Go/Golang](https://en.terminalroot.com.br/tags#go) . See [this table](https://github.com/vlang/v/wiki/V-for-Go-developers) for comparison.
 
 ---
 

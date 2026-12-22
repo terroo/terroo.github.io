@@ -15,22 +15,22 @@ tags:
 
 ---
 
-[C#](https://terminalroot.com/tags#csharp) is a strong-type, multiparadigm programming language developed by Microsoft as part of the .NET platform.
+[C#](https://en.terminalroot.com.br/tags#csharp) is a strong-type, multiparadigm programming language developed by Microsoft as part of the .NET platform.
 
-Its syntax is object-oriented and was based on [C++](https://terminalroot.com/tags#cpp), but it includes many influences from other programming languages, such as Object Pascal and, mainly, [Java]( https://terminalroot.com/tags#java), the latter being its biggest competitor.
+Its syntax is object-oriented and was based on [C++](https://en.terminalroot.com.br/tags#cpp), but it includes many influences from other programming languages, such as Object Pascal and, mainly, [Java]( https://en.terminalroot.com.br/tags#java), the latter being its biggest competitor.
 
-In this article we will see how to install on any [Distribution](https://terminalroot.com/tags#distros) [GNU](https://terminalroot.com/tags#gnu)/[Linux](https: //terminalroot.com/tags#linux) .
+In this article we will see how to install on any [Distribution](https://en.terminalroot.com.br/tags#distros) [GNU](https://en.terminalroot.com.br/tags#gnu)/[Linux](https: //terminalroot.com/tags#linux) .
 
 ---
 
-# 01. Download the [Bash](https://terminalroot.com/tags#bash) installation script
+# 01. Download the [Bash](https://en.terminalroot.com.br/tags#bash) installation script
 
 With [wget](https://www.gnu.org/software/wget/)
 {% highlight bash %}
 wget https://dot.net/v1/dotnet-install.sh
 {% endhighlight %}
 
-or with [cURL](https://terminalroot.com/12-tips-for-you-to-use-commando-curl-as-a-ninja/)
+or with [cURL](https://en.terminalroot.com.br/12-tips-for-you-to-use-commando-curl-as-a-ninja/)
 {% highlight bash %}
 curl -LO https://dot.net/v1/dotnet-install.sh
 {% endhighlight %}
@@ -78,7 +78,7 @@ dotnet --help
 
 ---
 
-# 07. Create a test [Hello, World!](https://terminalroot.com/hello-world-in-25-programming-languages-proposal-docs-and-links/), and run it!
+# 07. Create a test [Hello, World!](https://en.terminalroot.com.br/hello-world-in-25-programming-languages-proposal-docs-and-links/), and run it!
 Create a new project
 {% highlight bash %}
 dotnet new console -o HelloWorld
@@ -94,7 +94,7 @@ dotnet run
 ---
 
 # Useful links
-+ <https://terminalroot.com/how-to-install-csharp-on-ubuntu-and-getting-started/>
++ <https://en.terminalroot.com.br/how-to-install-csharp-on-ubuntu-and-getting-started/>
 + <https://github.com/terroo/langs-test-loop/blob/main/round2/main.cs>
 + <https://learn.microsoft.com/en-us/dotnet/core/install/linux-scripted-manual>
 + <https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu>

@@ -15,11 +15,11 @@ tags:
 
 ---
 
-Here on [blog](https://terminalroot.com/) what else is content about [graphics for terminal](https://terminalroot.com/tags#terminal)(TUI, **T**erminal **U**ser **I**nterface) and [command line](https://terminalroot.com/tags#comandos), this blog lives up to its name 😎 .
+Here on [blog](https://en.terminalroot.com.br/) what else is content about [graphics for terminal](https://en.terminalroot.com.br/tags#terminal)(TUI, **T**erminal **U**ser **I**nterface) and [command line](https://en.terminalroot.com.br/tags#comandos), this blog lives up to its name 😎 .
 
-And today we are going to increase this content by indicating some [games](https://terminalroot.com/tags#games) and [animations](https://terminalroot.com/tags#unixporn) in the terminal that serve for purposes such as: fun, learning and studying the source code.
+And today we are going to increase this content by indicating some [games](https://en.terminalroot.com.br/tags#games) and [animations](https://en.terminalroot.com.br/tags#unixporn) in the terminal that serve for purposes such as: fun, learning and studying the source code.
 
-And in this case, we will indicate 4 software written in [C++](https://terminalroot.com/tags#cpp) that have an easy to understand code.
+And in this case, we will indicate 4 software written in [C++](https://en.terminalroot.com.br/tags#cpp) that have an easy to understand code.
 
 Let's go to these 4 tips!
 
@@ -32,11 +32,11 @@ Let's go to these 4 tips!
 
 [2048](https://en.wikipedia.org/wiki/2048_(video_game)) is a puzzle game created in March 2014 by Italian developer Gabriele Cirulli, in which the objective is to slide numbered pieces in a grid, combining them and create a tile with the number 2048.
 
-**2048.cpp** is the version of this game written in [C++](https://terminalroot.com/tags#cpp) . To compile you will need the following tools:
-+ [Git](https://terminalroot.com/tags#git)
-+ [g++](https://terminalroot.com/tags#gcc) or [clang++](https://terminalroot.com/tags#clang)
-+ [cmake](https://terminalroot.com/tags#cmake)
-+ and [GNU Makefile](https://terminalroot.com/tags#make)
+**2048.cpp** is the version of this game written in [C++](https://en.terminalroot.com.br/tags#cpp) . To compile you will need the following tools:
++ [Git](https://en.terminalroot.com.br/tags#git)
++ [g++](https://en.terminalroot.com.br/tags#gcc) or [clang++](https://en.terminalroot.com.br/tags#clang)
++ [cmake](https://en.terminalroot.com.br/tags#cmake)
++ and [GNU Makefile](https://en.terminalroot.com.br/tags#make)
 
 After having the compile-time dependencies, now just clone, build and install with the following commands:
 {% highlight cpp %}
@@ -126,9 +126,9 @@ rm -rf 2048.cpp
 {% endhighlight %}
 And then when you want to play it, just run the command `2048` in the terminal.
 
-> There is an option to compile with [Meson](https://terminalroot.com/tags#meson) for more information see [repository](https://github.com/plibither8/2048.cpp) .
+> There is an option to compile with [Meson](https://en.terminalroot.com.br/tags#meson) for more information see [repository](https://github.com/plibither8/2048.cpp) .
 
-Also know another alternative to *2048.cpp* a *2048* made in [C](https://terminalroot.com/tags#linguagemc): [2048-in-terminal](https://github.com/alewmoose/2048-in-terminal).
+Also know another alternative to *2048.cpp* a *2048* made in [C](https://en.terminalroot.com.br/tags#linguagemc): [2048-in-terminal](https://github.com/alewmoose/2048-in-terminal).
 
 
 <!-- SQUARE - GAMES ROOT -->
@@ -150,13 +150,13 @@ data-ad-slot="5351066970"></ins>
 
 The game is a *side-scroller* where the player controls a bird, trying to fly between columns of green pipes without hitting them.
 
-**Ascii Bird** is a game based on Flappy Bird made with the library [NCURSES](https://terminalroot.com/tags#ncurses) created using only the characters from the table [ASCII](https://en. wikipedia.org/wiki/ASCII).
+**Ascii Bird** is a game based on Flappy Bird made with the library [NCURSES](https://en.terminalroot.com.br/tags#ncurses) created using only the characters from the table [ASCII](https://en. wikipedia.org/wiki/ASCII).
 
 You will need the following tools to be able to build on your system:
-+ [NCURSES](https://terminalroot.com/ncurses)
-+ [Git](https://terminalroot.com/tags#git)
-+ [g++](https://terminalroot.com/tags#gcc) or [clang++](https://terminalroot.com/tags#clang)
-+ and [GNU Makefile](https://terminalroot.com/tags#make)
++ [NCURSES](https://en.terminalroot.com.br/ncurses)
++ [Git](https://en.terminalroot.com.br/tags#git)
++ [g++](https://en.terminalroot.com.br/tags#gcc) or [clang++](https://en.terminalroot.com.br/tags#clang)
++ and [GNU Makefile](https://en.terminalroot.com.br/tags#make)
 
 After that run the commands:
 {% highlight sh %}
@@ -211,9 +211,9 @@ They can compete against another player by controlling a second racket on the op
 
 Pong was manufactured by Atari and originally released in 1972. It was one of the first successful arcade video games in the world.
 
-There are several *remakes* of Pong, one of them is Pong written in [C++](https://terminalroot.com/tags#cpp) and [NCURSES](https://terminalroot.com/ncurses) .
+There are several *remakes* of Pong, one of them is Pong written in [C++](https://en.terminalroot.com.br/tags#cpp) and [NCURSES](https://en.terminalroot.com.br/ncurses) .
 
-To install, remember to have the build dependencies: [Git](https://terminalroot.com/tags#git), [g++](https://terminalroot.com/tags#g++) and [GNU Make](https://terminalroot.com/tags#makefile) .
+To install, remember to have the build dependencies: [Git](https://en.terminalroot.com.br/tags#git), [g++](https://en.terminalroot.com.br/tags#g++) and [GNU Make](https://en.terminalroot.com.br/tags#makefile) .
 
 To install, run:
 {% highlight cpp %}
@@ -227,7 +227,7 @@ After compiled, run: `./pong` and use the keys **w**, **a**, **s** and **d** for
 
 ![Pong C++](https://github.com/zacharyvincze/Pong/raw/master/screenshots/pong.png)
 
-An alternative to this Pong is the **PongC** made in [C](https://terminalroot.com/tags#linguagemc) that can be accessed [here](https://github.com/Entalpi/PongC ) .
+An alternative to this Pong is the **PongC** made in [C](https://en.terminalroot.com.br/tags#linguagemc) that can be accessed [here](https://github.com/Entalpi/PongC ) .
 
 ---
 
@@ -237,9 +237,9 @@ An alternative to this Pong is the **PongC** made in [C](https://terminalroot.co
 You will ask:
 > *— Why the hell do I want to watch rain in the terminal?*
 
-Well, this is really a legitimate question, but there is a culture called: [unixporn](https://terminalroot.com/tags#unixporn) who like to use these resources to improve their *rice* (term used to represent the combination of desktop environment customizations in a different way).
+Well, this is really a legitimate question, but there is a culture called: [unixporn](https://en.terminalroot.com.br/tags#unixporn) who like to use these resources to improve their *rice* (term used to represent the combination of desktop environment customizations in a different way).
 
-We have [some articles](https://terminalroot.com/tags#unixporn) in this regard and for more information [click this link](https://terminalroot.com/tags#unixporn) .
+We have [some articles](https://en.terminalroot.com.br/tags#unixporn) in this regard and for more information [click this link](https://en.terminalroot.com.br/tags#unixporn) .
 
 If you want to reproduce this rain in the terminal, install the dependencies(`git`, `gcc` and `make`). And then clone:
 {% highlight sh %}
@@ -280,7 +280,7 @@ mkdir -p ~/.local/bin
 {% endhighlight %}
 
 Then add that directory to your `$PATH` variable:
-> To [Bash](https://terminalroot.com/tags#shellscript)
+> To [Bash](https://en.terminalroot.com.br/tags#shellscript)
 {% highlight sh %}
 echo '${HOME}/.local/bin:${PATH}' >> ~/.bashrc
 {% endhighlight %}

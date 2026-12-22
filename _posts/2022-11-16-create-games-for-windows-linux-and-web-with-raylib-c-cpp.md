@@ -13,12 +13,12 @@ tags:
 
 ![{{ page.title }}]({{ page.image }} '{{ page.description }}')
 
-🔊 **Raylib** is a library used for [game development](https://terminalroot.com/tags#gamedev), however, there are other areas of application. Despite having native support for [C](https://terminalroot.com/tags#linguagemc)/[C++](https://terminalroot.com/tags#cpp), it is possible to use it in other programming languages such as: [Lua](https://terminalroot.com/tags#lua), [Golang](https://terminalroot.com/tags#go), [C#](https: //terminalroot.com/tags#csharp), [Python](https://terminalroot.com/tags#python), [PHP](https://terminalroot.com/tags#php) , [Java](https://terminalroot.com/tags#java) and among others.
+🔊 **Raylib** is a library used for [game development](https://en.terminalroot.com.br/tags#gamedev), however, there are other areas of application. Despite having native support for [C](https://en.terminalroot.com.br/tags#linguagemc)/[C++](https://en.terminalroot.com.br/tags#cpp), it is possible to use it in other programming languages such as: [Lua](https://en.terminalroot.com.br/tags#lua), [Golang](https://en.terminalroot.com.br/tags#go), [C#](https: //terminalroot.com/tags#csharp), [Python](https://en.terminalroot.com.br/tags#python), [PHP](https://en.terminalroot.com.br/tags#php) , [Java](https://en.terminalroot.com.br/tags#java) and among others.
 
 Some features of Raylib are:
 + It does not have a clickable interface, it is a library for programmers who like to write code;
-+ Multiplatform available for: [Windows](https://terminalroot.com/tags#windows), [GNU](https://terminalroot.com/tags#gnu)/[Linux](https://terminalroot.com/tags#linux), [macOS](https://terminalroot.com/tags#macos), [Android](https://terminalroot.com/tags#android), [HTML5](https://terminalroot.com/tags#html) and among others;
-+ Written in [C99](https://terminalroot.com/tags#clanguage) ;
++ Multiplatform available for: [Windows](https://en.terminalroot.com.br/tags#windows), [GNU](https://en.terminalroot.com.br/tags#gnu)/[Linux](https://en.terminalroot.com.br/tags#linux), [macOS](https://en.terminalroot.com.br/tags#macos), [Android](https://en.terminalroot.com.br/tags#android), [HTML5](https://en.terminalroot.com.br/tags#html) and among others;
++ Written in [C99](https://en.terminalroot.com.br/tags#clanguage) ;
 + Supports 2D and 3D graphics;
 + It's easy, simple and differentiated!
 

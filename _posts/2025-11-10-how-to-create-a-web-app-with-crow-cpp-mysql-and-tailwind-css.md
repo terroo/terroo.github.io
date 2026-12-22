@@ -15,7 +15,7 @@ tags:
 
 ---
 
-Watch the series/playlist containing 9 videos that show step-by-step how to develop a web application for task management with [Crow C++](https://terminalroot.com/tags#crow), [MySQL](https://terminalroot.com/tags#mysql), and [Tailwind CSS](https://terminalroot.com/tags#css).
+Watch the series/playlist containing 9 videos that show step-by-step how to develop a web application for task management with [Crow C++](https://en.terminalroot.com.br/tags#crow), [MySQL](https://en.terminalroot.com.br/tags#mysql), and [Tailwind CSS](https://en.terminalroot.com.br/tags#css).
 
 ## [📹 Playlist](https://www.youtube.com/watch?v=8rUIkUj7fjk&list=PLUJBQEDDLNcmn_qxFhZYa02Y_gHDBXfly&index=24)
 ### [▶︎•၊၊||၊|။||||။၊|။•](https://www.youtube.com/watch?v=8rUIkUj7fjk&list=PLUJBQEDDLNcmn_qxFhZYa02Y_gHDBXfly&index=24)
@@ -31,7 +31,7 @@ Watch the series/playlist containing 9 videos that show step-by-step how to deve
 ## 🪟 Windows:
 
 ### ▶️ Install:
-1. [How to Install Crow and C++ on Windows](https://terminalroot.com/how-to-install-crow-cpp-on-windows/)
+1. [How to Install Crow and C++ on Windows](https://en.terminalroot.com.br/how-to-install-crow-cpp-on-windows/)
 2. [Install MySQL on Windows](https://terminalroot.com.br/2023/05/como-instalar-o-apache-php-8-e-mysql-no-windows.html#mysql)
 3. [How to Connect to MySQL with C/C++ on Windows](https://terminalroot.com.br/2023/09/como-conectar-ao-mysql-com-c-cpp-no-windows.html)
 
@@ -83,7 +83,7 @@ app.exe
 > macOS, GNU/Linux, \*BSD, Haiku,...
 
 ### ▶️ Install:
-1. [How to Install Crow and C++ on Apache](https://terminalroot.com/how-to-run-crow-cpp-with-apache/)
+1. [How to Install Crow and C++ on Apache](https://en.terminalroot.com.br/how-to-run-crow-cpp-with-apache/)
 2. [Install MySQL](https://terminalroot.com.br/2023/03/como-instalar-mariadb-mysql-no-ubuntu-2210.html)
 3. [Install the C/C++ Connector](https://terminalroot.com.br/2023/10/como-conectar-mysql-com-c-cpp-no-ubuntu-e-qualquer-distro.html)
 
@@ -114,7 +114,7 @@ mysql -u root -p < cpp.sql
 {% endhighlight %}
 
 ### 🏗️ Compile:
-> With [CMake](https://terminalroot.com/tags#cmake).
+> With [CMake](https://en.terminalroot.com.br/tags#cmake).
 
 {% highlight bash %}
 cmake -B build .

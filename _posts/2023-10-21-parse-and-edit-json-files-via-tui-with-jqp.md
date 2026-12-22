@@ -13,9 +13,9 @@ tags:
 
 ---
 
-**jpq** is a [TUI](https://terminalroot.com/tags#tui) utility, written in [Golang](https://terminalroot.com/tags#go) for editing and view [JSON](https://terminalroot.com/tags#json) files, in short it is a TUI for the [jq](https://jqlang.github.io/jq/) command.
+**jpq** is a [TUI](https://en.terminalroot.com.br/tags#tui) utility, written in [Golang](https://en.terminalroot.com.br/tags#go) for editing and view [JSON](https://en.terminalroot.com.br/tags#json) files, in short it is a TUI for the [jq](https://jqlang.github.io/jq/) command.
 
-We have already published a similar utility written in [C++](https://terminalroot.com/tags#cpp), if you are interested in also learning about it, [click here](https://terminalroot.com/view-json-interactively-from-the-terminal/) to learn more!
+We have already published a similar utility written in [C++](https://en.terminalroot.com.br/tags#cpp), if you are interested in also learning about it, [click here](https://en.terminalroot.com.br/view-json-interactively-from-the-terminal/) to learn more!
 
 # Installation
 First of all you will need [Go](https://go.dev/) installed on your system.

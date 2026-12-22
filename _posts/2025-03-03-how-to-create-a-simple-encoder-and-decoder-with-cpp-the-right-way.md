@@ -15,7 +15,7 @@ tags:
 
 A while ago I posted on [Shorts](https://www.youtube.com/shorts/AIp14SlwrPQ), [Reels](https://www.instagram.com/p/DDvS9cRS8O8/) and [Tik Tok](https://www.tiktok.com/@terminalroot/video/7449902173179088133) a code that created a simple and fast way to encode and decode *strings* that can be used for countless situations where people only expect encoders like: [base64](https://en.wikipedia.org/wiki/Base64), for example.
 
-Therefore, this method makes it a little more difficult to know which algorithm to use to decode. The [C++](https://terminalroot.com/tags#cpp) code was summarized as follows:
+Therefore, this method makes it a little more difficult to know which algorithm to use to decode. The [C++](https://en.terminalroot.com.br/tags#cpp) code was summarized as follows:
 
 
 <!-- SQUARE - GAMES ROOT -->
@@ -100,7 +100,7 @@ int main(int argc, char **argv) {
 {% endhighlight %}
 Now if you copy the encoded result you can use it to decode in another implementation without having a *stack smashing*.
 
-To confirm this, you can use [flags](https://terminalroot.com/10-flags-and-parameters-tips-for-gnu-gcc/) that check if there was a memory violation, for example:
+To confirm this, you can use [flags](https://en.terminalroot.com.br/10-flags-and-parameters-tips-for-gnu-gcc/) that check if there was a memory violation, for example:
 {% highlight bash %}
 g++ -g -Wpedantic -Wall -Werror -fsanitize=address encode.cpp
 {% endhighlight %}

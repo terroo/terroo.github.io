@@ -14,7 +14,7 @@ tags:
 
 ---
 
-I made the [Google Chrome](https://terminalroot.com/tags#chrome) version of Dinosaur Game with [C++](https://terminalroot.com/tags#cpp) and [SFML](https://terminalroot.com/tags#sfml).
+I made the [Google Chrome](https://en.terminalroot.com.br/tags#chrome) version of Dinosaur Game with [C++](https://en.terminalroot.com.br/tags#cpp) and [SFML](https://en.terminalroot.com.br/tags#sfml).
 
 I added several details, such as:
 + Day and night effect;

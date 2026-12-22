@@ -13,12 +13,12 @@ tags:
 
 ---
 
-In this post we are going to see how to parse [CSV](https://support.google.com/google-ads/answer/9004364) with [C++](https://terminalroot.com/tags#cpp) without any ready-made library for this and use some modern tools and resources, such as:
+In this post we are going to see how to parse [CSV](https://support.google.com/google-ads/answer/9004364) with [C++](https://en.terminalroot.com.br/tags#cpp) without any ready-made library for this and use some modern tools and resources, such as:
 + [C++23](https://en.cppreference.com/w/cpp/23)
 + [Using `fmtlib`](https://github.com/fmtlib/fmt)
 + [Safe memory](https://en.cppreference.com/w/cpp/header/memory)
 + [Static analysis](https://en.cppreference.com/book/intro/smart_pointers)
-+ [CMake](https://terminalroot.com/tags#cmake)
++ [CMake](https://en.terminalroot.com.br/tags#cmake)
 
 ---
 
@@ -41,11 +41,11 @@ Brian Kernighan,1977,AWK,brian@kernighan.org
 Anonymous,,,anom@null.net
 {% endhighlight %}
 
-The code below uses `strsep` instead of [strtok](https://terminalroot.com/how-to-easily-create-tokens-with-cpp-and-c/) as we saw [in this article](https://terminalroot.com/how-to-easily-create-tokens-with-cpp-and-c/), to notice the difference I suggest replacing those with `strsep(&buf, delim)` by `strtok(NULL, delim)` and note that the line that has empty data will have incorrect data.
+The code below uses `strsep` instead of [strtok](https://en.terminalroot.com.br/how-to-easily-create-tokens-with-cpp-and-c/) as we saw [in this article](https://en.terminalroot.com.br/how-to-easily-create-tokens-with-cpp-and-c/), to notice the difference I suggest replacing those with `strsep(&buf, delim)` by `strtok(NULL, delim)` and note that the line that has empty data will have incorrect data.
 
 ---
 
-# Code [C++](https://terminalroot.com/tags#cpp)
+# Code [C++](https://en.terminalroot.com.br/tags#cpp)
 
 {% highlight bash %}
 mkdir cppsv

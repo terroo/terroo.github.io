@@ -16,13 +16,13 @@ tags:
 
 ---  
 
-[Crow C++](https://crowcpp.org/) is a [C++](https://terminalroot.com/tags#cpp) framework for creating [HTTP](https://terminalroot.com/tags#desenvolvimentoweb) web services or Websockets. It uses routing similar to [Flask](https://github.com/pallets/flask) from [Python](https://terminalroot.com/tags#python), making it easy to use.  
+[Crow C++](https://crowcpp.org/) is a [C++](https://en.terminalroot.com.br/tags#cpp) framework for creating [HTTP](https://en.terminalroot.com.br/tags#desenvolvimentoweb) web services or Websockets. It uses routing similar to [Flask](https://github.com/pallets/flask) from [Python](https://en.terminalroot.com.br/tags#python), making it easy to use.  
 
 For more information, [watch the video we made about Crow](https://youtu.be/5gyQ5MLhVIs).  
 
-The [Crow documentation](https://crowcpp.org/master/) recommends using [Conan](https://terminalroot.com/conan-a-package-manager-for-cc/) or [vcpkg](https://vcpkg.io/en/), but these package managers for [C](https://terminalroot.com.br/c) and [C++](https://terminalroot.com.br/cpp) are not very user-friendly, so...  
+The [Crow documentation](https://crowcpp.org/master/) recommends using [Conan](https://en.terminalroot.com.br/conan-a-package-manager-for-cc/) or [vcpkg](https://vcpkg.io/en/), but these package managers for [C](https://terminalroot.com.br/c) and [C++](https://terminalroot.com.br/cpp) are not very user-friendly, so...  
 
-In this article, we'll see how to install and run Crow on [Windows](https://terminalroot.com/tags#windows) from scratch—and make it WORK!  
+In this article, we'll see how to install and run Crow on [Windows](https://en.terminalroot.com.br/tags#windows) from scratch—and make it WORK!  
 
 
 <!-- SQUARE - GAMES ROOT -->
@@ -47,7 +47,7 @@ Before anything else, you'll need the following tools installed on your system.
 + [GCC](https://terminalroot.com.br/2025/05/como-instalar-a-nova-versao-do-gcc-mingw-no-windows.html)  
 + [Clang](https://terminalroot.com.br/2025/05/como-instalar-a-nova-versao-do-clang-llvm-no-windows.html)  
 
-Using [WinGet](https://learn.microsoft.com/pt-br/windows/msix/app-installer/install-update-app-installer), you can install them via [PowerShell](https://terminalroot.com/tags#powershell) with these commands:  
+Using [WinGet](https://learn.microsoft.com/pt-br/windows/msix/app-installer/install-update-app-installer), you can install them via [PowerShell](https://en.terminalroot.com.br/tags#powershell) with these commands:  
 
 {% highlight powershell %}
 winget install --id Git.Git -e --source winget  
@@ -57,7 +57,7 @@ winget install -e --id Python.Python.3.11 --scope machine
 {% endhighlight %}
 
 Only [GCC](https://terminalroot.com.br/2025/05/como-instalar-a-nova-versao-do-gcc-mingw-no-windows.html) requires following the [tutorial](https://terminalroot.com.br/2025/05/como-instalar-a-nova-versao-do-gcc-mingw-no-windows.html).  
-> Note: After installing it, there's a [CMake](https://terminalroot.com/tags#cmake) inside the `MinGW` folder. To ensure version compatibility, rename `cmake` to something else.  
+> Note: After installing it, there's a [CMake](https://en.terminalroot.com.br/tags#cmake) inside the `MinGW` folder. To ensure version compatibility, rename `cmake` to something else.  
 
 Example: If you run `Get-Command cmake` in the [terminal](https://terminalroot.com.br/2023/04/melhore-seu-desempenho-utilizando-o-windows-terminal.html), it will show this path:  
 
@@ -133,7 +133,7 @@ cd Crow
 
 ### 🛠️ Now Let’s Compile **Crow** Along with **ASIO**  
 
-I organize all my includes in a folder on the `C:\` drive, similar to how Unix uses `/usr/include`. On [Windows](https://terminalroot.com/tags#windows), I store everything (SFML3, SFML2, tmxlite, FFmpeg, etc.) in `C:\Includes`.  
+I organize all my includes in a folder on the `C:\` drive, similar to how Unix uses `/usr/include`. On [Windows](https://en.terminalroot.com.br/tags#windows), I store everything (SFML3, SFML2, tmxlite, FFmpeg, etc.) in `C:\Includes`.  
 
 So, create this folder and a subfolder `C:\Includes\crow` with this command, as we'll install Crow and ASIO there:  
 
@@ -259,7 +259,7 @@ data-full-width-responsive="true"></ins>
 
 ## ⚙️ Running a `Hello, World!` Server with Crow  
 
-Now your `MyProjectCrow` folder is empty. Let’s create a `main.cpp` file inside it (e.g., using [VSCode](https://terminalroot.com/tags#vscode)):  
+Now your `MyProjectCrow` folder is empty. Let’s create a `main.cpp` file inside it (e.g., using [VSCode](https://en.terminalroot.com.br/tags#vscode)):  
 
 {% highlight powershell %}
 code main.cpp  
@@ -308,7 +308,7 @@ You’ll see this message in the browser:
 
 Everything is working!  
 
-I’ve been doing many things with Crow, like this `Tasks++/ToDO++` using [Crow C++](https://crowcpp.org/), [Databases](https://terminalroot.com/how-to-connect-mysql-with-c-cpp-on-ubuntu-and-any-distro/), [HTMX](https://htmx.org/), and [TailwindCSS](https://terminalroot.com.br/2023/09/como-criar-um-app-pra-web-com-vuejs-tailwindcss-e-cpp.html):  
+I’ve been doing many things with Crow, like this `Tasks++/ToDO++` using [Crow C++](https://crowcpp.org/), [Databases](https://en.terminalroot.com.br/how-to-connect-mysql-with-c-cpp-on-ubuntu-and-any-distro/), [HTMX](https://htmx.org/), and [TailwindCSS](https://terminalroot.com.br/2023/09/como-criar-um-app-pra-web-com-vuejs-tailwindcss-e-cpp.html):  
 
 ## 🎥 Watch the Video  
 
@@ -317,7 +317,7 @@ I’ve been doing many things with Crow, like this `Tasks++/ToDO++` using [Crow 
 ---  
 
 ## For more information, visit:  
-+ <https://terminalroot.com/tags#cpp>  
++ <https://en.terminalroot.com.br/tags#cpp>  
 + <https://crowcpp.org/>
 
 

@@ -13,7 +13,7 @@ tags:
 
 ---
 
-**SkiftOS** is an open source operating system developed practically from scratch, without relying on a [Linux kernel](https://terminalroot.com/tags#gnulinux) or [BSD](https://terminalroot.com/tags#bsd).
+**SkiftOS** is an open source operating system developed practically from scratch, without relying on a [Linux kernel](https://en.terminalroot.com.br/tags#gnulinux) or [BSD](https://en.terminalroot.com.br/tags#bsd).
 
 > **Warning:** the developer himself states that the project is still in its early stages and **should not be used as a primary operating system or in production**.
 
@@ -48,12 +48,12 @@ Technologies used:
 
 The project makes use of several modern technologies:
 
-* [C++20](https://terminalroot.com/tags#cpp)
-* [LLVM/Clang](https://terminalroot.com/tags#clang)
-* [Ninja](https://terminalroot.com/tags#ninja)
-* [NASM](https://terminalroot.com/tags#asm)
-* [Python](https://terminalroot.com/tags#python)
-* [QEMU](https://terminalroot.com/tags#qemu)
+* [C++20](https://en.terminalroot.com.br/tags#cpp)
+* [LLVM/Clang](https://en.terminalroot.com.br/tags#clang)
+* [Ninja](https://en.terminalroot.com.br/tags#ninja)
+* [NASM](https://en.terminalroot.com.br/tags#asm)
+* [Python](https://en.terminalroot.com.br/tags#python)
+* [QEMU](https://en.terminalroot.com.br/tags#qemu)
 * x86-64 architecture
 * microkernel
 * IPC

@@ -14,11 +14,11 @@ tags:
 
 ---
 
-A long time ago, I had created a [script](https://terminalroot.com/tags#shell) where I could just enter a folder, run a command, and even with multiple files, it would convert WEBP images to JPG.
+A long time ago, I had created a [script](https://en.terminalroot.com.br/tags#shell) where I could just enter a folder, run a command, and even with multiple files, it would convert WEBP images to JPG.
 
 However, besides occasionally witnessing *conversion failures*, there was a time I had a folder with many `.webp` files and noticed a *slight* **slowness**.
 
-So, I decided to rewrite the code in [C++](https://terminalroot.com/tags#cpp).
+So, I decided to rewrite the code in [C++](https://en.terminalroot.com.br/tags#cpp).
 
 
 <!-- SQUARE - GAMES ROOT -->
@@ -41,7 +41,7 @@ First of all, you need to have `ImageMagick Dev` (the `.h` API) installed on you
 sudo apt install imagemagick graphicsmagick-libmagick-dev-compat
 {% endhighlight %}
 
-Now create the [C++](https://terminalroot.com/tags#cpp) file, for example: `main.cpp` and paste this code inside.
+Now create the [C++](https://en.terminalroot.com.br/tags#cpp) file, for example: `main.cpp` and paste this code inside.
 > The code itself is self-explanatory; it lists the `.webp` files, converts them to `.jpg`, and after that, removes the `.webp` files. If there are no `.webp` files in the directory where you run the binary, it issues a warning.
 
 {% highlight cpp %}
@@ -103,7 +103,7 @@ w2j
 
 And all WEBP files will be converted to JPG and automatically deleted at the end.
 
-Just out of curiosity, the [GNU Bash](https://terminalroot.com/tags#bash) script that did this was this:
+Just out of curiosity, the [GNU Bash](https://en.terminalroot.com.br/tags#bash) script that did this was this:
 
 {% highlight bash %}
 w2jpg(){

@@ -16,11 +16,11 @@ tags:
 
 ---  
 
-Whenever I had free time over the past few years, I’ve worked on developing more modern solutions for the famous [GNU](https://terminalroot.com/tags#gnu) commands, which themselves were based on [UNIX](https://terminalroot.com/tags#unix) commands.  
+Whenever I had free time over the past few years, I’ve worked on developing more modern solutions for the famous [GNU](https://en.terminalroot.com.br/tags#gnu) commands, which themselves were based on [UNIX](https://en.terminalroot.com.br/tags#unix) commands.  
 
-I built all of them using [C++](https://terminalroot.com/tags#cpp) and made most of them available on [GitHub](https://github.com/terroo/).  
+I built all of them using [C++](https://en.terminalroot.com.br/tags#cpp) and made most of them available on [GitHub](https://github.com/terroo/).  
 
-Below, I’ve listed the 10 most recent ones for you to install on your [terminal](https://terminalroot.com/tags#terminal).  
+Below, I’ve listed the 10 most recent ones for you to install on your [terminal](https://en.terminalroot.com.br/tags#terminal).  
 
 In each repository, you’ll find the installation steps and dependencies.  
 
@@ -42,7 +42,7 @@ data-ad-slot="5351066970"></ins>
 ## 01. 🎛️ [His](https://github.com/terroo/his)  
 ![his](https://github.com/terroo/terroo.github.io/raw/main/assets/img/commands/his.gif?raw=true)  
 
-`his` is a command that manages and searches your command history in a practical and visual way, featuring interactive search and filters. It works on both [GNU/Linux](https://terminalroot.com/tags#gnulinux) distros and [PowerShell](https://terminalroot.com/tags#powershell) on [Windows](https://terminalroot.com/tags#windows).  
+`his` is a command that manages and searches your command history in a practical and visual way, featuring interactive search and filters. It works on both [GNU/Linux](https://en.terminalroot.com.br/tags#gnulinux) distros and [PowerShell](https://en.terminalroot.com.br/tags#powershell) on [Windows](https://en.terminalroot.com.br/tags#windows).  
 
 Repository: <https://github.com/terroo/his>.  
 
@@ -78,7 +78,7 @@ Repository: <https://github.com/terroo/lspp/>
 ## 05. ✨ [Terlang](https://github.com/terroo/terlang)  
 ![Terlang](https://github.com/terroo/terlang/raw/main/logo-ter-terlang.png)  
 
-A mini programming language with [C++](https://terminalroot.com/tags#cpp)-like syntax, designed for quick automation scripts right in the terminal.  
+A mini programming language with [C++](https://en.terminalroot.com.br/tags#cpp)-like syntax, designed for quick automation scripts right in the terminal.  
 
 Repository: <https://github.com/terroo/terlang/>  
 
@@ -102,12 +102,12 @@ Repository: <https://github.com/terroo/hexter/>
 
 ---  
 
-## 08. 🚀 [Emoji](https://terminalroot.com/get-emojis-via-command-line/)  
+## 08. 🚀 [Emoji](https://en.terminalroot.com.br/get-emojis-via-command-line/)  
 ![Emoji](https://terminalroot.com.br/assets/img/terminal/emoji.jpg)  
 
 Search and insert emojis quickly via the command line.  
 
-Learn more: <https://terminalroot.com/get-emojis-via-command-line/>.  
+Learn more: <https://en.terminalroot.com.br/get-emojis-via-command-line/>.  
 
 ---  
 
@@ -123,7 +123,7 @@ Repository: <https://github.com/terroo/extract/>
 ## 10. 💻 [MiniVim](https://github.com/terroo/minivim)
 ![MiniVim](https://github.com/terroo/minivim/raw/main/img/insert.png)  
 
-A minimalist [Vim](https://terminalroot.com/tags#vim)-based text editor.
+A minimalist [Vim](https://en.terminalroot.com.br/tags#vim)-based text editor.
 
 Repository: <https://github.com/terroo/minivim>  
 

@@ -14,7 +14,7 @@ tags:
 
 ---
 
-I created this command: `kat` based on [GNU cat](https://www.gnu.org/software/coreutils/manual/html_node/cat-invocation.html#cat-invocation), but with syntax highlighting. It was made with [C++](https://terminalroot.com/tags#cpp).
+I created this command: `kat` based on [GNU cat](https://www.gnu.org/software/coreutils/manual/html_node/cat-invocation.html#cat-invocation), but with syntax highlighting. It was made with [C++](https://en.terminalroot.com.br/tags#cpp).
 
 I classified it as:
 
@@ -29,7 +29,7 @@ It's been a while since I created it, but now I've decided to make it available 
 + **Beautiful**
 + and **basic**.
 
-The other similar commands were missing something, such as: [source-highlight](https://www.gnu.org/software/src-highlite/)(*also made with C++, but not very nice looking*), `Theldus/kat`(made in [C](https://terminalroot.com/tags#linguagemc), but I didn't like the look either), *bat*(initially made with [Go/Golang](https://terminalroot.com/tags#go), it used to be quite fast, but then it was rewritten in another language and became very slow, besides having too many features for a cat command), [highlight](https://gitlab.com/saalen/highlight)(*made with [Lua](https://terminalroot.com/tags#lua) and [C++](https://terminalroot.com/tags#cpp), it is also more than a simple cat command, it has many other features*).
+The other similar commands were missing something, such as: [source-highlight](https://www.gnu.org/software/src-highlite/)(*also made with C++, but not very nice looking*), `Theldus/kat`(made in [C](https://en.terminalroot.com.br/tags#linguagemc), but I didn't like the look either), *bat*(initially made with [Go/Golang](https://en.terminalroot.com.br/tags#go), it used to be quite fast, but then it was rewritten in another language and became very slow, besides having too many features for a cat command), [highlight](https://gitlab.com/saalen/highlight)(*made with [Lua](https://en.terminalroot.com.br/tags#lua) and [C++](https://en.terminalroot.com.br/tags#cpp), it is also more than a simple cat command, it has many other features*).
 
 `Theldus/kat` has also made a comparison with `bat` (very slow) and `cat`. `terroo/kat` is in the same performance line, that is, since it is an immediate utility, it needs to be fast:
 
@@ -51,13 +51,13 @@ data-ad-slot="5351066970"></ins>
 ---
 
 ## How to install `kat`? 
-`kat` is currently only available for [UNIX-style](https://terminalroot.com/tags#unix) systems. So, to compile beforehand you need some dependencies, which are:
+`kat` is currently only available for [UNIX-style](https://en.terminalroot.com.br/tags#unix) systems. So, to compile beforehand you need some dependencies, which are:
 
 + A C++ compiler: [GNU GCC](https://gcc.gnu.org/) or [Clang LLVM](https://clang.llvm.org/)
 + [Boost.Regex](https://www.boost.org/doc/libs/1_87_0/libs/regex/)
 + [CMake](https://cmake.org/)
 
-You can use your system's package manager and install, for example, on [Ubuntu](https://terminalroot.com/tags#ubuntu):
+You can use your system's package manager and install, for example, on [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu):
 {% highlight bash %}
 sudo apt update
 sudo apt install build-essential cmake libboost-regex-dev
@@ -106,12 +106,12 @@ As I said, it's still under development, so the languages and formats that have 
 
 But, if you want to speed up the implementation of any of them, submit an [issue](https://github.com/terroo/kat/issues) in the [kat repository](https://github.com/terroo/kat).
 
-+ ✔ [C++](https://terminalroot.com/tags#cpp)
-+ ✔ [C](https://terminalroot.com/tags#linguagemc)
-+ ✔ [Java](https://terminalroot.com/tags#java)
-+ ✔ [Python](https://terminalroot.com/tags#python)
-+ ✔ [JavaScript](https://terminalroot.com/tags#javascript)
-+ ✔ [C#](https://terminalroot.com/tags#csharp)
++ ✔ [C++](https://en.terminalroot.com.br/tags#cpp)
++ ✔ [C](https://en.terminalroot.com.br/tags#linguagemc)
++ ✔ [Java](https://en.terminalroot.com.br/tags#java)
++ ✔ [Python](https://en.terminalroot.com.br/tags#python)
++ ✔ [JavaScript](https://en.terminalroot.com.br/tags#javascript)
++ ✔ [C#](https://en.terminalroot.com.br/tags#csharp)
 + ✖ HTML
 + ✖ Markdown
 + ✖ CSS

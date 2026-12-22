@@ -12,11 +12,11 @@ tags:
 
 ---
 
-There are several [C++](https://terminalroot.com/tags#cpp) libraries to do this. But each one has its own peculiarities, however, we will mention the majority at the end of this article.
+There are several [C++](https://en.terminalroot.com.br/tags#cpp) libraries to do this. But each one has its own peculiarities, however, we will mention the majority at the end of this article.
 
 In this example we will see how to use **Clip**.
 
-**Clip** is a cross-platform [C++](https://terminalroot.com/tags#cpp) library ([Windows](https://terminalroot.com/tags#windows), [macOS](https://terminalroot.com/tags#macos) and [GNU/Linux](https://terminalroot.com/tags#gnulinux)) for copying/pasting content from the clipboard.
+**Clip** is a cross-platform [C++](https://en.terminalroot.com.br/tags#cpp) library ([Windows](https://en.terminalroot.com.br/tags#windows), [macOS](https://en.terminalroot.com.br/tags#macos) and [GNU/Linux](https://en.terminalroot.com.br/tags#gnulinux)) for copying/pasting content from the clipboard.
 
 ---
 

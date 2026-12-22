@@ -18,22 +18,22 @@ tags:
 Doing the same tasks in different programming languages improves our concept of logic. That is, the same result, but with different syntaxes.
 
 In this article we will see how to open a URL in the default browser in 4 different programming languages:
-+ [Python](https://terminalroot.com/tags#python)
-+ [Go](https://terminalroot.com/tags#go)
-+ [Ruby](https://terminalroot.com/tags#ruby)
-+ [Rust](https://terminalroot.com/tags#rust)
++ [Python](https://en.terminalroot.com.br/tags#python)
++ [Go](https://en.terminalroot.com.br/tags#go)
++ [Ruby](https://en.terminalroot.com.br/tags#ruby)
++ [Rust](https://en.terminalroot.com.br/tags#rust)
 
 Come on!
 
 ---
 
-# [Python](https://terminalroot.com/tags#python)
+# [Python](https://en.terminalroot.com.br/tags#python)
 In Python, just import the `webbrowser` library and use the `open()` function indicating the URL, for example:
 
 > `vim openurl.py`
 {% highlight python %}
 import webbrowser
-url="https://terminalroot.com/"
+url="https://en.terminalroot.com.br/"
 webbrowser.open(url)
 {% endhighlight %}
 > To run: `python openurl.py`
@@ -53,7 +53,7 @@ data-ad-slot="5351066970"></ins>
 
 ---
 
-# [Go](https://terminalroot.com/tags#go)
+# [Go](https://en.terminalroot.com.br/tags#go)
 In Golang we could use the package: [open-golang](https://github.com/skratchdot/open-golang) and use the commands: `go mod init github.com/skratchdot/open-golang/open` and ` go mod tidy` and compile.
 
 But you can create a function for that, which will check the command on each different operating system(`open`, `xdg-open` and `start`), so the code would look like this:
@@ -87,7 +87,7 @@ func openbrowser(url string) {
 }
 
 func main(){
-  openbrowser("https://terminalroot.com/")
+  openbrowser("https://en.terminalroot.com.br/")
 }
 {% endhighlight %}
 > To run: `go build openurl.go && ./openurl`
@@ -96,7 +96,7 @@ Almost easy, shall we say! 😃
 
 ---
 
-# [Rust](https://terminalroot.com/tags#rust)
+# [Rust](https://en.terminalroot.com.br/tags#rust)
 In Rust it is almost similar to the case of Go, that is, there is a [crate](https://github.com/amodm/webbrowser-rs) that you can download and use or you can create a function and according to the operating system and run the process with the appropriate command, let's do the second option:
 
 Use `std::process::Command`!
@@ -108,7 +108,7 @@ For simplicity's sake, let's show you how to do this on UNIX-like systems:
 use std::process::Command;
 
 fn main() {
-    let url = "https://terminalroot.com/";
+    let url = "https://en.terminalroot.com.br/";
     let mut openurl = Command::new("xdg-open");
     openurl.arg(url);
     openurl.status().expect("process failed to execute");
@@ -120,7 +120,7 @@ More or less easy too! 😎
 
 ---
 
-# [Ruby](https://terminalroot.com/tags#ruby)
+# [Ruby](https://en.terminalroot.com.br/tags#ruby)
 In Ruby it doesn't run away from logic for Go and Rust. That is, we will use `RbConfig::CONFIG['host_os']` to detect the operating system and create a case for the appropriate command. So:
 
 > `vim openurl.rb`
@@ -132,19 +132,19 @@ cmd = case RbConfig::CONFIG['host_os']
   else raise "No OS detected"
 end
     
-b = system cmd + "https://terminalroot.com/"
+b = system cmd + "https://en.terminalroot.com.br/"
 {% endhighlight %}
 > To run: `ruby openurl.rb`
 
 If it weren't for the `case` it would be easier, for example on a UNIX-like system it was enough to run it via the command line:
 {% highlight sh %}
-ruby -e 'system "xdg-open " + "https://terminalroot.com/"'
+ruby -e 'system "xdg-open " + "https://en.terminalroot.com.br/"'
 {% endhighlight %}
 
-Almost a [BASH](https://terminalroot.com/tags#shell)! More easy than that just running directly at the prompt! 😛
+Almost a [BASH](https://en.terminalroot.com.br/tags#shell)! More easy than that just running directly at the prompt! 😛
 
 Some people might ask:
-> **— And in [C](https://terminalroot.com/tags#clanguage)/[C++](https://terminalroot.com/tags#cpp) ?**
+> **— And in [C](https://en.terminalroot.com.br/tags#clanguage)/[C++](https://en.terminalroot.com.br/tags#cpp) ?**
 
 Haha, just use `system()`! 🍺
 

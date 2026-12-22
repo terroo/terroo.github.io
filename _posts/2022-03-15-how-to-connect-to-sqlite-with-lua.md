@@ -15,11 +15,11 @@ tags:
 
 Connecting to a database in particular [SQLite](https://www.sqlite.org/) is essential to develop local and even online applications.
 
-We also have a complete guide to using Lua for beginners [at this link](https://terminalroot.com/definitive-guide-to-lua-for-beginners/) .
+We also have a complete guide to using Lua for beginners [at this link](https://en.terminalroot.com.br/definitive-guide-to-lua-for-beginners/) .
 
 In this article we will see how to connect to SQLite using Lua using a step by step from installation to database connection.
 
-For this we will use [Ubuntu 21.04](https://terminalroot.com/tags#ubuntu) as a reference, but you can change package names, directory paths according to your [distribution](https://terminalroot.com/tags#distro) or operating system.
+For this we will use [Ubuntu 21.04](https://en.terminalroot.com.br/tags#ubuntu) as a reference, but you can change package names, directory paths according to your [distribution](https://en.terminalroot.com.br/tags#distro) or operating system.
 
 ---
 
@@ -65,7 +65,7 @@ data-ad-slot="5351066970"></ins>
 
 ---
 
-### 3. Now let's install LuaSQL with [Luarocks](https://terminalroot.com/definitive-guide-to-lua-for-beginners#luarocks)
+### 3. Now let's install LuaSQL with [Luarocks](https://en.terminalroot.com.br/definitive-guide-to-lua-for-beginners#luarocks)
 {% highlight lua %}
 sudo luarocks install luasql-sqlite3
 {% endhighlight %}
@@ -104,7 +104,7 @@ To test we are going to use a test-ready database that I created and to get it j
 wget -q https://git.io/litelua.db
 {% endhighlight %}
 
-Now let's create the `database.lua` file with the code [Lua](https://terminalroot.com/tags#lua) below and then we will explain some parts of it:
+Now let's create the `database.lua` file with the code [Lua](https://en.terminalroot.com.br/tags#lua) below and then we will explain some parts of it:
 
 {% highlight lua %}
 local driver = require('luasql.sqlite3')

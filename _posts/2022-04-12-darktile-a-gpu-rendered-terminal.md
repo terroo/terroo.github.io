@@ -13,7 +13,7 @@ tags:
 
 ---
 
-[Darktile](https://github.com/liamg/darktile) is a GPU-rendered terminal emulator (written in [Go](https://terminalroot.com/tags#go)) designed for windows side by side.
+[Darktile](https://github.com/liamg/darktile) is a GPU-rendered terminal emulator (written in [Go](https://en.terminalroot.com.br/tags#go)) designed for windows side by side.
 
 Among its features are also:
 + Unicode support

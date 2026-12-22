@@ -18,16 +18,16 @@ tags:
 
 First released in 2014, Swift was developed as a replacement for Apple's previous programming language Objective-C, as Objective-C has remained largely unchanged since the early 1980s and lacked modern language features.
 
-Swift development started in July 2010 by [Chris Lattner](http://nondot.org/sabre/)(same creator of [LLVM](https://terminalroot.com/tags#llvm) and [clang](https://terminalroot.com/tags#clang)), with the eventual collaboration of many other Apple programmers. Swift was based on ideas from languages ​​such as: Objective-C , [Rust](https://terminalroot.com/tags#rust) , [Haskell](https://terminalroot.com/tags#haskell) , [Ruby](https://terminalroot.com/tags#ruby) , [Python](https://terminalroot.com/tags#python) , C# , CLU and many others .
+Swift development started in July 2010 by [Chris Lattner](http://nondot.org/sabre/)(same creator of [LLVM](https://en.terminalroot.com.br/tags#llvm) and [clang](https://en.terminalroot.com.br/tags#clang)), with the eventual collaboration of many other Apple programmers. Swift was based on ideas from languages ​​such as: Objective-C , [Rust](https://en.terminalroot.com.br/tags#rust) , [Haskell](https://en.terminalroot.com.br/tags#haskell) , [Ruby](https://en.terminalroot.com.br/tags#ruby) , [Python](https://en.terminalroot.com.br/tags#python) , C# , CLU and many others .
 
-Swift is for iOS what [Java](https://terminalroot.com/tags#java) is for Android. The compiler was written in [C++](https://terminalroot.com/tags#cpp) .
+Swift is for iOS what [Java](https://en.terminalroot.com.br/tags#java) is for Android. The compiler was written in [C++](https://en.terminalroot.com.br/tags#cpp) .
 
 ---
 
 # Installation
-This whole procedure works from [Ubuntu](https://terminalroot.com/tags#ubuntu) 20.04, but it was actually tested on **Ubuntu 21.04** . But I was also able to install with this procedure on [Gentoo](https://terminalroot.com/tags#gentoo)(just changing the name of the packages to *Portage*) and it worked, that is, with small changes you you can try on your [operating system](https://terminalroot.com/tags#so) or [distribution](https://terminalroot.com/tags#distro) [Linux](https:// terminalroot.com/tags#linux).
+This whole procedure works from [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu) 20.04, but it was actually tested on **Ubuntu 21.04** . But I was also able to install with this procedure on [Gentoo](https://en.terminalroot.com.br/tags#gentoo)(just changing the name of the packages to *Portage*) and it worked, that is, with small changes you you can try on your [operating system](https://en.terminalroot.com.br/tags#so) or [distribution](https://en.terminalroot.com.br/tags#distro) [Linux](https:// terminalroot.com/tags#linux).
 
-But if you want specific versions and procedures, there are for [macOS](https://terminalroot.com/tags#macos), [Windows 10](https://terminalroot.com/tags#windows), [CentOS{7,8}](https://terminalroot.com/tags#centos), Amazon Linux and previous versions of Ubuntu, for that see [this page](https://www.swift.org/ download/) of Swift download.
+But if you want specific versions and procedures, there are for [macOS](https://en.terminalroot.com.br/tags#macos), [Windows 10](https://en.terminalroot.com.br/tags#windows), [CentOS{7,8}](https://en.terminalroot.com.br/tags#centos), Amazon Linux and previous versions of Ubuntu, for that see [this page](https://www.swift.org/ download/) of Swift download.
 
 #### 01. First of all, install the dependencies:
 {% highlight sh %}
@@ -102,7 +102,7 @@ execute $SHELL
 swift -version
 {% endhighlight %}
 
-#### 11. Try a [Hello, World!](https://terminalroot.com/hello-world-in-25-programming-languages-proposal-docs-and-links/)
+#### 11. Try a [Hello, World!](https://en.terminalroot.com.br/hello-world-in-25-programming-languages-proposal-docs-and-links/)
 > `vim hello.swift`
 {% highlight swift %}
 print("Hello, World!")

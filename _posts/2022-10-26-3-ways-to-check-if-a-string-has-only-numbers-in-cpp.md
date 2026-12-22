@@ -10,7 +10,7 @@ tags:
 
 ![{{ page.title }}]({{ page.image }} '{{ page.description }}')
 
-There are many common tasks in [C++](https://terminalroot.com/tags#cpp) that we often forget about. Therefore, it is interesting to always return to the basics to train and establish knowledge.
+There are many common tasks in [C++](https://en.terminalroot.com.br/tags#cpp) that we often forget about. Therefore, it is interesting to always return to the basics to train and establish knowledge.
 
 This type of check can be used in numerous situations and there are more than 3 ways to check whether or not a `string` has only numbers.
 
@@ -48,7 +48,7 @@ int main(){
 ---
 
 # Using RegEx
-Some people think that [RegEx](https://terminalroot.com/tags#regex) is not a good idea, however, it is a standardized form that works for any programming language and is also functional.
+Some people think that [RegEx](https://en.terminalroot.com.br/tags#regex) is not a good idea, however, it is a standardized form that works for any programming language and is also functional.
 
 The downside of using RegEx in C++ is the compile time, which increases significantly. In summary the code would be:
 
@@ -71,7 +71,7 @@ int main(){
 ---
 
 # As basic as possible!
-Some people prefer orthodox [C++](https://terminalroot.com/tags#cppp), that is, the oldest and closest to [C](https://terminalroot.com.br/tags#clanguage) as possible.
+Some people prefer orthodox [C++](https://en.terminalroot.com.br/tags#cppp), that is, the oldest and closest to [C](https://terminalroot.com.br/tags#clanguage) as possible.
 
 So this basic code would be:
 

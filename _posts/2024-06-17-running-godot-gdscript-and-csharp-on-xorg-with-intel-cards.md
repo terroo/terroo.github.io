@@ -13,7 +13,7 @@ tags:
 
 ---
 
-I usually use [window managers](https://terminalroot.com/tags#wm) on my machine because they consume less computer resources: memory, processing,... And this improves performance.
+I usually use [window managers](https://en.terminalroot.com.br/tags#wm) on my machine because they consume less computer resources: memory, processing,... And this improves performance.
 
 But, I had a problem related to *Tearing* (the screen was "*cutting in half*"), especially when doing *screencast*.
 
@@ -29,7 +29,7 @@ Section "Device"
 EndSection
 {% endhighlight %}
 
-However, one day I decided to install [Godot CSharp](https://terminalroot.com/tags#csharp) and when I opened it, or even when I could open it, but after trying to open a project, I got the error :
+However, one day I decided to install [Godot CSharp](https://en.terminalroot.com.br/tags#csharp) and when I opened it, or even when I could open it, but after trying to open a project, I got the error :
 
 {% highlight bash %}
 Your video card drivers seem not to support the required Vulkan version.
@@ -106,7 +106,7 @@ Maybe you got here thinking that there would be a solution to another type of pr
 
 I've already researched this, including from people who have already run [GDB](https://www.onlinegdb.com/) to know exactly where this failure is.
 
-If you use [GNU/Linux](https://terminalroot.com/tags#gnulinux) distros, this is most likely due to your Graphical Interface: [GNOME](https://terminalroot.com/tags#gnome), as well as those based on it: [XFCE](https://xfce.org/), [Cinnamon](https://github.com/linuxmint/cinnamon),... including [window managers ](https://terminalroot.com/tags#wm).
+If you use [GNU/Linux](https://en.terminalroot.com.br/tags#gnulinux) distros, this is most likely due to your Graphical Interface: [GNOME](https://en.terminalroot.com.br/tags#gnome), as well as those based on it: [XFCE](https://xfce.org/), [Cinnamon](https://github.com/linuxmint/cinnamon),... including [window managers ](https://en.terminalroot.com.br/tags#wm).
 
 The good news is that if you use [KDE Plasma](https://kde.org/pt-br/plasma-desktop/), you probably won't have this kind of problem!
 

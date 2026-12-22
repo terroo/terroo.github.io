@@ -16,7 +16,7 @@ tags:
 
 [So, it's Christmas!](https://www.youtube.com/watch?v=CoNHlJ_TZLI) How about we take advantage of this unique date of the year to practice a little more of our knowledge in [C++](https:/ /terminalroot.com/tags#cpp)?
 
-In this article we will see three ways to create our Christmas Tree with C++, including forms in the terminal and also with [OpenGL](https://terminalroot.com/tags#opengl) and [SFML](https://terminalroot.com/tags#sfml). 😃 
+In this article we will see three ways to create our Christmas Tree with C++, including forms in the terminal and also with [OpenGL](https://en.terminalroot.com.br/tags#opengl) and [SFML](https://en.terminalroot.com.br/tags#sfml). 😃 
 
 ---
 
@@ -109,7 +109,7 @@ Now it's cool! We can still customize the size via `argc` and `argv`, but that's
 # 2nd Way - A more stylish and animated Christmas Tree!
 In this other form, we're going to increment a few more **ASCII** characters to make it cooler, we're also going to use the [unistd.h](https://en.wikipedia.org/wiki/Unistd.h) library to get a *lag*(`sleep`) of 1 second when changing the animation .
 
-In addition to adding COLORS! For this we will use a *library* that we created right here on the blog, for more details see the article: [Create your own color library for C++](https://terminalroot.com/2021/05/crie-sua -own-color-library-for-cpp.html) . The cool thing about this library is that it is simple and works well in LSP, see the gif below it informing each `string`, note that it informs: **underscore**, **italics**, **normal**, * *background** and among others:
+In addition to adding COLORS! For this we will use a *library* that we created right here on the blog, for more details see the article: [Create your own color library for C++](https://en.terminalroot.com.br/2021/05/crie-sua -own-color-library-for-cpp.html) . The cool thing about this library is that it is simple and works well in LSP, see the gif below it informing each `string`, note that it informs: **underscore**, **italics**, **normal**, * *background** and among others:
 
 ![LSP Color Lib](/assets/img/pixelart/gif-color-lsp.webp)
 
@@ -166,7 +166,7 @@ The tree will possibly look like this:
 ---
 
 # 3rd Way - Using C++ with SFML and OpenGL
-And finally we have [SFML](https://terminalroot.com/tags#sfml) and [OpenGL](https://terminalroot.com/tags#opengl), this example I found on the internet, I just made some *small modifications*!
+And finally we have [SFML](https://en.terminalroot.com.br/tags#sfml) and [OpenGL](https://en.terminalroot.com.br/tags#opengl), this example I found on the internet, I just made some *small modifications*!
 
 Read the code for more details, but first prepare a directory for the files:
 

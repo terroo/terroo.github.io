@@ -19,8 +19,8 @@ tags:
 Customizing the prompt is one of the things all geeks love, making it the way you want goes beyond organization!
 
 We know that there are several services that do this for us and we have already published several articles about it, such as:
-+ [Meet and Install Oh My Bash!](https://terminalroot.com/discover-and-install-oh-my-bash/)
-+ [6 Very Interesting Tips for Your Linux Shell](https://terminalroot.com/6-very-interesting-tips-for-your-linux-shell/)
++ [Meet and Install Oh My Bash!](https://en.terminalroot.com.br/discover-and-install-oh-my-bash/)
++ [6 Very Interesting Tips for Your Linux Shell](https://en.terminalroot.com.br/6-very-interesting-tips-for-your-linux-shell/)
 
 But things are getting easier and easier, now you can customize your prompt online, that's right!
 

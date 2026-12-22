@@ -13,7 +13,7 @@ tags:
 
 ---
 
-Simple Multimedia Kit (SMK) is a library for [developing games](https://terminalroot.com/tags#gamedev) in [C++](https://terminalroot.com/tags#cpp).
+Simple Multimedia Kit (SMK) is a library for [developing games](https://en.terminalroot.com.br/tags#gamedev) in [C++](https://en.terminalroot.com.br/tags#cpp).
 
 Features:
 + Compatible with WebAssembly. One build for every platforms!
@@ -23,7 +23,7 @@ Features:
 ---
 
 # Installation
-Example dependencies on [APT-based](https://terminalroot.com/tags#ubuntu) systems:
+Example dependencies on [APT-based](https://en.terminalroot.com.br/tags#ubuntu) systems:
 {% highlight bash %}
 sudo apt install xorg-dev libgl1-mesa-dev libpulse-dev git
 {% endhighlight %}
@@ -95,7 +95,7 @@ make
 {% endhighlight %}
 
 Compile for Web:
-> You will need [Emscripten](https://terminalroot.com/how-to-transform-your-games-into-c-cpp-for-the-web-with-emscripten-sdl2/) installed!
+> You will need [Emscripten](https://en.terminalroot.com.br/how-to-transform-your-games-into-c-cpp-for-the-web-with-emscripten-sdl2/) installed!
 
 {% highlight bash %}
 emcmake cmake -B web .

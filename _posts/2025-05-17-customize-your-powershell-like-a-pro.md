@@ -15,7 +15,7 @@ tags:
 
 ---
 
-If you use [PowerShell](https://terminalroot.com/tags#powershell) frequently, you know that the default look leaves something to be desired and productivity could improve with a few tweaks.
+If you use [PowerShell](https://en.terminalroot.com.br/tags#powershell) frequently, you know that the default look leaves something to be desired and productivity could improve with a few tweaks.
 
 In this article, you will learn how to customize your **PowerShell** environment like a pro — from the look to the feel — using tools like **Oh My Posh**, fonts, and more.
 
@@ -88,7 +88,7 @@ winget install Microsoft.PowerShell
 {% endhighlight %}
 > If you are already in Windows Terminal, close it and open it again!
 
-Another cool (and important) thing is to install [Windows Terminal](https://terminalroot.com/2023/04/melhore-seu-desempenho-utilizando-o-windows-terminal.html), see [this article](https://terminalroot.com/2023/04/melhore-seu-desempenho-utilizando-o-windows-terminal.html) how to install and configure!
+Another cool (and important) thing is to install [Windows Terminal](https://en.terminalroot.com.br/2023/04/melhore-seu-desempenho-utilizando-o-windows-terminal.html), see [this article](https://en.terminalroot.com.br/2023/04/melhore-seu-desempenho-utilizando-o-windows-terminal.html) how to install and configure!
 
 After properly installing *Windows Terminal* and *PowerShell*, now just set *Windows Terminal* as **Default Shell** by choosing **PowerShell**, to do this do:
 
@@ -120,7 +120,7 @@ data-full-width-responsive="true"></ins>
 ---
 
 ## Install Necessary Fonts
-You will need fonts to display the unicodes correctly in the [terminal](https://terminalroot.com/tags#terminal). There are two options:
+You will need fonts to display the unicodes correctly in the [terminal](https://en.terminalroot.com.br/tags#terminal). There are two options:
 
 + Quick and easy way: [Terminal Root Fonts](https://github.com/terroo/fonts), download and install, if you don't know how to do it, [watch this video for how to do it!](https://youtu.be/bs_xTQdgM5s?t=129);
 + More complete: [Nerd Fonts](https://www.nerdfonts.com/), to install them, go to the address: <https://www.nerdfonts.com/>.
@@ -142,12 +142,12 @@ Now let's change the prompt!
 ---
 
 ## Install *Oh My Posh*
-**Oh My Posh** is a prompt customization tool for terminals such as [PowerShell](https://terminalroot.com/tags#powershell), [GNU Bash](https://terminalroot.com/tags#bash), [zsh](https://terminalroot.com/tags#shell), among others. It allows you to create a visually attractive and informative prompt, with ready-made themes and icon support via Nerd Fonts.
+**Oh My Posh** is a prompt customization tool for terminals such as [PowerShell](https://en.terminalroot.com.br/tags#powershell), [GNU Bash](https://en.terminalroot.com.br/tags#bash), [zsh](https://en.terminalroot.com.br/tags#shell), among others. It allows you to create a visually attractive and informative prompt, with ready-made themes and icon support via Nerd Fonts.
 
 ### Main features:
-* Ready-made and customizable themes in [JSON](https://terminalroot.com/tags#json)
-* Support for [Git](https://terminalroot.com/tags#git), job status, active language, among others
-* Compatible with [Windows](https://terminalroot.com/tags#windows), [GNU/Linux](https://terminalroot.com/tags#gnulinux) and [macOS](https://terminalroot.com/tags#macos)
+* Ready-made and customizable themes in [JSON](https://en.terminalroot.com.br/tags#json)
+* Support for [Git](https://en.terminalroot.com.br/tags#git), job status, active language, among others
+* Compatible with [Windows](https://en.terminalroot.com.br/tags#windows), [GNU/Linux](https://en.terminalroot.com.br/tags#gnulinux) and [macOS](https://en.terminalroot.com.br/tags#macos)
 * Works with PowerShell, bash, zsh, fish, etc.
 * Uses **Nerd Fonts** for icons and symbols
 

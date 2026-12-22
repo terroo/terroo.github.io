@@ -13,7 +13,7 @@ tags:
 
 ---
 
-The **Magick++** API is the object-oriented [C++](https://terminalroot.com/tags#cpp) API for the *ImageMagick* image processing library.
+The **Magick++** API is the object-oriented [C++](https://en.terminalroot.com.br/tags#cpp) API for the *ImageMagick* image processing library.
 
 **Magick++** supports an object model inspired by *PerlMagick* . Images support implicit reference counting so that copy constructors and assignment incur almost no cost.
 
@@ -30,7 +30,7 @@ In this article we will see 4 examples of use!
 sudo apt install imagemagick libmagick++-dev graphicsmagick-libmagick-dev-compat
 {%endhighlight%}
 
-### To install on [Windows](https://terminalroot.com/tags#windows) or other distros and operating systems, see the links below:
+### To install on [Windows](https://en.terminalroot.com.br/tags#windows) or other distros and operating systems, see the links below:
 + <https://imagemagick.org/script/advanced-windows-installation.php>
 + <https://imagemagick.org/script/download.php>
 

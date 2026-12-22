@@ -13,7 +13,7 @@ tags:
 
 ---
 
-For those who already know [Dear ImGui](https://terminalroot.com/tags#imigui), **MicroUI** is a simplistic alternative to [C Language](https://terminalroot.com/tags#clanguage).
+For those who already know [Dear ImGui](https://en.terminalroot.com.br/tags#imigui), **MicroUI** is a simplistic alternative to [C Language](https://en.terminalroot.com.br/tags#clanguage).
 
 Features of **MicroUI**:
 + Tiny: close to `1100 sloc` (Lines of Source Code) of ANSI C;
@@ -27,11 +27,11 @@ Features of **MicroUI**:
 
 # Usage
 To use MicroUI you will need:
-+ [A compiler for the C Language](https://terminalroot.com/list-of-top-10-c-cpp-compilers/)
-+ [SDL2](https://terminalroot.com/tags#sdl2)
-+ and [OpenGL](https://terminalroot.com/tags#opengl)
++ [A compiler for the C Language](https://en.terminalroot.com.br/list-of-top-10-c-cpp-compilers/)
++ [SDL2](https://en.terminalroot.com.br/tags#sdl2)
++ and [OpenGL](https://en.terminalroot.com.br/tags#opengl)
 
-Duly installed on your machine or through [Conan](https://terminalroot.com/conan-a-package-manager-for-cc/) or [Vcpkg](https://vcpkg.io/en/), in addition to [Git](https://terminalroot.com/tags#git) to clone the repository:
+Duly installed on your machine or through [Conan](https://en.terminalroot.com.br/conan-a-package-manager-for-cc/) or [Vcpkg](https://vcpkg.io/en/), in addition to [Git](https://en.terminalroot.com.br/tags#git) to clone the repository:
 
 {% highlight bash %}
 git clone https://github.com/rxi/microui

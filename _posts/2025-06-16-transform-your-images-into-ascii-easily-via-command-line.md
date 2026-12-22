@@ -15,7 +15,7 @@ tags:
 
 ---  
 
-**Pixcii** is a simple pixel art editor designed to run directly in the [terminal](https://terminalroot.com/tags#terminal) ([CLI](https://terminalroot.com/tags#cli)). Perfect for those who love ASCII art or need a lightweight tool to create minimalist sprites.  
+**Pixcii** is a simple pixel art editor designed to run directly in the [terminal](https://en.terminalroot.com.br/tags#terminal) ([CLI](https://en.terminalroot.com.br/tags#cli)). Perfect for those who love ASCII art or need a lightweight tool to create minimalist sprites.  
 
 🧰 **Key Features:**  
 
@@ -24,7 +24,7 @@ tags:
 * Export to `.txt`  
 * Color support via ANSI escape codes  
 
-🛠️ **Built with:** [C++](https://terminalroot.com/tags#cpp)  
+🛠️ **Built with:** [C++](https://en.terminalroot.com.br/tags#cpp)  
 
 
 <!-- SQUARE - GAMES ROOT -->
@@ -40,7 +40,7 @@ data-ad-slot="5351066970"></ins>
 ---  
 
 ## 🚀 Quick Installation:  
-You’ll need a [C++ compiler](https://terminalroot.com/tags#compilers) and [CMake](https://terminalroot.com/tags#cmake) installed on your system.  
+You’ll need a [C++ compiler](https://en.terminalroot.com.br/tags#compilers) and [CMake](https://en.terminalroot.com.br/tags#cmake) installed on your system.  
 
 {% highlight bash %}  
 git clone https://github.com/ashish0kumar/pixcii  
@@ -68,7 +68,7 @@ cat output.txt
 
 > If there’s no background color, it looks great, but `JPG` images with black backgrounds will also have their backgrounds ignored.  
 
-💡 Useful for prototyping retro art, [creating apps](https://terminalroot.com/startfetch-a-fetch-that-shows-the-zodiac-constellations/), studying terminal manipulation, or making simple assets for ASCII-style games.  
+💡 Useful for prototyping retro art, [creating apps](https://en.terminalroot.com.br/startfetch-a-fetch-that-shows-the-zodiac-constellations/), studying terminal manipulation, or making simple assets for ASCII-style games.  
 
 ---  
 

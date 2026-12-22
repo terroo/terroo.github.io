@@ -13,9 +13,9 @@ tags:
 
 ---
 
-`std::optional` is a functionality introduced in the [C++17](https://terminalroot.com/tags#cppdaily) standard library that encapsulates an optional value, that is, a value that can or cannot be present.
+`std::optional` is a functionality introduced in the [C++17](https://en.terminalroot.com.br/tags#cppdaily) standard library that encapsulates an optional value, that is, a value that can or cannot be present.
 
-It is useful for situations where you want to indicate the absence of a value in a clearer and safer way than using [null pointers](https://terminalroot.com/use-modern-cpp-stdany-in-your-projects/) or special values.
+It is useful for situations where you want to indicate the absence of a value in a clearer and safer way than using [null pointers](https://en.terminalroot.com.br/use-modern-cpp-stdany-in-your-projects/) or special values.
 
 Let's see some examples of use!
 
@@ -164,7 +164,7 @@ int main() {
 
 ---
 
-In summary, `std::optional` is an elegant and safe way to handle optional values in [C++](https://terminalroot.com/tags#cpp), providing a clearer and less error-prone alternative compared to using null pointers or special values.
+In summary, `std::optional` is an elegant and safe way to handle optional values in [C++](https://en.terminalroot.com.br/tags#cpp), providing a clearer and less error-prone alternative compared to using null pointers or special values.
 
 ---
 

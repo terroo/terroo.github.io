@@ -14,11 +14,11 @@ tags:
 
 **Electron** (formerly known as **Atom Shell**) is a free and open-source software framework developed and maintained by [OpenJS Foundation](https://openjsf.org/).
 
-The framework is designed to create desktop applications using web technologies (mainly [HTML](https://terminalroot.com/tags#html), [CSS](https://terminalroot.com/tags#css) and [JavaScript](https://terminalroot.com/tags#javascript), although other technologies such as front-end frameworks and [WebAssembly](https://terminalroot.com/how-to-transform-your-games-into-c-cpp-for-the-web-with-emscripten-sdl2/) are possible) that are rendered using a version of the browser engine [Chromium](https://terminalroot.com/top-10-chrome-extensions-for-developers/) and a back finish using the Node.js execution environment.
+The framework is designed to create desktop applications using web technologies (mainly [HTML](https://en.terminalroot.com.br/tags#html), [CSS](https://en.terminalroot.com.br/tags#css) and [JavaScript](https://en.terminalroot.com.br/tags#javascript), although other technologies such as front-end frameworks and [WebAssembly](https://en.terminalroot.com.br/how-to-transform-your-games-into-c-cpp-for-the-web-with-emscripten-sdl2/) are possible) that are rendered using a version of the browser engine [Chromium](https://en.terminalroot.com.br/top-10-chrome-extensions-for-developers/) and a back finish using the Node.js execution environment.
 
-It also uses several APIs to enable features such as native integration with [Node.js](https://terminalroot.com/tags#nodejs) services and an inter-process communication module.
+It also uses several APIs to enable features such as native integration with [Node.js](https://en.terminalroot.com.br/tags#nodejs) services and an inter-process communication module.
 
-Electron was originally built for Atom and is the main [GUI](https://terminalroot.com/tags#gui) framework behind several open source projects, including [Atom](https://pulsar-edit.dev/), [GitHub Desktop](https://desktop.github.com/), [Light Table]( https://github.com/LightTable/LightTable), [Visual Studio Code](https://terminalroot.com/tags#vscode), [WordPress Desktop](https://apps.wordpress.com/desktop /) and [Eclipse Theia](https://theia-ide.org/).
+Electron was originally built for Atom and is the main [GUI](https://en.terminalroot.com.br/tags#gui) framework behind several open source projects, including [Atom](https://pulsar-edit.dev/), [GitHub Desktop](https://desktop.github.com/), [Light Table]( https://github.com/LightTable/LightTable), [Visual Studio Code](https://en.terminalroot.com.br/tags#vscode), [WordPress Desktop](https://apps.wordpress.com/desktop /) and [Eclipse Theia](https://theia-ide.org/).
 
 ---
 
@@ -28,7 +28,7 @@ Download directly from the website using the links below or use your operating s
 + [Node.js](https://nodejs.org/)
 + [NPM](https://www.npmjs.com/)
 
-Example of installing dependencies on [Ubuntu](https://terminalroot.com/tags#ubuntu):
+Example of installing dependencies on [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu):
 {% highlight bash %}
 sudo apt install nodejs npm
 {% endhighlight %}

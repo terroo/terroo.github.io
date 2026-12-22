@@ -15,18 +15,18 @@ tags:
 
 ---
 
-**Cheerp** is an open source [C](https://terminalroot.com/tags#clanguage)/[C++](https://terminalroot.com/tags#cpp) compiler, with permissive, enterprise-grade license for [Web](https://terminalroot.com/tags#web) applications. It allows compiling practically any C/C++ code for [WebAssembly](https://terminalroot.com/tags#webassembly) and [JavaScript](https://terminalroot.com/tags#javascript).
+**Cheerp** is an open source [C](https://en.terminalroot.com.br/tags#clanguage)/[C++](https://en.terminalroot.com.br/tags#cpp) compiler, with permissive, enterprise-grade license for [Web](https://en.terminalroot.com.br/tags#web) applications. It allows compiling practically any C/C++ code for [WebAssembly](https://en.terminalroot.com.br/tags#webassembly) and [JavaScript](https://en.terminalroot.com.br/tags#javascript).
 
-It is based on and integrated with the [LLVM](https://terminalroot.com/tags#llvm)/[Clang](https://terminalroot.com/tags#clang) infrastructure, and presents several stages of custom optimizations to maximize performance and minimize the size of compiled JavaScript/WebAssembly output.
+It is based on and integrated with the [LLVM](https://en.terminalroot.com.br/tags#llvm)/[Clang](https://en.terminalroot.com.br/tags#clang) infrastructure, and presents several stages of custom optimizations to maximize performance and minimize the size of compiled JavaScript/WebAssembly output.
 
-Cheerp is primarily used to port existing C/C++ libraries and applications to [HTML5](https://terminalroot.com/tags#html), but can also be used to write high-performance Web applications and WebAssembly components from zero.
+Cheerp is primarily used to port existing C/C++ libraries and applications to [HTML5](https://en.terminalroot.com.br/tags#html), but can also be used to write high-performance Web applications and WebAssembly components from zero.
 
 ![Cheerp](/assets/img/web/cheerp-meta.jpg)
 
 ---
 
 # Installation
-There are ready-made binaries for [Windows](https://terminalroot.com/tags#windows), [Ubuntu/Debian](https://terminalroot.com/tags#ubuntu) and [macOS](https: //terminalroot.com/tags#macos).
+There are ready-made binaries for [Windows](https://en.terminalroot.com.br/tags#windows), [Ubuntu/Debian](https://en.terminalroot.com.br/tags#ubuntu) and [macOS](https: //terminalroot.com/tags#macos).
 
 + For Windows you can download the latest version from the [releases](https://github.com/leaningtech/cheerp-meta/releases) page and run the file `https://github.com/leaningtech/ cheerp-meta/releases/download/cheerp-3.0/Cheerp-3.0-Windows.exe`;
 
@@ -52,7 +52,7 @@ To build from scratch just follow the instructions [at this link](https://docs.l
 # Usage
 A basic `Hello, World!` would be:
 
-#### Create a basic file in [C++](https://terminalroot.com/tags#cpp), for example, with the following code:
+#### Create a basic file in [C++](https://en.terminalroot.com.br/tags#cpp), for example, with the following code:
 {% highlight cpp %}
 #include <cheerp/clientlib.h>
 
@@ -66,7 +66,7 @@ Compile with the command:
 /opt/cheerp/bin/clang++ -target cheerp hello.cpp -o hello.js
 {% endhighlight %}
 
-And run with [Node.js](https://terminalroot.com/tags#nodejs):
+And run with [Node.js](https://en.terminalroot.com.br/tags#nodejs):
 {% highlight bash %}
 nodejs hello.js
 {% endhighlight %}

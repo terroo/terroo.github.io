@@ -18,12 +18,12 @@ tags:
 
 Each file type is associated with a specific MIME type, which is represented by a string. For example, the MIME type for plain text files is text/plain, while the MIME type for JPEG images is `image/jpeg`. There are hundreds of standard MIME types that cover a variety of file types, from text documents to audio and video files.
 
-In this article we will see how to identify the `mime-type` of a file using [C++](https://terminalroot.com/tags#cpp) in both [GNU+Linux](https://terminalroot.com/tags#gnulinux) and as a tip on [Windows](https://terminalroot.com/tags#windows).
+In this article we will see how to identify the `mime-type` of a file using [C++](https://en.terminalroot.com.br/tags#cpp) in both [GNU+Linux](https://en.terminalroot.com.br/tags#gnulinux) and as a tip on [Windows](https://en.terminalroot.com.br/tags#windows).
 
 ---
 
 # Identifying mime-type in Linux
-To achieve this in [distribuições](https://terminalroot.com/tags#distro) [GNU+Linux](https://terminalroot.com/tags#gnulinux) we will use the library [libmagic](https://terminalroot.com/tags#https://man.netbsd.org/libmagic.3).
+To achieve this in [distribuições](https://en.terminalroot.com.br/tags#distro) [GNU+Linux](https://en.terminalroot.com.br/tags#gnulinux) we will use the library [libmagic](https://en.terminalroot.com.br/tags#https://man.netbsd.org/libmagic.3).
 
 It is the library used by the [file](https://darwinsys.com/file/) command, which will include the [magic.h](https://github.com/torvalds/linux/blob/master) header /include/uapi/linux/magic.h) which is linked in a [static](https://en.wikipedia.org/wiki/Static_library)([static](https://www.ibm.com/docs/en-us/integration-bus/10.0?topic=libraries-static)).
 
@@ -37,7 +37,7 @@ brew install libmagic # macOS
 {% endhighlight %}
 
 If you don't find it in your system's repository, <u>you can compile from scratch</u>:
-> Remember before you have the compilation tools: [gcc](https://terminalroot.com/tags#gcc), [make](https://terminalroot.com/tags#make), in addition to [wget](https://en.wikipedia.org/wiki/Wget) to download the tarball.
+> Remember before you have the compilation tools: [gcc](https://en.terminalroot.com.br/tags#gcc), [make](https://en.terminalroot.com.br/tags#make), in addition to [wget](https://en.wikipedia.org/wiki/Wget) to download the tarball.
 
 {% highlight bash %}
 wget ftp://ftp.astron.com/pub/file/file-5.40.tar.gz
@@ -129,7 +129,7 @@ After compiling and running, you will see that libmagic will display the **CORRE
 ---
 
 # Tip to identify Mime-Type on Windows
-On [Windows](https://terminalroot.com/tags#windows), you can use `urlmon.h` with the code below:
+On [Windows](https://en.terminalroot.com.br/tags#windows), you can use `urlmon.h` with the code below:
 
 {% highlight cpp %}
 #include <iostream>

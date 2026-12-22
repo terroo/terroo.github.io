@@ -13,15 +13,15 @@ tags:
 
 ![{{ page.title }}]({{ page.image }} '{{ page.description }}')
 
-One of the best ways to work with [Dear ImGui](https://terminalroot.com/tags#imgui) is by combining it with [OpenGL](https://terminalroot.com/tags#opengl) and [SDL2](https://terminalroot.com/tags#sdl2).
+One of the best ways to work with [Dear ImGui](https://en.terminalroot.com.br/tags#imgui) is by combining it with [OpenGL](https://en.terminalroot.com.br/tags#opengl) and [SDL2](https://en.terminalroot.com.br/tags#sdl2).
 
 To be able to follow this tutorial, we will need the tools properly pre-installed on our system. We have all the installation tutorials, they are:
 
-+ [How to Use PNG and JPG Images with SDL2 Images on Windows](https://terminalroot.com/how-to-use-png-and-jpg-images-with-sdl2-images-on-windows/)
++ [How to Use PNG and JPG Images with SDL2 Images on Windows](https://en.terminalroot.com.br/how-to-use-png-and-jpg-images-with-sdl2-images-on-windows/)
 + [Learn to Use Dear ImGui with SDL2](Learn to Use Dear ImGui with SDL2)
-+ [OpenGL Tutorial for Beginners](https://terminalroot.com/opengl-tutorial-for-beginners/)
++ [OpenGL Tutorial for Beginners](https://en.terminalroot.com.br/opengl-tutorial-for-beginners/)
 
-In this article we will see how to compile Dear ImGui with OpenGL and SDL2 on your system, be it [Windows](https://terminalroot.com/tags#windows), [macOS](https://terminalroot.com/tags#macos) or [GNU/Linux](https://terminalroot.com/tags#gnulinux).
+In this article we will see how to compile Dear ImGui with OpenGL and SDL2 on your system, be it [Windows](https://en.terminalroot.com.br/tags#windows), [macOS](https://en.terminalroot.com.br/tags#macos) or [GNU/Linux](https://en.terminalroot.com.br/tags#gnulinux).
 
 Let's go to the steps!
 
@@ -133,7 +133,7 @@ int main(){
 }
 {% endhighlight %}
 
-### 6. Create a [Makefile](https://terminalroot.com/tags#make) for us to compile
+### 6. Create a [Makefile](https://en.terminalroot.com.br/tags#make) for us to compile
 > `vim Makefile`
 
 And insert the content below:

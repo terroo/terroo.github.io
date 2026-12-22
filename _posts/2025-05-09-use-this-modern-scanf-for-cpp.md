@@ -14,9 +14,9 @@ tags:
 ---
 
 `scnlib` is a modern C++ library to replace `scanf` and `std::istream`. This library tries to bring us even closer to the complete replacement of `iostream`
-and `stdio` in [C](https://terminalroot.com/tags#clanguage).
+and `stdio` in [C](https://en.terminalroot.com.br/tags#clanguage).
 
-It's faster than `iostream` and typed, unlike `scanf`. Think of [{fmt}](https://github.com/fmtlib/fmt) or `std::format` in [C++20](https://terminalroot.com/tags#cpp), but in another direction.
+It's faster than `iostream` and typed, unlike `scanf`. Think of [{fmt}](https://github.com/fmtlib/fmt) or `std::format` in [C++20](https://en.terminalroot.com.br/tags#cpp), but in another direction.
 
 This library is the reference implementation of the ISO C++ standards proposal [P1729 "Text Parsing"](https://wg21.link/p1729).
 
@@ -34,7 +34,7 @@ data-ad-slot="5351066970"></ins>
 ---
 
 ## Installation
-To compile, simply clone with [git](https://terminalroot.com/tags#git) and use [CMake](https://terminalroot.com/tags#cmake) and install:
+To compile, simply clone with [git](https://en.terminalroot.com.br/tags#git) and use [CMake](https://en.terminalroot.com.br/tags#cmake) and install:
 
 {% highlight bash %}
 git clone https://github.com/eliaskosunen/scnlib
@@ -48,7 +48,7 @@ sudo cmake --install build
 ---
 
 ## Basic example
-In this example, in addition to `scnlib`, there is also the use of [`println` from C++23](https://terminalroot.com/how-to-install-gcc-14-and-use-cpp23/), we will read 2 numbers via prompt and their sum will automatically be displayed:
+In this example, in addition to `scnlib`, there is also the use of [`println` from C++23](https://en.terminalroot.com.br/how-to-install-gcc-14-and-use-cpp23/), we will read 2 numbers via prompt and their sum will automatically be displayed:
 
 > `main.cpp`
 

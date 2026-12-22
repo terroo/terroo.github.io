@@ -24,7 +24,7 @@ Which is exactly what we are going to see here today.
 
 Usually, to do this type of reading and data separation, programmers create `classes`, `structs`, `enums` to *TOKENIZE*, however, the [STD](https://en.wikipedia.org/wiki/C_standard_library) and [STL](https://en.wikipedia.org/wiki/C++_Standard_Library) already have a function that does this for us, which is `strtok`. It can be found on page 3 of the manual: `man 3 strtok`.
 
-Let's assume that we are going to make a parser in a programming language, in this case [Python](https://terminalroot.com/tags#python), so we have this string that has this line:
+Let's assume that we are going to make a parser in a programming language, in this case [Python](https://en.terminalroot.com.br/tags#python), so we have this string that has this line:
 
 {% highlight cpp %}
 std::string str = "number = 3 + 6";

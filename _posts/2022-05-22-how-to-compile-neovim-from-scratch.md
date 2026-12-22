@@ -12,9 +12,9 @@ tags:
 
 ---
 
-When some plugin wants the latest version of [Neovim](https://terminalroot.com/tags#neovim) and your operating system repository doesn't have it yet, the solution is to compile it from scratch or download an AppImage when available.
+When some plugin wants the latest version of [Neovim](https://en.terminalroot.com.br/tags#neovim) and your operating system repository doesn't have it yet, the solution is to compile it from scratch or download an AppImage when available.
 
-Let's see that this task is very simple and in this example we will show in [Ubuntu](https://terminalroot.com/tags#ubuntu) **22.04 LTS** and you can adapt to any other system, using *search* from your package manager.
+Let's see that this task is very simple and in this example we will show in [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu) **22.04 LTS** and you can adapt to any other system, using *search* from your package manager.
 
 ---
 
@@ -50,7 +50,7 @@ data-ad-slot="5351066970"></ins>
 
 # Building
 Now just clone from [repository](https://github.com/neovim/neovim)
-> **NOTE**: it is necessary first to use the command `make CMAKE_BUILD_TYPE=RelWithDebInfo` so that there is no *lag* when exiting Neovim, because in this case, we will use [CMake](https://terminalroot.com /tags#cmake) .
+> **NOTE**: it is necessary first to use the command `make CMAKE_BUILD_TYPE=RelWithDebInfo` so that there is no *lag* when exiting Neovim, because in this case, we will use [CMake](https://en.terminalroot.com.br /tags#cmake) .
 
 {% highlight sh %}
 git clone https://github.com/neovim/neovim
@@ -63,7 +63,7 @@ sudo make install
 ---
 
 # Solving possible problems
-If you have trouble reading the `lfs` of [Lua](https://terminalroot.com/tags#lua) install with [LuaRocks](https://luarocks.org/):
+If you have trouble reading the `lfs` of [Lua](https://en.terminalroot.com.br/tags#lua) install with [LuaRocks](https://luarocks.org/):
 
 {% highlight sh %}
 sudo luarocks install luafilesystem

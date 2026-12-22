@@ -18,7 +18,7 @@ tags:
 
 The game is a side-scroller where the player controls a bird, attempting to fly between columns of green pipes without hitting them. Nguyen created the game over the period of several days, using a bird protagonist that he had designed for a cancelled game in 2012.
 
-In this article we will see how to recreate with [C++](https://terminalroot.com/tags#cpp) and [SFML](https://terminalroot.com.br/tags#sfml), at the end of the article there is also a video that demonstrates in video all the steps done here.
+In this article we will see how to recreate with [C++](https://en.terminalroot.com.br/tags#cpp) and [SFML](https://terminalroot.com.br/tags#sfml), at the end of the article there is also a video that demonstrates in video all the steps done here.
 
 ---
 

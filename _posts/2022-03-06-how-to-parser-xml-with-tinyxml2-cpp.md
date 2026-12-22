@@ -14,13 +14,13 @@ tags:
 
 ---
 
-We have already published about [Expat XML](https://terminalroot.com/how-to-parse-xml-with-expat-in-c-cpp/) which is also a alternative for parsing [XML](http://en.wikipedia.org/wiki/XML).
+We have already published about [Expat XML](https://en.terminalroot.com.br/how-to-parse-xml-with-expat-in-c-cpp/) which is also a alternative for parsing [XML](http://en.wikipedia.org/wiki/XML).
 
 However, **TinyXML2** is simpler and just as efficient as Expat .
 
 [TinyXML2](https://github.com/leethomason/tinyxml2) parses an XML document and builds from it a Document Object Model (DOM) that can be read, modified and saved.
 
-TinyXML2 is an improvement of TinyXML 1, but TinyXML2's parser implementation is more suitable for use in [games](https://terminalroot.com/tags#games). It uses less memory, is faster, and uses far fewer memory allocations.
+TinyXML2 is an improvement of TinyXML 1, but TinyXML2's parser implementation is more suitable for use in [games](https://en.terminalroot.com.br/tags#games). It uses less memory, is faster, and uses far fewer memory allocations.
 
 ---
 
@@ -28,7 +28,7 @@ TinyXML2 is an improvement of TinyXML 1, but TinyXML2's parser implementation is
 I forked the original project so that the repository has fewer files and takes less time for you to implement, because the library itself is only 2 files: the header(`tinyxml2.hpp`) and the source(`tinyxml2.cpp` ).
 > In the original version the header is with `.h` extension I renamed it to `tinyxml2.hpp`, ie `.hpp` extension.
 
-To implement, use [Git](https://terminalroot.com/tags#git) to clone and use the `tinyxml2.hpp` and `tinyxml2.cpp` files for your project.
+To implement, use [Git](https://en.terminalroot.com.br/tags#git) to clone and use the `tinyxml2.hpp` and `tinyxml2.cpp` files for your project.
 {% highlight cpp %}
 mkdir myproject
 cd myproject

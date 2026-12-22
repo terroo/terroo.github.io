@@ -13,18 +13,18 @@ tags:
 
 ---
 
-The arguments via command line leveraged the [UNIX](https://terminalroot.com/tags#unix) commands making them into high power tools.
+The arguments via command line leveraged the [UNIX](https://en.terminalroot.com.br/tags#unix) commands making them into high power tools.
 
-Today we are going to meet `argparse` a library written in [Modern C++](https://terminalroot.com/tags#cpp). This tool not only helps you to create arguments in a professional way, but also to create `help` in a practical way.
+Today we are going to meet `argparse` a library written in [Modern C++](https://en.terminalroot.com.br/tags#cpp). This tool not only helps you to create arguments in a professional way, but also to create `help` in a practical way.
 
 ---
 
 # Installation
 Dependencies:
-+ [gcc](https://terminalroot.com/tags#gcc), [clang](https://terminalroot.com/tags#clang) or [MSVC](https://learn.microsoft.com/cpp/build/reference/compiler-options?view=msvc-170);
-+ [Make](https://terminalroot.com/tags#make)
-+ [CMake](https://terminalroot.com/tags#cmake)
-+ [Git](https://terminalroot.com/tags#git)
++ [gcc](https://en.terminalroot.com.br/tags#gcc), [clang](https://en.terminalroot.com.br/tags#clang) or [MSVC](https://learn.microsoft.com/cpp/build/reference/compiler-options?view=msvc-170);
++ [Make](https://en.terminalroot.com.br/tags#make)
++ [CMake](https://en.terminalroot.com.br/tags#cmake)
++ [Git](https://en.terminalroot.com.br/tags#git)
 
 Run the commands in order:
 

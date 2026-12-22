@@ -18,7 +18,7 @@ tags:
 
 Creating a C/C++ Compiler is a very difficult thing to write and takes years, in many cases: decades. And besides, it's trying to compete with those who dominate the market and will be almost impossible to replace.
 
-The [C language](https://terminalroot.com/tags#clanguage) had its first compiler(`cc` *C Compiler*) made by its own creator: [Dennis Ritchie](https://en.wikipedia.org/wiki/Dennis_Ritchie). So was [C++](https://terminalroot.com/tags#cpp), its first compiler(`Cfront`) was written by its creator: [Bjarne Stroustrup](https://en.wikipedia.org/wiki/Bjarne_Stroustrup).
+The [C language](https://en.terminalroot.com.br/tags#clanguage) had its first compiler(`cc` *C Compiler*) made by its own creator: [Dennis Ritchie](https://en.wikipedia.org/wiki/Dennis_Ritchie). So was [C++](https://en.terminalroot.com.br/tags#cpp), its first compiler(`Cfront`) was written by its creator: [Bjarne Stroustrup](https://en.wikipedia.org/wiki/Bjarne_Stroustrup).
 
 People always like alternative tools for *n* reasons.
 
@@ -36,16 +36,16 @@ Let's go to the list!
 # 01. [GNU Compiler Collection](https://gcc.gnu.org) `gcc/g++`
 ![GCC](/assets/img/cpp/compilers/gcc.jpg)
 
-This one certainly had and should always be the first in any list of [C/C++](https://terminalroot.com/tags#cpp) compilers. Well, it supports the largest number of architectures, the oldest among the best and served as a basis/inspiration (in some cases even *fork*) for several others, including the other two best.
+This one certainly had and should always be the first in any list of [C/C++](https://en.terminalroot.com.br/tags#cpp) compilers. Well, it supports the largest number of architectures, the oldest among the best and served as a basis/inspiration (in some cases even *fork*) for several others, including the other two best.
 
-It is a complete compiler and **optimizer** produced by the [GNU Project](https://terminalroot.com/tags#gnu) that supports various programming languages, hardware architectures and operating systems. The **Free Software Foundation (FSF)** distributes [GCC](https://terminalroot.com/tags#gcc) as [free software](https://terminalroot.com/tags/# freesoftware) under the [GNU General Public License (GNU GPL)](https://www.gnu.org/licenses/gpl-3.0.html).
+It is a complete compiler and **optimizer** produced by the [GNU Project](https://en.terminalroot.com.br/tags#gnu) that supports various programming languages, hardware architectures and operating systems. The **Free Software Foundation (FSF)** distributes [GCC](https://en.terminalroot.com.br/tags#gcc) as [free software](https://en.terminalroot.com.br/tags/# freesoftware) under the [GNU General Public License (GNU GPL)](https://www.gnu.org/licenses/gpl-3.0.html).
 
 With around **15 million lines of code** in 2019, <u>GCC is one of the biggest free software out there</u>.
 
-When it was first released in 1987 by [Richard Stallman](https://en.wikipedia.org/wiki/Richard_Stallman), the GCC 1.0 was named the *GNU C Compiler* as it only dealt with the [C programming language](https://terminalroot.com/why-is-the-c-programming-language-still-on-the-rise/). It was extended to compile [C++](https://terminalroot.com/tags#cpp) in December of that year. Today it has a list of several other [programming languages](https://terminalroot.com/tags#programming)
+When it was first released in 1987 by [Richard Stallman](https://en.wikipedia.org/wiki/Richard_Stallman), the GCC 1.0 was named the *GNU C Compiler* as it only dealt with the [C programming language](https://en.terminalroot.com.br/why-is-the-c-programming-language-still-on-the-rise/). It was extended to compile [C++](https://en.terminalroot.com.br/tags#cpp) in December of that year. Today it has a list of several other [programming languages](https://en.terminalroot.com.br/tags#programming)
 
 + Official page: <https://gcc.gnu.org/>
-+ Installation tutorials: [On GNU and Unix-like systems](https://terminalroot.com/tags#gcc) and [Windows](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/)
++ Installation tutorials: [On GNU and Unix-like systems](https://en.terminalroot.com.br/tags#gcc) and [Windows](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/)
 
 Usage examples:
 > Compile C++ code, eg `main.cpp`
@@ -70,11 +70,11 @@ It was initially developed by [Chris Lattner](https://github.com/lattner)(perhap
 
 Chris Lattner has stated several times that he was interviewed that his biggest source of inspiration was the GCC.
 
-[Clang](https://terminalroot.com/tags#clang) is nothing more than a **front-end** for [LLVM](https://terminalroot.com/tags#llvm ).
+[Clang](https://en.terminalroot.com.br/tags#clang) is nothing more than a **front-end** for [LLVM](https://en.terminalroot.com.br/tags#llvm ).
 
-**LLVM** is the one who actually transforms the code! It is written in [C++](https://terminalroot.com/tags#cpp) and took about two decades to get ready, and that was only possible because [Apple](https://terminalroot. com/tags#macos) was the company responsible for financially supporting the LLVM programmers during all this time, but also had support from companies: Google, Microsoft, ARM, Sony, Intel, and AMD.
+**LLVM** is the one who actually transforms the code! It is written in [C++](https://en.terminalroot.com.br/tags#cpp) and took about two decades to get ready, and that was only possible because [Apple](https://terminalroot. com/tags#macos) was the company responsible for financially supporting the LLVM programmers during all this time, but also had support from companies: Google, Microsoft, ARM, Sony, Intel, and AMD.
 
-> LLVM is also used by languages: [Zig](https://github.com/ziglang/zig/issues/16270), [Swift](https://terminalroot.com/how-to-install-swift-programming-language-on-ubuntu/), [Rust](https://terminalroot.com/tags#rust), [Codon](https://terminalroot.com/codon-a-python-compiler-written-with-cpp-and-llvm/) and among several others. Therefore, these new languages are, in fact, **front-end** to **C++/LLVM**, which is one of the reasons they have appeared in so many numbers in recent years!
+> LLVM is also used by languages: [Zig](https://github.com/ziglang/zig/issues/16270), [Swift](https://en.terminalroot.com.br/how-to-install-swift-programming-language-on-ubuntu/), [Rust](https://en.terminalroot.com.br/tags#rust), [Codon](https://en.terminalroot.com.br/codon-a-python-compiler-written-with-cpp-and-llvm/) and among several others. Therefore, these new languages are, in fact, **front-end** to **C++/LLVM**, which is one of the reasons they have appeared in so many numbers in recent years!
 
 In addition to C/C++, Clang/LLVM also compiles the codes of languages: Objective-C, Objective-C++, OpenMP, OpenCL, RenderScript and CUDA.
 
@@ -97,10 +97,10 @@ clang main.c
 # 03. [Microsoft Visual C++](https://learn.microsoft.com/en-us/cpp/?view=msvc-170) `msvc/cl`
 ![MSVC](/assets/img/cpp/compilers/msvc.jpg)
 
-**MSVC** was originally a standalone product, but later became part of [Visual Studio](https://terminalroot.com/the-32-best-ides-text-editors-for-cpp#23-visual-studio). It has tools for developing and debugging C and C++ code.
+**MSVC** was originally a standalone product, but later became part of [Visual Studio](https://en.terminalroot.com.br/the-32-best-ides-text-editors-for-cpp#23-visual-studio). It has tools for developing and debugging C and C++ code.
 
 + Official page: <https://learn.microsoft.com/en-us/cpp>
-+ Installation tutorials: [Windows](https://terminalroot.com/how-to-compile-with-msvc-via-command-line/)
++ Installation tutorials: [Windows](https://en.terminalroot.com.br/how-to-compile-with-msvc-via-command-line/)
 
 Usage examples:
 > Compile C++ code, eg `main.cpp`
@@ -118,7 +118,7 @@ cl main.c
 # 04. [Intel C++ Compiler](https://www.intel.com/content/www/us/en/developer/tools/oneapi/dpc-compiler.html) `icpx/icx`
 ![icx](/assets/img/cpp/compilers/intel.jpg)
 
-This compiler is part of the Intel OneAPI HPC Toolkit which are Intel C, C++ ,SYCL and Data Parallel C++ (DPC++) compilers for Intel processor-based systems, available for [Windows](https://terminalroot.com. br/tags#windows), [GNU/Linux](https://terminalroot.com/tags#gnu) and [macOS](https://terminalroot.com/tags#macos)
+This compiler is part of the Intel OneAPI HPC Toolkit which are Intel C, C++ ,SYCL and Data Parallel C++ (DPC++) compilers for Intel processor-based systems, available for [Windows](https://terminalroot.com. br/tags#windows), [GNU/Linux](https://en.terminalroot.com.br/tags#gnu) and [macOS](https://en.terminalroot.com.br/tags#macos)
 
 + Web address: <https://www.intel.com/content/www/us/en/developer/tools/oneapi/dpc-compiler.html>
 + Installation Tutorials: [On Linux distros](https://www.intel.com/content/www/us/en/docs/dpcpp-cpp-compiler/get-started-guide/2023-0/get-started-on-linux.html) and on [Windows](https://www.intel.com/content/www/us/en/docs/dpcpp-cpp-compiler/get-started-guide/2023-0/get-started-on-windows.html)

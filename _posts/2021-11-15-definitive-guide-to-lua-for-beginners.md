@@ -948,7 +948,7 @@ LuaJIT earns double points in the engineering aspect, because not only is LuaJIT
 ---
 
 # LuaRocks
-LuaRocks is a package manager for the Lua programming language, similar to package managers for other languages ​​such as: [npm](https://terminalroot.com.br/tags#javascript)(JavaScript), [composer](https ://terminalroot.com.br/tags#php)(PHP), [gem](https://terminalroot.com.br/tags#ruby)(Ruby), [pip](https://terminalroot.com .br/tags#pythons)(Python) and among others.
+LuaRocks is a package manager for the Lua programming language, similar to package managers for other languages ​​such as: [npm](https://terminalroot.com.br/tags#javascript)(JavaScript), [composer](https ://terminalroot.com.br/tags#php)(PHP), [gem](https://terminalroot.com.br/tags#ruby)(Ruby), [pip](https://en.terminalroot.com.br .br/tags#pythons)(Python) and among others.
 
 Its official website is: <https://luarocks.org/>
 

@@ -14,7 +14,7 @@ tags:
 
 ---
 
-🔊 Knowing how to use and write [PHP](https://terminalroot.com/tags#php) extensions is a critical [PHP](https://terminalroot.com/tags#php) development skill that can save significant time and allow you to quickly add new features to your applications. In this video we will see how to create extensions for [PHP](https://terminalroot.com/php) using [C](https://terminalroot.com/tags#linguagemc)/[C++](https: //terminalroot.com/cpp).
+🔊 Knowing how to use and write [PHP](https://en.terminalroot.com.br/tags#php) extensions is a critical [PHP](https://en.terminalroot.com.br/tags#php) development skill that can save significant time and allow you to quickly add new features to your applications. In this video we will see how to create extensions for [PHP](https://en.terminalroot.com.br/php) using [C](https://en.terminalroot.com.br/tags#linguagemc)/[C++](https: //terminalroot.com/cpp).
 
 ---
 
@@ -68,7 +68,7 @@ PHP_FUNCTION(terminalroot){
 }
 {% endhighlight %}
 
-Create an example file `.m4`([Autotools](https://terminalroot.com/gnu-autotools-ultimate-tutorial-for-beginners/)): `config.m4`, example:
+Create an example file `.m4`([Autotools](https://en.terminalroot.com.br/gnu-autotools-ultimate-tutorial-for-beginners/)): `config.m4`, example:
 {% highlight bash %}
 PHP_ARG_ENABLE(terminalroot, Just a Basic Example of PHP Extension with C++, [ --enable-terminalroot Enable Support for this Ext])
 if test "$TERMINALROOT" != "no"; then
@@ -108,7 +108,7 @@ php -dextension=terminalroot script.php
 ---
 
 # Useful links
-+ <https://terminalroot.com/create-2d-games-with-php-and-raylib/>
++ <https://en.terminalroot.com.br/create-2d-games-with-php-and-raylib/>
 + <https://www.zend.com/resources/writing-php-extensions>
 
 

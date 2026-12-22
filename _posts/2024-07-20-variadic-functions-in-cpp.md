@@ -13,7 +13,7 @@ tags:
 
 ---
 
-Variadic functions (or functions with a variable number of arguments) in [C++](https://terminalroot.com/tags#cpp) are functions that can take an indeterminate number of arguments.
+Variadic functions (or functions with a variable number of arguments) in [C++](https://en.terminalroot.com.br/tags#cpp) are functions that can take an indeterminate number of arguments.
 
 > This is useful when the number of arguments the function needs to process is not known in advance.
 

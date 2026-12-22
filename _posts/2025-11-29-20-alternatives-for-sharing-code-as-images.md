@@ -14,7 +14,7 @@ tags:
 
 ---
 
-A few years ago, I published [a list of good options for sharing code snippets](https://terminalroot.com/best-alternatives-for-sharing-code-snippets/).
+A few years ago, I published [a list of good options for sharing code snippets](https://en.terminalroot.com.br/best-alternatives-for-sharing-code-snippets/).
 
 Now, with new tools emerging and others evolving, I've prepared an updated version: **20 Alternatives for Sharing Code as Images**. If you've seen the old list, this is a continuation, but with IMAGES. If you haven't, this new selection already includes what's worth using today.
 

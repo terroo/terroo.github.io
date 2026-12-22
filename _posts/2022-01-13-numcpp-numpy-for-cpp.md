@@ -14,12 +14,12 @@ tags:
 
 ---
 
-**NumCpp** is an implementation for [C++](https://terminalroot.com/tags#cpp) of the Numpy library of [Python](https://terminalroot.com/tags#python) which is for work with multidimensional arrays widely used in [Machine Learning](https://terminalroot.com/tags#machinelearning) .
+**NumCpp** is an implementation for [C++](https://en.terminalroot.com.br/tags#cpp) of the Numpy library of [Python](https://en.terminalroot.com.br/tags#python) which is for work with multidimensional arrays widely used in [Machine Learning](https://en.terminalroot.com.br/tags#machinelearning) .
 
 ---
 
 # Installation
-In order to use NumCpp on your system it is necessary to clone and compile. Dependencies: [CMake](https://terminalroot.com/how-to-compile-your-programs-with-cmake/), [ Make](https://terminalroot.com/how-to-create-a-makefile/) and [g++](https://terminalroot.com/gcc-vs-llvm-which-is-the-best-compiler/):
+In order to use NumCpp on your system it is necessary to clone and compile. Dependencies: [CMake](https://en.terminalroot.com.br/how-to-compile-your-programs-with-cmake/), [ Make](https://en.terminalroot.com.br/how-to-create-a-makefile/) and [g++](https://en.terminalroot.com.br/gcc-vs-llvm-which-is-the-best-compiler/):
 {% highlight sh %}
 git clone https://github.com/dpilger26/NumCpp
 cd NumCpp

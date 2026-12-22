@@ -12,7 +12,7 @@ tags:
 
 ---
 
-**PyFlow** is an interactive [Python](https://terminalroot.com/tags#python) development tool structured in [open source](https://terminalroot.com/tags#opensource) graphs.
+**PyFlow** is an interactive [Python](https://en.terminalroot.com.br/tags#python) development tool structured in [open source](https://en.terminalroot.com.br/tags#opensource) graphs.
 
 With **PyFlow** you can create code blocks in which you can edit and run Python code, you can move and resize blocks in an infinite 2D plane. Just link the blocks to highlight dependencies, Pyflow will automatically run your blocks in the correct order.
 
@@ -46,7 +46,7 @@ data-ad-slot="5351066970"></ins>
 
 ---
 
-Then right-click on the plane and choose the type of block: [Markdown](https://terminalroot.com/tags#markdown) or `Code` .
+Then right-click on the plane and choose the type of block: [Markdown](https://en.terminalroot.com.br/tags#markdown) or `Code` .
 
 ![PyFlow Code or Markdown](/assets/img/python/pyflow-code.jpg)
 

@@ -12,7 +12,7 @@ tags:
 
 ---
 
-As in other programming languages: [C++](https://terminalroot.com/tags#cpp) and [C](https://terminalroot.com/tags#clanguage), for example, the three dots (`...`) are used when declaring a method as a parameter.
+As in other programming languages: [C++](https://en.terminalroot.com.br/tags#cpp) and [C](https://en.terminalroot.com.br/tags#clanguage), for example, the three dots (`...`) are used when declaring a method as a parameter.
 
 These points allow NO arguments to be passed, as well as multiple arguments to be passed when the method is called. These three points are also known as `var args`.
 

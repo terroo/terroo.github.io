@@ -15,9 +15,9 @@ tags:
 
 ---
 
-[Clang](https://terminalroot.com/tags#clang) is a front-end compiler for the languages [C](https://terminalroot.com/tags#linguagemc), [C++ ](https://terminalroot.com/tags#cpp), [Objective-C](https://pt.wikipedia.org/wiki/Objective-C) and [Objective-C++](https:// en.wikipedia.org/wiki/Objective-C) that uses [LLVM](https://terminalroot.com/tags#llvm) as a backend .
+[Clang](https://en.terminalroot.com.br/tags#clang) is a front-end compiler for the languages [C](https://en.terminalroot.com.br/tags#linguagemc), [C++ ](https://en.terminalroot.com.br/tags#cpp), [Objective-C](https://pt.wikipedia.org/wiki/Objective-C) and [Objective-C++](https:// en.wikipedia.org/wiki/Objective-C) that uses [LLVM](https://en.terminalroot.com.br/tags#llvm) as a backend .
 
-It aims to be another alternative to [GCC](https://terminalroot.com/tags#gcc), the [GNU](https://terminalroot.com/tags#gnu) set of compilers .
+It aims to be another alternative to [GCC](https://en.terminalroot.com.br/tags#gcc), the [GNU](https://en.terminalroot.com.br/tags#gnu) set of compilers .
 
 ---
 
@@ -84,4 +84,4 @@ sudo ldconfig
 {% endhighlight %}
 
 And be happy! 😃
-> Mainly you who use [Gentoo](https://terminalroot.com/tags#gentoo) and **NO** will need to compile **Clang** every time there is a new version!!! It takes time pakas! 😛
+> Mainly you who use [Gentoo](https://en.terminalroot.com.br/tags#gentoo) and **NO** will need to compile **Clang** every time there is a new version!!! It takes time pakas! 😛

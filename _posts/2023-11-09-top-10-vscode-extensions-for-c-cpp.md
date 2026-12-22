@@ -14,7 +14,7 @@ tags:
 
 ---
 
-[Visual Studio Code (VSCode)](https://terminalroot.com/tags#vscode) is a tool widely used by [C](https://terminalroot.com/tags#linguagemc) developers /[C++](https://terminalroot.com/tags#cpp) due to its flexibility and the wealth of extensions available.
+[Visual Studio Code (VSCode)](https://en.terminalroot.com.br/tags#vscode) is a tool widely used by [C](https://en.terminalroot.com.br/tags#linguagemc) developers /[C++](https://en.terminalroot.com.br/tags#cpp) due to its flexibility and the wealth of extensions available.
 
 In this article, we will present the **10 best VSCode extensions for C/C++**, which can improve your productivity and development experience in this language.
 
@@ -112,7 +112,7 @@ Install the extension: <a href="https://marketplace.visualstudio.com/items?itemN
 ---
 
 ## Bonus: Color Theme
-A lot of people ask me which Color Theme I use in [Vim](https://terminalroot.com/tags#vim)/[Neovim](https://terminalroot.com/tags#neovim) and also in [VSCode](https://terminalroot.com/tags#vscode). And the answer is that I use a color theme created by a Brazilian which is the theme: [Sobrio](https://sobrio.elvessousa.com/):
+A lot of people ask me which Color Theme I use in [Vim](https://en.terminalroot.com.br/tags#vim)/[Neovim](https://en.terminalroot.com.br/tags#neovim) and also in [VSCode](https://en.terminalroot.com.br/tags#vscode). And the answer is that I use a color theme created by a Brazilian which is the theme: [Sobrio](https://sobrio.elvessousa.com/):
 
 ![Sobrio Color Theme](/assets/img/vscode/vscode-c-cpp/11.png)
 

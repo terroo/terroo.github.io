@@ -17,7 +17,7 @@ tags:
 
 If you manage multiple servers via SSH, you should check out **LazySSH**.
 
-It's a [terminal](https://terminalroot.com/tags#terminal)-based ([TUI](https://terminalroot.com/tags#tui)) [SSH](https://terminalroot.com/tags#ssh) manager, inspired by tools like *lazydocker* and *k9s*, that makes it easy to navigate and manage entries in your `~/.ssh/config` file.
+It's a [terminal](https://en.terminalroot.com.br/tags#terminal)-based ([TUI](https://en.terminalroot.com.br/tags#tui)) [SSH](https://en.terminalroot.com.br/tags#ssh) manager, inspired by tools like *lazydocker* and *k9s*, that makes it easy to navigate and manage entries in your `~/.ssh/config` file.
 
 + Search by alias, IP, or tags
 + Pin favorite servers

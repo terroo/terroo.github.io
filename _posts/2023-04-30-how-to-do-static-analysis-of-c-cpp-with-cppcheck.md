@@ -14,7 +14,7 @@ tags:
 
 ---
 
-The programming languages [C](https://terminalroot.com/tags#clanguage) and [C++](https://terminalroot.com/tags#cpp) have several optional tools that: knowing how to use them them, will be essential for writing *secure code*.
+The programming languages [C](https://en.terminalroot.com.br/tags#clanguage) and [C++](https://en.terminalroot.com.br/tags#cpp) have several optional tools that: knowing how to use them them, will be essential for writing *secure code*.
 
 That's why they are recommended languages for professionals in the area, otherwise, the person should look for easier languages that manage things automatically where the programmer often doesn't even know what he's really doing. C and C++ is like an **airplane control panel**, and sometimes people want to use them like a *TV remote*.
 
@@ -30,7 +30,7 @@ In this article we will see how to use **Cppcheck** which is one of the best kno
 ---
 
 # About cppcheck
-Cppcheck is a static code analysis tool for the C and C++ programming languages. It is a versatile tool that can check non-standard codes. Cppcheck is a [free software](https://terminalroot.com/tags#freesoftware) made under the license [GNU General Public License](https://terminalroot.com/tags#gnu).
+Cppcheck is a static code analysis tool for the C and C++ programming languages. It is a versatile tool that can check non-standard codes. Cppcheck is a [free software](https://en.terminalroot.com.br/tags#freesoftware) made under the license [GNU General Public License](https://en.terminalroot.com.br/tags#gnu).
 
 Cppcheck supports a wide variety of static checks that may not be covered by the compiler itself. These checks are static analyzes that can be performed at the source code level.
 
@@ -46,7 +46,7 @@ Some of the supported checks include:
 + Elimination of dead code using usedFunction option
 + Miscellaneous stylistic and performance bugs
 
-The project is actively under development and maintained on different operating systems. He found valid bugs in several popular projects such as [Linux kernel](https://terminalroot.com/tags#linux) and MPlayer.
+The project is actively under development and maintained on different operating systems. He found valid bugs in several popular projects such as [Linux kernel](https://en.terminalroot.com.br/tags#linux) and MPlayer.
 
 ---
 
@@ -59,7 +59,7 @@ sudo apt install cppcheck # Ubuntu, Debian, Mint and similar
 emerge cppcheck # Gentoo, Funtoo and the like
 {% endhighlight %}
 
-Or you can also install directly from the source code available on [GitHub](https://terminalroot.com/tags#github), like this:
+Or you can also install directly from the source code available on [GitHub](https://en.terminalroot.com.br/tags#github), like this:
 {% highlight bash %}
 git clone git://github.com/danmar/cppcheck
 cd cppcheck
@@ -154,7 +154,7 @@ nofile:0:0: information: Cppcheck cannot find all the include files (use --check
 
 But, with this example, we see how useful static analysis with `cppcheck` can help you in everyday life. Remembering that we spend more time *debugging* than *writing the code* itself, so these analyzes will save you a lot of work and also *headaches*.
 
-There are plugins for Cppcheck for several IDEs and Editors such as: [Vim](https://terminalroot.com/tags#vim), [Neovim](https://terminalroot.com/tags#neovim), [Emacs](https://terminalroot.com/tags#emacs), Eclipse, [Code:Blocks](https://terminalroot.com/the-32-best-ides-text-editors-for-cpp/#09-codeblocks), [Qt Creator](https://terminalroot.com/tags#cpp), [Kdevelop](https://terminalroot.com/the-32-best-ides-text-editors-for-cpp/) and many more!
+There are plugins for Cppcheck for several IDEs and Editors such as: [Vim](https://en.terminalroot.com.br/tags#vim), [Neovim](https://en.terminalroot.com.br/tags#neovim), [Emacs](https://en.terminalroot.com.br/tags#emacs), Eclipse, [Code:Blocks](https://en.terminalroot.com.br/the-32-best-ides-text-editors-for-cpp/#09-codeblocks), [Qt Creator](https://en.terminalroot.com.br/tags#cpp), [Kdevelop](https://en.terminalroot.com.br/the-32-best-ides-text-editors-for-cpp/) and many more!
 
 For more information visit the [repository on GitHub](https://github.com/danmar/cppcheck) and the page on [Source Forge](https://cppcheck.sourceforge.io/).
 

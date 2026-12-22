@@ -16,7 +16,7 @@ tags:
 
 ---
 
-We've already made a [article about flags](https://terminalroot.com/10-flags-and-parameters-tips-for-gnu-gcc/) that works for both [GCC](https://terminalroot.com/tags#gcc) and [Clang](https://terminalroot.com/tags#clang), however, those tips have general instructions for compilation.
+We've already made a [article about flags](https://en.terminalroot.com.br/10-flags-and-parameters-tips-for-gnu-gcc/) that works for both [GCC](https://en.terminalroot.com.br/tags#gcc) and [Clang](https://en.terminalroot.com.br/tags#clang), however, those tips have general instructions for compilation.
 
 In this article, we will specify more the objective at "compile time" that directly influences the performance of the *binary*, making the **speed** at "runtime" better!
 
@@ -34,9 +34,9 @@ data-ad-slot="5351066970"></ins>
 ---
 
 ## 01. The basics
-The `-fsanitize=address` flag and all the others in [sanitize](https://github.com/google/sanitizers)(`libasan`), from Google, which was natively implemented by the [GNU Project](https://terminalroot.com/tags#gnu) are used to check for *memory leaks*, *memory violations* and other related failures.
+The `-fsanitize=address` flag and all the others in [sanitize](https://github.com/google/sanitizers)(`libasan`), from Google, which was natively implemented by the [GNU Project](https://en.terminalroot.com.br/tags#gnu) are used to check for *memory leaks*, *memory violations* and other related failures.
 
-However, it should only be used during development, when you are going to make it available for production, that is, the *release* version. The ideal is to create the [Makefile](https://terminalroot.com/tags#make), or [CMake](https://terminalroot.com/tags#cmake) or any other compilation tool without this flag. In fact, it is a good idea to remove any other *debug* flag, including: `-g`, `-Wall`, `-Werror`, `-pedantic`, `-Wpedantic`,...
+However, it should only be used during development, when you are going to make it available for production, that is, the *release* version. The ideal is to create the [Makefile](https://en.terminalroot.com.br/tags#make), or [CMake](https://en.terminalroot.com.br/tags#cmake) or any other compilation tool without this flag. In fact, it is a good idea to remove any other *debug* flag, including: `-g`, `-Wall`, `-Werror`, `-pedantic`, `-Wpedantic`,...
 
 Because they, especially `-fsanitize=address`, make the binary execution very slow. You can replace it with the optimizer, for example, `-O1`, `-O2` or `-O3`:
 
@@ -46,7 +46,7 @@ Because they, especially `-fsanitize=address`, make the binary execution very sl
 
 + `-O3` **(Aggressive optimization)** - Includes all optimizations from `-O2` and adds new, more aggressive ones, such as increased *inlining* and *loop vectorization*. May increase code size and, in some cases, reduce performance due to over-optimization.
 
-And there is also `-Ofast`, although it is the most aggressive of all and *almost equivalent* to `-O3`, it can completely optimize the code, making it even faster, since it still includes the `-ffast-math` flag, this can be good, but the ideal is to do tests, since some precision calculations, mainly for the `double` and `float` types, can have unexpected results, since it can reduce the number of significant digits, in addition to being able to *break* with the [C](https://terminalroot.com/tags#linguagemc) and [C++](https://terminalroot.com/tags#cpp) standards.
+And there is also `-Ofast`, although it is the most aggressive of all and *almost equivalent* to `-O3`, it can completely optimize the code, making it even faster, since it still includes the `-ffast-math` flag, this can be good, but the ideal is to do tests, since some precision calculations, mainly for the `double` and `float` types, can have unexpected results, since it can reduce the number of significant digits, in addition to being able to *break* with the [C](https://en.terminalroot.com.br/tags#linguagemc) and [C++](https://en.terminalroot.com.br/tags#cpp) standards.
 
 However, in most cases, it is recommended for *release*, for example:
 {% highlight bash %}
@@ -85,7 +85,7 @@ g++ -Ofast -march=native -fopenmp main.cpp
 
 This allows loops and other parts of the code to run in parallel.
 
-OpenMP (Open Multi-Processing) is an application programming interface (API) for shared-memory multiprocessing on multiple platforms. It allows adding concurrency to programs written in [C](https://terminalroot.com/tags#linguagemc), [C++](https://terminalroot.com/tags#cpp) and [Fortran](https://terminalroot.com/tags#fortran) based on the fork-join execution model.
+OpenMP (Open Multi-Processing) is an application programming interface (API) for shared-memory multiprocessing on multiple platforms. It allows adding concurrency to programs written in [C](https://en.terminalroot.com.br/tags#linguagemc), [C++](https://en.terminalroot.com.br/tags#cpp) and [Fortran](https://en.terminalroot.com.br/tags#fortran) based on the fork-join execution model.
 
 
 <!-- RECTANGLE 2 - OnParagragraph -->
@@ -110,9 +110,9 @@ g++ -Ofast -march=native -funroll-loops -fprefetch-loop-arrays main.cpp
 {% endhighlight %}
 > Also in combination with the flags mentioned above.
 
-If we used them in the [video about Ranking of Programming Languages](https://terminalroot.com/tested-the-performance-of-10-programming-languages/), C++ and C would leave those behind them even further behind! 😃
+If we used them in the [video about Ranking of Programming Languages](https://en.terminalroot.com.br/tested-the-performance-of-10-programming-languages/), C++ and C would leave those behind them even further behind! 😃
 
-Remember, an even better utility than these flags is `ccache`, which we published in the article: [Use Ccache and compile much faster](https://terminalroot.com/use-ccache-and-compile-much-faster/), however, its focus is to reduce "compilation time" and not only binary performance.
+Remember, an even better utility than these flags is `ccache`, which we published in the article: [Use Ccache and compile much faster](https://en.terminalroot.com.br/use-ccache-and-compile-much-faster/), however, its focus is to reduce "compilation time" and not only binary performance.
 
 ---
 
@@ -133,7 +133,7 @@ Use the `-fno-rtti` flag if the code does not use exceptions or RTTI (*Runtime T
 g++ -Ofast -march=native -fno-exceptions -fno-rtti main.cpp
 {% endhighlight %}
 
-RTTI (*Run-time Type Information*) is a technique that stores information about the data type of an object during the execution of a program. RTTI is available in some programming languages, such as *Delphi* and [C++](https://terminalroot.com/tags#cpp).
+RTTI (*Run-time Type Information*) is a technique that stores information about the data type of an object during the execution of a program. RTTI is available in some programming languages, such as *Delphi* and [C++](https://en.terminalroot.com.br/tags#cpp).
 
 ---
 

@@ -16,10 +16,10 @@ tags:
 
 ---
 
-🔊 In this video we show how to use [Curlpp](https://www.curlpp.org/) which is a wrapper for [libcurl](https://terminalroot.com/tags#curl) consuming *API*s together with [JSON++](https://terminalroot.com/json-cpp-for-creating-and-parsing-json-with-cpp/) and [Tabulate](https://terminalroot.com/easily-create-tables-in-terminal-with-cpp/).
+🔊 In this video we show how to use [Curlpp](https://www.curlpp.org/) which is a wrapper for [libcurl](https://en.terminalroot.com.br/tags#curl) consuming *API*s together with [JSON++](https://en.terminalroot.com.br/json-cpp-for-creating-and-parsing-json-with-cpp/) and [Tabulate](https://en.terminalroot.com.br/easily-create-tables-in-terminal-with-cpp/).
 
 Install [cURLpp](https://github.com/jpbarrette/curlpp/releases/latest):
-> Search in your package manager, for example in [Ubuntu](https://terminalroot.com/tags#ubuntu):
+> Search in your package manager, for example in [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu):
 {% highlight bash %}
 sudo apt install libcurlpp-dev libcurl4-openssl-dev libcurlpp0t64
 {% endhighlight %}

@@ -75,7 +75,7 @@ Base base;
 ---
 
 ## Difference between application modes
-In [C++](https://terminalroot.com/tags#cpp), the use of parentheses in the expression `new Base()` or `new Base` when allocating an object dynamically has some subtleties, especially in relation to which is called *value initialization* and *default initialization*.
+In [C++](https://en.terminalroot.com.br/tags#cpp), the use of parentheses in the expression `new Base()` or `new Base` when allocating an object dynamically has some subtleties, especially in relation to which is called *value initialization* and *default initialization*.
 
 ### No parentheses
 {% highlight cpp %}

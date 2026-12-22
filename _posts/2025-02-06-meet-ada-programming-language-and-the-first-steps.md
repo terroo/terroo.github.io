@@ -36,7 +36,7 @@ It was designed to solve the problems of portability, reliability and maintainab
 - **Exception management** and control of **runtime errors**. - **Support for concurrent and multitasking programming** with **Ada Tasking**.
 
 ### Purpose for creating Ada:
-Ada was created to **replace** previous programming languages, such as **Fortran**, [C](https://terminalroot.com/tags#clanguage), **ALGOL**, and **PL/1**, which were used in the military environment, but with many interoperability and reliability problems. The first version of the Ada compiler was written in [Assembly](https://terminalroot.com/tags#assembly), but, like any modern language, Ada was later implemented by compilers written in it, becoming self-sufficient.
+Ada was created to **replace** previous programming languages, such as **Fortran**, [C](https://en.terminalroot.com.br/tags#clanguage), **ALGOL**, and **PL/1**, which were used in the military environment, but with many interoperability and reliability problems. The first version of the Ada compiler was written in [Assembly](https://en.terminalroot.com.br/tags#assembly), but, like any modern language, Ada was later implemented by compilers written in it, becoming self-sufficient.
 
 ### Additional important features:
 - **ANSI/ISO standard**: Ada was standardized by **ANSI** (American National Standards Institute) and **ISO** (International Organization for Standardization) to ensure consistency and portability.
@@ -52,7 +52,7 @@ Ada was created to **replace** previous programming languages, such as **Fortran
 ## Installation
 To have *Ada*(GNAT) on your system, simply use your operating system's package manager.
 
-Examples with: [winget](https://learn.microsoft.com/windows/package-manager/winget/), [Chocolatey](https://chocolatey.org/), [Scoop](https://scoop.sh/), APT, Brew and others on [Windows](https://terminalroot.com/tags#windows), [macOS](https://terminalroot.com/tags#macos), [Ubuntu](https://terminalroot.com/tags#ubuntu) and other systems. Or even download the pre-compiled binaries for your system directly from the official GNAT website: <https://www.adacore.com/download> (Follow the instructions and add it to your **PATH** to easily use it in the terminal).
+Examples with: [winget](https://learn.microsoft.com/windows/package-manager/winget/), [Chocolatey](https://chocolatey.org/), [Scoop](https://scoop.sh/), APT, Brew and others on [Windows](https://en.terminalroot.com.br/tags#windows), [macOS](https://en.terminalroot.com.br/tags#macos), [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu) and other systems. Or even download the pre-compiled binaries for your system directly from the official GNAT website: <https://www.adacore.com/download> (Follow the instructions and add it to your **PATH** to easily use it in the terminal).
 
 Examples:
 
@@ -60,7 +60,7 @@ Chocolatey on Windows:
 {% highlight bash %}
 choco install gnat
 {% endhighlight %}
-> To install Chocolatey you can use [PowerShell](https://terminalroot.com/tags#powershell):
+> To install Chocolatey you can use [PowerShell](https://en.terminalroot.com.br/tags#powershell):
 > `Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.SecurityProtocolType]::Tls12; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))`
 >
 

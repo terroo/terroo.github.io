@@ -13,7 +13,7 @@ tags:
 
 ---
 
-**Textual Paint** is an image editor [TUI (Text User Interface)](https://terminalroot.com/tags#tui), inspired by [MS Paint](https://apps.microsoft.com/store/detail/paint/9PCFS5B6T72H), written in [Python](https://terminalroot.com/tags#python) with the [Textual](https://textual.textualize.io/) library.
+**Textual Paint** is an image editor [TUI (Text User Interface)](https://en.terminalroot.com.br/tags#tui), inspired by [MS Paint](https://apps.microsoft.com/store/detail/paint/9PCFS5B6T72H), written in [Python](https://en.terminalroot.com.br/tags#python) with the [Textual](https://textual.textualize.io/) library.
 
 How about testing and using this beauty?!
 

@@ -14,7 +14,7 @@ tags:
 
 ---
 
-Using the [command line](https://terminalroot.com/tags#commands) formerly seemed to be a nerd thing, but over time it was noticed that it is much more practical and easier than the graphical mode, in addition to having a Huge performance gain!
+Using the [command line](https://en.terminalroot.com.br/tags#commands) formerly seemed to be a nerd thing, but over time it was noticed that it is much more practical and easier than the graphical mode, in addition to having a Huge performance gain!
 
 In this article we will see that you can use the `cl` command from the [MSVC](https://learn.microsoft.com/en-us/cpp/build/reference/compiler-options?view=msvc-170) compiler from Microsoft to compile your programs!
 
@@ -26,16 +26,16 @@ In this article we will see that you can use the `cl` command from the [MSVC](ht
 ## 01. Open Developer PowerShell
 First of all make sure you have [Visual Studio](https://visualstudio.microsoft.com/) installed.
 
-After creating your project, which does not necessarily need to have been created in Visual Studio, it can be in [VS Code](https://terminalroot.com/tags#vscode), [Vim](https://terminalroot.com/tags #vim), Code::Blocks and others.
+After creating your project, which does not necessarily need to have been created in Visual Studio, it can be in [VS Code](https://en.terminalroot.com.br/tags#vscode), [Vim](https://en.terminalroot.com.br/tags #vim), Code::Blocks and others.
 
-To compile, just search for the word *Developer PowerShell* in the [Windows](https://terminalroot.com/tags#windows) Start Bar and choose the option: **Developer PowerShell for VS 2019**, remembering that in this case refers to the 2019 version of Visual Studio, but if you have the other version, the year/version number will appear. And click **Open**.
+To compile, just search for the word *Developer PowerShell* in the [Windows](https://en.terminalroot.com.br/tags#windows) Start Bar and choose the option: **Developer PowerShell for VS 2019**, remembering that in this case refers to the 2019 version of Visual Studio, but if you have the other version, the year/version number will appear. And click **Open**.
 
 ![MSVC](/assets/img/windows/msvc/MSVC-01-01.jpg)
 
 ---
 
 ## 02. Navigate to your C/C++ file
-In the image there is the use of the commands `cd`, `ls` and `cat` by [PowerShell](https://terminalroot.com/tags#powershell), but use Developer PowerShell.
+In the image there is the use of the commands `cd`, `ls` and `cat` by [PowerShell](https://en.terminalroot.com.br/tags#powershell), but use Developer PowerShell.
 
 ![MSVC](/assets/img/windows/msvc/MSVC-01-02.jpg)
 
@@ -58,7 +58,7 @@ And then to run, run the file name with a backslash:
 ---
 
 ## 04. Using Parameters for MSVC
-You can also create any binary name you like similar to [GCC](https://terminalroot.com/tags#gcc) and [Clang](https://terminalroot.com/tags#clang):
+You can also create any binary name you like similar to [GCC](https://en.terminalroot.com.br/tags#gcc) and [Clang](https://en.terminalroot.com.br/tags#clang):
 
 {% highlight bash %}
 cl main.cpp -o program

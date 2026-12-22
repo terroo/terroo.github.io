@@ -21,13 +21,13 @@ And all of these files had the same password for `.gpg` and I needed to know wha
 
 Since many of the files were [very long](https://www.instagram.com/p/DGWWW2-S4f4/?img_index=1), there were even files larger than 5GB =)
 
-I was about to start writing the [shell script](https://terminalroot.com/tags#shellscript) code to decrypt and unpack them all at once to find out what was inside them.
+I was about to start writing the [shell script](https://en.terminalroot.com.br/tags#shellscript) code to decrypt and unpack them all at once to find out what was inside them.
 
-But, I remembered the [limpeza](https://terminalroot.com/using-cpp-as-shell-script/) command and this could be quick to write the code, but it would take me a lot of time to execute.
+But, I remembered the [limpeza](https://en.terminalroot.com.br/using-cpp-as-shell-script/) command and this could be quick to write the code, but it would take me a lot of time to execute.
 
 I could use the [GPGME](https://www.gnupg.org/software/gpgme/index.html) API and create it directly via C++ code, but it's not a complete application, it's just a basic *little script*!!!
 
-So, I decided, once again, to create a script that could be done with [GNU Bash](https://terminalroot.com/tags#bash) in [C++](https://terminalroot.com/tags#cpp).
+So, I decided, once again, to create a script that could be done with [GNU Bash](https://en.terminalroot.com.br/tags#bash) in [C++](https://en.terminalroot.com.br/tags#cpp).
 
 
 <!-- SQUARE - GAMES ROOT -->
@@ -45,20 +45,20 @@ data-ad-slot="5351066970"></ins>
 ## Introduction
 First, **what is GnuPG?**
 
-[GnuPG](https://gnupg.org/) is the acronym for: "**GNU** **P**rivacy **G**uard (GnuPG or GPG)" is a [free software](https://terminalroot.com/tags#freesoftware) alternative to Symantec's PGP cryptographic software suite.
+[GnuPG](https://gnupg.org/) is the acronym for: "**GNU** **P**rivacy **G**uard (GnuPG or GPG)" is a [free software](https://en.terminalroot.com.br/tags#freesoftware) alternative to Symantec's PGP cryptographic software suite.
 
-**GnuPG** is part of the [Free Software Foundation](https://www.fsf.org/) and the [GNU Project](https://terminalroot.com/tags#gnu). In addition, it received great sponsorship from the German Government.
+**GnuPG** is part of the [Free Software Foundation](https://www.fsf.org/) and the [GNU Project](https://en.terminalroot.com.br/tags#gnu). In addition, it received great sponsorship from the German Government.
 
 ### Installing GnuPG
 Use your operating system's package manager, examples:
 
-+ On [Windows](https://terminalroot.com/tags#windows)
++ On [Windows](https://en.terminalroot.com.br/tags#windows)
 {% highlight bash %}
 winget install --id=GnuPG.GnuPG -e
 {% endhighlight %}
 > Via: <https://winstall.app/apps/GnuPG.GnuPG> or <https://winget.run/pkg/GnuPG/GnuPG>.
 
-+ On [macOS](https://terminalroot.com/tags#macos)
++ On [macOS](https://en.terminalroot.com.br/tags#macos)
 {% highlight bash %}
 brew install gnupg
 {% endhighlight %}
@@ -260,7 +260,7 @@ If you want to ensure that there is no memory violation, compile:
 g++ -g -Wpedantic -Wall -Werror -fsanitize=address decript.cpp
 {% endhighlight %}
 
-But, to run, add [more speed in execution](https://terminalroot.com/8-flags-to-drastically-improve-the-speed-of-your-software/):
+But, to run, add [more speed in execution](https://en.terminalroot.com.br/8-flags-to-drastically-improve-the-speed-of-your-software/):
 {% highlight bash %}
 g++ -Ofast decript.cpp
 {% endhighlight %}

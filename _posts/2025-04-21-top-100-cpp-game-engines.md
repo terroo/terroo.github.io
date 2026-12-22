@@ -14,13 +14,13 @@ tags:
 
 ---
 
-**[C++](https://terminalroot.com.br/cpp)** is historically the language of choice for [game engine development](https://terminalroot.com/tags#gameengines) due to its performance, memory control, and ability to handle complex real-time systems.
+**[C++](https://terminalroot.com.br/cpp)** is historically the language of choice for [game engine development](https://en.terminalroot.com.br/tags#gameengines) due to its performance, memory control, and ability to handle complex real-time systems.
 
 Over the decades, several engines — from commercial **AAA** solutions to open-source projects — have been built with this language at their core.
 
 In this article, we present the **100 game engines written in C++**, highlighting their supported scripting languages, famous games that used them, and links for those who want to explore them further.
 
-Whether you are a curious developer, an engine enthusiast, or someone looking for the ideal foundation for your next project, this list provides a complete overview of the [C++](https://terminalroot.com/tags#cpp) engine ecosystem in the [games world](https://terminalroot.com/tags#gamedev).
+Whether you are a curious developer, an engine enthusiast, or someone looking for the ideal foundation for your next project, this list provides a complete overview of the [C++](https://en.terminalroot.com.br/tags#cpp) engine ecosystem in the [games world](https://en.terminalroot.com.br/tags#gamedev).
 
 
 <!-- SQUARE - GAMES ROOT -->
@@ -40,8 +40,8 @@ data-ad-slot="5351066970"></ins>
 
 **Unreal Engine** is a game development engine created by Epic Games, known for its high-level graphics and use in **AAA** games, simulations, and visualizations.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
-- **Game development languages:** **[C++](https://terminalroot.com/tags#cpp)** and [Blueprints](https://dev.epicgames.com/documentation/en-us/unreal-engine/blueprints-visual-scripting-in-unreal-engine)(visual scripting system)
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
+- **Game development languages:** **[C++](https://en.terminalroot.com.br/tags#cpp)** and [Blueprints](https://dev.epicgames.com/documentation/en-us/unreal-engine/blueprints-visual-scripting-in-unreal-engine)(visual scripting system)
 
 **Famous games made with Unreal Engine:**
 - *Fortnite*
@@ -60,11 +60,11 @@ Also used in cinema and architecture due to its high graphic realism.
 ## 02. [Godot](https://godotengine.org/)
 ![Godot](/assets/img/gamedev/games-engine-cpp/02.webp)
 
-[Godot Engine](https://terminalroot.com/tags#godot) is an open source and lightweight engine for 2D and 3D development, with a focus on usability and flexibility.
+[Godot Engine](https://en.terminalroot.com.br/tags#godot) is an open source and lightweight engine for 2D and 3D development, with a focus on usability and flexibility.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)** (core) and GDScript (engine scripts)
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)** (core) and GDScript (engine scripts)
 
-- **Languages ​​for game development:** GDScript, [C#](https://terminalroot.com/tags#csharp), C++, VisualScript, and several other languages ​​via GDNative.
+- **Languages ​​for game development:** GDScript, [C#](https://en.terminalroot.com.br/tags#csharp), C++, VisualScript, and several other languages ​​via GDNative.
 
 **Famous games made with Godot:**
 - *The Case of the Golden Idol*
@@ -82,7 +82,7 @@ Popular in the indie community for being free, lightweight and highly customizab
 
 **Unity** is a cross-platform engine widely used for 2D, 3D, VR and AR game development, with a strong presence in mobile and indie games.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)** (engine) and C# (scripting API)
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)** (engine) and C# (scripting API)
 
 - **Game development languages:** Mainly C# (support for others via plugins, but not official)
 
@@ -102,11 +102,11 @@ Known for its user-friendly interface, large community, and support for multiple
 ## 04. [Cocos](https://www.cocos.com/)
 ![Cocos](/assets/img/gamedev/games-engine-cpp/04.webp)
 
-**Cocos2d** and **Cocos3d** are open source engines focused on 2D and 3D [game development](https://terminalroot.com/tags#gamedev), popular in mobile games, especially in Asia.
+**Cocos2d** and **Cocos3d** are open source engines focused on 2D and 3D [game development](https://en.terminalroot.com.br/tags#gamedev), popular in mobile games, especially in Asia.
 
 ### **Cocos2d**
 - **Written in:** [C++](https://terminalroot.com.br/mylang) (Cocos2d-x), Objective-C (Cocos2d-iPhone), JavaScript (Cocos2d-JS)
-- **Development languages:** **[C++](https://terminalroot.com/tags#cpp)**, Lua, JavaScript (varies according to version)
+- **Development languages:** **[C++](https://en.terminalroot.com.br/tags#cpp)**, Lua, JavaScript (varies according to version)
 
 ### **Cocos3d**
 - **Written in:** Objective-C (based on Cocos2d for iOS)
@@ -142,7 +142,7 @@ data-full-width-responsive="true"></ins>
 
 **CryEngine** is a high-performance engine developed by Crytek, focused on realistic graphics and vast environments, widely used in AAA games.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
 - **Development languages:** C++, Lua (for scripts), and C# (in newer versions)
 
 **Famous games made with CryEngine:**
@@ -161,7 +161,7 @@ It stands out for its graphical fidelity and advanced lighting and physics syste
 
 [Defold Engine](https://www.youtube.com/watch?v=ofcgP3CBpVQ) is a lightweight, cross-platform engine for 2D game development, maintained by the Defold Foundation (with support from King, creator of *Candy Crush*).
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**, Lua, Java (for parts of the platform)
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**, Lua, Java (for parts of the platform)
 - **Development languages:** Lua (main), with limited support for native extensions in C/C++
 
 **Famous games made with Defold:**
@@ -179,7 +179,7 @@ It stands out for being free, with a lightweight editor, multiplatform support a
 
 **GameMaker** is a 2D game engine (with limited 3D support) focused on facilitating fast and accessible development, widely used by indie developers and beginners. It offers an intuitive visual environment, as well as its own scripting language, simplifying the creation of games even without in-depth programming knowledge.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
 - **Languages ​​for game development:** **[GML (GameMaker Language)](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GameMaker_Language.htm)** (own language similar to C), **[Visual Scripting](https://manual.gamemaker.io/monthly/en/The_Asset_Browser/Drag_And_Drop.htm)**
 
 **Famous games made with GameMaker:**
@@ -200,8 +200,8 @@ It is widely chosen for its balance between simplicity and power, allowing proto
 
 **Torque Engine** is a cross-platform game engine originally developed by GarageGames, popular in the 2000s for its affordability and focus on indie developers.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
-- **Development languages:** **[C++](https://terminalroot.com/tags#cpp)** and TorqueScript (own scripting language)
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
+- **Development languages:** **[C++](https://en.terminalroot.com.br/tags#cpp)** and TorqueScript (own scripting language)
 
 **Famous games made with Torque Engine:**
 - *Marble Blast Gold*
@@ -231,7 +231,7 @@ data-ad-slot="8549252987"></ins>
 
 **Ogre3D (Object-Oriented Graphics Rendering Engine)** is an open source 3D rendering engine focused on facilitating the development of real-time graphics, with an emphasis on flexibility and customization.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
 - **Development languages:** C++, but has bindings for other languages ​​such as C#, Python, Java, and Lua.
 
 **Famous games made with Ogre3D:**
@@ -249,7 +249,7 @@ Ogre3D is primarily a rendering engine and is therefore commonly used in conjunc
 
 **Panda3D** is an open source 3D game development engine, known for being easy to use and highly integrable, especially with Python.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
 - **Development languages:** Python (main) and C++
 
 **Famous games made with Panda3D:**
@@ -267,7 +267,7 @@ Panda3D is popular in game and simulation development, especially in educational
 Overload is a free and open-source 3D game engine written in C++20 and with support for Lua scripts. It was created in 2019 by Benjamin Viranin, Max Brun and Adrien Givry as a graduation project and has evolved into a community initiative with dozens of contributors.
 
 **Languages:**
-- **Engine:** **[C++20](https://terminalroot.com/tags#cpp)**
+- **Engine:** **[C++20](https://en.terminalroot.com.br/tags#cpp)**
 - **Game scripts:** Lua
 
 **Key features:**
@@ -291,7 +291,7 @@ As of now, Overload does not have any widely recognized famous games. However, t
 The **Rebel Fork Engine (rbfx)** is a lightweight, modular game engine derived from Urho3D, written in **C++17**. It offers experimental **C#** support for game development.
 
 **Languages:**
-- **Engine:** **[C++17](https://terminalroot.com/tags#cpp)**
+- **Engine:** **[C++17](https://en.terminalroot.com.br/tags#cpp)**
 - **Game development:** C++ and experimental C# support
 
 **Famous games:**
@@ -305,7 +305,7 @@ So far, there are no records of widely recognized games developed with rbfx.
 The **UNIGINE Engine** is a proprietary, cross-platform 3D engine developed by UNIGINE Company, aimed at simulations, virtual reality, games, and industrial visualizations. It is widely used in professional applications that require realistic graphics and large-scale performance.
 
 ### Programming Languages
-- **Engine:** **[C++](https://terminalroot.com/tags#cpp)**
+- **Engine:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
 - **Game Development:** C++, C# (.NET 8+), and UnigineScript (own language)
 
 ### Famous Games
@@ -319,7 +319,7 @@ UNIGINE is best known for its graphics benchmarks, such as *Heaven*, *Valley*, a
 The Flax Engine is a modern, agile, and cross-platform 3D game engine with open source code. It was designed to offer high performance and productivity, supporting everything from indie projects to large-scale productions.
 
 **Programming Languages:**
-- **Written in:** Mainly in **[C++](https://terminalroot.com/tags#cpp)** (engine core) and C# (editor).
+- **Written in:** Mainly in **[C++](https://en.terminalroot.com.br/tags#cpp)** (engine core) and C# (editor).
 - **For game development:** C++, C#, and Visual Scripting.
 
 **Games Developed with Flax:**
@@ -332,7 +332,7 @@ To date, there are no widely known titles developed with the Flax Engine. Howeve
 
 Ultra Engine is a 3D and VR game development engine, successor to Leadwerks, focused on high performance and efficient use of the GPU. It uses Vulkan-based rendering, supports PBR materials and is optimized for virtual reality applications.
 
-**Engine programming language:** **[C++](https://terminalroot.com/tags#cpp)**.
+**Engine programming language:** **[C++](https://en.terminalroot.com.br/tags#cpp)**.
 
 **Supported languages ​​for game development:**
 - Lua (Standard edition)
@@ -359,7 +359,7 @@ data-ad-slot="5351066970"></ins>
 
 Solar2D is an open source 2D engine, formerly known as Corona SDK, aimed at cross-platform development of games and mobile applications. It is maintained by Vlad Shcherban and licensed under the MIT License.
 
-**Engine language: [C++](https://terminalroot.com/tags#cpp)** (core).
+**Engine language: [C++](https://en.terminalroot.com.br/tags#cpp)** (core).
 
 **Game development languages:**
 - Lua (main).
@@ -383,7 +383,7 @@ More examples are available at [madewithsolar2d.com](https://madewithsolar2d.com
 The G3D Innovation Engine is a high-performance, open-source 3D engine designed for graphics research and rapid prototyping. Written in C++, it supports real-time rendering, ray tracing, GPU computing, and virtual reality.
 
 **Programming languages:**
-- Main: **[C++](https://terminalroot.com/tags#cpp)**
+- Main: **[C++](https://en.terminalroot.com.br/tags#cpp)**
 - Support for scripts in Python, Matlab, and JSON for interoperability and data serialization.
 
 **Games developed with G3D:**
@@ -397,7 +397,7 @@ The **Source Engine** is a 3D game engine developed by Valve, released in 2004 w
 
 ### Programming Languages
 
-- **Main: [C++](https://terminalroot.com/tags#cpp)**
+- **Main: [C++](https://en.terminalroot.com.br/tags#cpp)**
 - **Scripting**: Lua and Squirrel, via the VScript system, allowing scripts in maps and mods.
 
 ### Famous Games Developed with the Source Engine
@@ -418,7 +418,7 @@ The **Source Engine** is a 3D game engine developed by Valve, released in 2004 w
 **idTech Engines** are a series of engines developed by id Software, known for powering iconic FPS games and introducing significant graphical advancements.
 
 ### Engine language
-- **Written in:** [C](https://terminalroot.com/tags#linguagemc) and **[C++](https://terminalroot.com/tags#cpp)** (depending on the version). - **Scripting support:** Some versions use languages such as QuakeC (idTech 2) or their own scripting systems (idTech 4+).
+- **Written in:** [C](https://en.terminalroot.com.br/tags#linguagemc) and **[C++](https://en.terminalroot.com.br/tags#cpp)** (depending on the version). - **Scripting support:** Some versions use languages such as QuakeC (idTech 2) or their own scripting systems (idTech 4+).
 
 ### Languages for game development
 - **C/C++** (game engine and logic in the latest versions).
@@ -445,7 +445,7 @@ Source code for older versions is available at [github.com/id-Software](https://
 **GZDoom** is an advanced port of the *Doom* engine, based on ZDoom, that adds OpenGL rendering, support for modern resolutions, improved visual effects, and extensive scripting capabilities. It is widely used to create standalone games and *total conversions* that go beyond the limitations of the original *Doom*.
 
 ### Engine language
-- **[C++](https://terminalroot.com/tags#cpp)** (engine core)
+- **[C++](https://en.terminalroot.com.br/tags#cpp)** (engine core)
 
 ### Languages ​​for game development
 - **ZScript** (core language, object-oriented, similar to Java)
@@ -474,7 +474,7 @@ These games are available on Steam and other platforms.
 
 **Dagor Engine** is a proprietary engine developed by *Gaijin Entertainment*, primarily used in simulation and fighting games.
 
-- **Engine language: [C++](https://terminalroot.com/tags#cpp)**
+- **Engine language: [C++](https://en.terminalroot.com.br/tags#cpp)**
 - **Game development languages:** Mainly C++ and scripts in own DSL (probably based on Lua or similar, but the engine is focused on C++).
 
 **Famous games made with Dagor Engine:**
@@ -541,7 +541,7 @@ In addition, it is used in SDKs and emerging technologies, such as Dolby Vision,
 ## 25. [SFML](https://terminalroot.com.br/sfml)
 ![SFML](https://terminalroot.com.br/assets/img/gamedev/raycaster.jpg)
 
-**[SFML](https://terminalroot.com/tags#sfml)** (Simple and Fast Multimedia Library) is a multimedia library written in **C++** that offers a simple interface for creating games and multimedia applications. Although it is not a full game engine, it offers support for 2D graphics, audio, user input, and networking, making it an excellent option for those who want full control over the game.
+**[SFML](https://en.terminalroot.com.br/tags#sfml)** (Simple and Fast Multimedia Library) is a multimedia library written in **C++** that offers a simple interface for creating games and multimedia applications. Although it is not a full game engine, it offers support for 2D graphics, audio, user input, and networking, making it an excellent option for those who want full control over the game.
 
 - **Written in:** **C++**
 - **Game development languages:** **C++**, with bindings for other languages ​​such as **Python**, **Ruby**, **C#**, and **Java**.
@@ -553,7 +553,7 @@ In addition, it is used in SDKs and emerging technologies, such as Dolby Vision,
 ### We have a [Complete SFML Course](https://terminalroot.com.br/sfml):
 #### <https://terminalroot.com.br/sfml>
 
-In addition to several videos that show how to develop games with [SFML](https://terminalroot.com/tags#sfml), like the one below:
+In addition to several videos that show how to develop games with [SFML](https://en.terminalroot.com.br/tags#sfml), like the one below:
 
 <iframe width="1280" height="720" src="https://www.youtube.com/embed/2JDzJoEscr0" title="How to Create a Raycaster (DOOM style) with C++" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -577,7 +577,7 @@ And another playlist with several others, access:
 
 ---
 
-## 27. [Raylib](https://terminalroot.com/create-games-for-windows-linux-and-web-with-raylib-c-cpp/)
+## 27. [Raylib](https://en.terminalroot.com.br/create-games-for-windows-linux-and-web-with-raylib-c-cpp/)
 ![Raylib](/assets/img/gamedev/games-engine-cpp/27.webp)
 
 **Raylib** is a library for developing 2D and 3D games written in **C** and aimed at simplifying the game creation process. It is highly modular and accessible to beginners, with a simple and straightforward syntax.
@@ -589,7 +589,7 @@ And another playlist with several others, access:
 - *Python Arcade Games*
 - *Overcooked! (prototype)*
 
-We have several videos that show how to develop games with [Raylib](https://terminalroot.com/tags#raylib), like the one below:
+We have several videos that show how to develop games with [Raylib](https://en.terminalroot.com.br/tags#raylib), like the one below:
 
 <iframe width="1280" height="720" src="https://www.youtube.com/embed/LZUMVdkWWrg" title="Create Games for Windows, Linux and Web with Raylib C/C++" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -599,10 +599,10 @@ And another playlist with several others, access:
 
 ---
 
-## 28. [SDL](https://terminalroot.com/how-to-transform-your-games-into-c-cpp-for-the-web-with-emscripten-sdl2/)
+## 28. [SDL](https://en.terminalroot.com.br/how-to-transform-your-games-into-c-cpp-for-the-web-with-emscripten-sdl2/)
 ![SDL](/assets/img/gamedev/games-engine-cpp/28.webp)
 
-**[SDL](https://terminalroot.com/tags#sdl)** (Simple DirectMedia Layer) is a multimedia library written in **C** that provides access to graphics, audio, input, and networking, and is ideal for 2D games. Its simplicity and portability make it a popular choice for developers who want to create lightweight, fast games.
+**[SDL](https://en.terminalroot.com.br/tags#sdl)** (Simple DirectMedia Layer) is a multimedia library written in **C** that provides access to graphics, audio, input, and networking, and is ideal for 2D games. Its simplicity and portability make it a popular choice for developers who want to create lightweight, fast games.
 
 - **Written in:** **C**
 - **Game development languages:** **C/C++**, with bindings for **C++**, **Python**, **Java**, **Ruby**, **Lua**, and **JavaScript**.
@@ -611,7 +611,7 @@ And another playlist with several others, access:
 - *SuperTux*
 - *World of Goo*
 
-We have several videos that show how to develop games with [SDL](https://terminalroot.com/tags#sdl), like the one below:
+We have several videos that show how to develop games with [SDL](https://en.terminalroot.com.br/tags#sdl), like the one below:
 
 <iframe width="1280" height="720" src="https://www.youtube.com/embed/9IcIKdjSvfc" title="How to Install SDL2 on Windows and Linux to Create C/C++ Games and Getting Started" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -621,7 +621,7 @@ And another playlist with several others, access:
 
 ---
 
-## 29. [Allegro](https://terminalroot.com/learn-to-create-games-with-allegro-c-cpp-on-windows-and-linux/)
+## 29. [Allegro](https://en.terminalroot.com.br/learn-to-create-games-with-allegro-c-cpp-on-windows-and-linux/)
 ![Allegro](/assets/img/gamedev/games-engine-cpp/29.webp)
 
 **Allegro** is a 2D game development library written in **C**. It offers features for graphics, audio, user input, and even text and font manipulation. It is widely used for prototyping and simple games.
@@ -633,7 +633,7 @@ And another playlist with several others, access:
 - *Allegro Kart*
 - *Liquid War 6*
 
-We have a video that shows how to develop games with [Allegro](https://terminalroot.com/tags#allegro), see below:
+We have a video that shows how to develop games with [Allegro](https://en.terminalroot.com.br/tags#allegro), see below:
 
 <iframe width="1280" height="720" src="https://www.youtube.com/embed/mJFYV8Hk6jY" title="Learn to Create Games with Allegro C/C++ on Windows and Linux 🐊" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -788,7 +788,7 @@ No notable commercial games yet.
 
 **Open 3D Engine (O3DE)** is a high-performance, open-source 3D engine built on Amazon Lumberyard and maintained by the **Linux Foundation**. It focuses on realistic graphics, scalability, and modularity for games, simulations, and interactive applications.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
 - **Development languages:** C++, Lua (via extensions), Python (for tools/editor)
 
 **Famous games made with O3DE:**
@@ -870,8 +870,8 @@ It is aimed at AAA projects, with modular architecture and integration with clou
 
 **Hyperion Engine** is a 3D and 2D game development engine focused on performance, modularity, and extensibility. The project aims to provide a solid foundation for creating custom engines, serving both as an engine and as a framework for learning and developing your own engines.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
-- **Game development languages:** **[C++](https://terminalroot.com/tags#cpp)**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
+- **Game development languages:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
 
 **Hyperion Engine** does not have a complete ecosystem like popular commercial engines, being more focused on developers who want to understand or create their own systems from an already functional base. It is an open-source engine with a technical focus.
 
@@ -889,8 +889,8 @@ Ideal for those who want to study modern engine architecture in C++.
 
 **IOLITE** is an experimental and highly customizable game development engine, created with a focus on learning, prototyping and exploring modern rendering techniques and engine architecture. It has an advanced rendering system based on PBR (Physically-Based Rendering), support for ECS (Entity Component System), and built-in tools such as an editor and interactive console.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
-- **Game development languages:** **[C++](https://terminalroot.com/tags#cpp)**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
+- **Game development languages:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
 
 **Famous games made with IOLITE:**
 - No known notable commercial games.
@@ -906,8 +906,8 @@ Although it is not used in commercial titles, **IOLITE** is a great reference fo
 
 **KlayGE** is an open-source and multiplatform graphics engine, focused on advanced 3D rendering.
 
-- **Written in:** [C++](https://terminalroot.com/tags#cpp)
-- **Languages ​​for game development:** [C++](https://terminalroot.com/tags#cpp)
+- **Written in:** [C++](https://en.terminalroot.com.br/tags#cpp)
+- **Languages ​​for game development:** [C++](https://en.terminalroot.com.br/tags#cpp)
 
 **Famous games made with KlayGE:**
 - No records of notable commercial games.
@@ -919,8 +919,8 @@ Although it is not used in commercial titles, **IOLITE** is a great reference fo
 
 **Evergine** is a 3D engine aimed at industrial applications, augmented and virtual reality.
 
-- **Written in:** [C#](https://terminalroot.com/tags#csharp)
-- **Languages ​​for game development:** [C#](https://terminalroot.com/tags#csharp)
+- **Written in:** [C#](https://en.terminalroot.com.br/tags#csharp)
+- **Languages ​​for game development:** [C#](https://en.terminalroot.com.br/tags#csharp)
 
 **Famous games made with Evergine:**
 - Focused on industrial applications; no notable commercial games.
@@ -932,8 +932,8 @@ Although it is not used in commercial titles, **IOLITE** is a great reference fo
 
 **Spring Engine** is an open-source real-time strategy (RTS) engine, derived from *Total Annihilation*.
 
-- **Written in:** [C++](https://terminalroot.com/tags#cpp)
-- **Game development languages:** [Lua](https://terminalroot.com/tags#lua)
+- **Written in:** [C++](https://en.terminalroot.com.br/tags#cpp)
+- **Game development languages:** [Lua](https://en.terminalroot.com.br/tags#lua)
 
 **Famous games made with Spring Engine:**
 - *Balanced Annihilation*
@@ -948,8 +948,8 @@ Although it is not used in commercial titles, **IOLITE** is a great reference fo
 
 **Wicked Engine** is an open-source 3D engine with support for DirectX 12, Vulkan and ray tracing.
 
-- **Written in:** [C++](https://terminalroot.com/tags#cpp)
-- **Languages ​​for game development:** [C++](https://terminalroot.com/tags#cpp)
+- **Written in:** [C++](https://en.terminalroot.com.br/tags#cpp)
+- **Languages ​​for game development:** [C++](https://en.terminalroot.com.br/tags#cpp)
 
 **Famous games made with Wicked Engine:**
 - No records of notable commercial games.
@@ -961,8 +961,8 @@ Although it is not used in commercial titles, **IOLITE** is a great reference fo
 
 **AppGameKit** is a multiplatform engine aimed at independent developers, with syntax similar to BASIC.
 
-- **Written in:** [C++](https://terminalroot.com/tags#cpp)
-- **Game development languages:** AGK BASIC, [C++](https://terminalroot.com/tags#cpp)
+- **Written in:** [C++](https://en.terminalroot.com.br/tags#cpp)
+- **Game development languages:** AGK BASIC, [C++](https://en.terminalroot.com.br/tags#cpp)
 
 **Famous games made with AppGameKit:**
 - *Warlordocracy*
@@ -976,8 +976,8 @@ Although it is not used in commercial titles, **IOLITE** is a great reference fo
 
 **ENIGMA** is an open-source alternative to GameMaker, compatible with its GML language.
 
-- **Written in:** [C++](https://terminalroot.com/tags#cpp)
-- **Game development languages:** GML, [C++](https://terminalroot.com/tags#cpp)
+- **Written in:** [C++](https://en.terminalroot.com.br/tags#cpp)
+- **Game development languages:** GML, [C++](https://en.terminalroot.com.br/tags#cpp)
 
 **Famous games made with ENIGMA:**
 - Independent projects; no notable commercial games.
@@ -989,8 +989,8 @@ Although it is not used in commercial titles, **IOLITE** is a great reference fo
 
 **Atomic Game Engine** is a cross-platform 2D/3D engine based on Urho3D, with support for C#, JavaScript and TypeScript.
 
-- **Written in:** [C++](https://terminalroot.com/tags#cpp)
-- **Languages ​​for game development:** [C#](https://terminalroot.com/tags#csharp), JavaScript, TypeScript
+- **Written in:** [C++](https://en.terminalroot.com.br/tags#cpp)
+- **Languages ​​for game development:** [C#](https://en.terminalroot.com.br/tags#csharp), JavaScript, TypeScript
 
 **Famous games made with Atomic Game Engine:**
 - No records of notable commercial games.
@@ -1002,8 +1002,8 @@ Although it is not used in commercial titles, **IOLITE** is a great reference fo
 
 **X-Ray Engine** is the proprietary engine developed by GSC Game World for the *S.T.A.L.K.E.R.* series
 
-- **Written in:** [C++](https://terminalroot.com/tags#cpp)
-- **Game development languages:** [C++](https://terminalroot.com/tags#cpp), Lua
+- **Written in:** [C++](https://en.terminalroot.com.br/tags#cpp)
+- **Game development languages:** [C++](https://en.terminalroot.com.br/tags#cpp), Lua
 
 **Famous games made with X-Ray Engine:**
 - *S.T.A.L.K.E.R.: Shadow of Chernobyl*
@@ -1017,8 +1017,8 @@ Although it is not used in commercial titles, **IOLITE** is a great reference fo
 
 **Halley Game Engine** is a modular and cross-platform 2D/3D engine, focused on productivity and flexibility.
 
-- **Written in:** [C++](https://terminalroot.com/tags#cpp)
-- **Game development languages:** [C++](https://terminalroot.com/tags#cpp)
+- **Written in:** [C++](https://en.terminalroot.com.br/tags#cpp)
+- **Game development languages:** [C++](https://en.terminalroot.com.br/tags#cpp)
 
 **Famous games made with Halley Game Engine:**
 - No records of notable commercial games.
@@ -1030,8 +1030,8 @@ Although it is not used in commercial titles, **IOLITE** is a great reference fo
 
 **Lumos** is an open source game engine focused on high performance, modern rendering, and cross-platform support. It is designed to be modular and extensible, offering a component-based architecture (CSE), physics engine, PBR rendering, Vulkan and OpenGL support, and real-time debugging tools.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
-- **Game development languages:** **[C++](https://terminalroot.com/tags#cpp)**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
+- **Game development languages:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
 
 **Famous games made with Lumos:**
 Currently, **Lumos** is still in active development and has no major commercial games released with it. It is most commonly used as a learning base, prototypes, and custom engines.
@@ -1071,8 +1071,8 @@ Aimed at developers who want to understand or build their own modern engine with
 
 **Esoterica** is an open-source game engine focused primarily on prototyping and learning modern engine architecture. Developed by **Bobby Anguelov**, it has a modular structure and focuses on **clean and extensible design**, ideal for developers interested in understanding the internal systems of an engine in depth.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
-- **Languages ​​for game development:** **[C++](https://terminalroot.com/tags#cpp)** (no scripting language support currently)
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
+- **Languages ​​for game development:** **[C++](https://en.terminalroot.com.br/tags#cpp)** (no scripting language support currently)
 
 **Famous games made with Esoterica:**
 - No known commercial games. The engine is used more as a basis for studying and learning about engine development than for producing commercial games.
@@ -1138,8 +1138,8 @@ Esoterica serves as an excellent reference for developers who want to build thei
 
 **Lina Engine** is a 3D game development engine written with a focus on modularity, performance, and extensibility, aimed primarily at developers seeking full control over the graphics pipeline and the ECS (Entity Component System) system. It features deferred rendering, PBR support, a built-in editor, a scene graph system, and integration with physics, animation, and UI.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
-- **Game development languages:** **[C++](https://terminalroot.com/tags#cpp)**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
+- **Game development languages:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
 
 **Famous games made with Lina Engine:**
 - It does not yet have widely known commercial games; is an engine under active development, used primarily as an open source and educational project by developers looking to learn about engine building.
@@ -1153,8 +1153,8 @@ Aimed at enthusiasts and developers who want to understand or contribute to the 
 
 **Esenthel Titan Engine** is a cross-platform game development engine, focused on high performance, ease of use, and native C++ support. Developed since 2000, it is maintained by Grzegorz Slazinski and offers advanced features for creating 3D games.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
-- **Game development languages:** **[C++](https://terminalroot.com/tags#cpp)** (with integrated editor that eliminates the need for .h files)
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
+- **Game development languages:** **[C++](https://en.terminalroot.com.br/tags#cpp)** (with integrated editor that eliminates the need for .h files)
 
 **Famous games made with Esenthel Titan Engine:**
 - *Lucius* (2012)
@@ -1175,8 +1175,8 @@ Aimed at enthusiasts and developers who want to understand or contribute to the 
 
 **ETEngine** is a modular and open-source game engine, developed with a focus on **ECS (Entity Component System)**-based architecture, aiming for flexibility, parallelism and performance. It has a robust threading system, explicit memory management and strong separation between logic and data, making it a solid foundation for custom engines and experiments with modern engine architectures.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
-- **Languages ​​for game development:** **[C++](https://terminalroot.com/tags#cpp)**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
+- **Languages ​​for game development:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
 
 **Famous games made with ETEngine:**
 - The engine is experimental and academic; **it has no known famous commercial games**.
@@ -1190,8 +1190,8 @@ Mainly aimed at learning and studying modern ECS architectures, being ideal for 
 
 **C4Engine** is a commercial engine for 3D game development, supporting platforms such as Windows, PlayStation and Xbox. It offers a complete set of tools for game creation, including scene editor, physics system and advanced rendering.
 
-- **Written in:** [C++](https://terminalroot.com/tags#cpp)
-- **Languages ​​for game development:** [C++](https://terminalroot.com/tags#cpp)
+- **Written in:** [C++](https://en.terminalroot.com.br/tags#cpp)
+- **Languages ​​for game development:** [C++](https://en.terminalroot.com.br/tags#cpp)
 
 **Famous games made with C4Engine:**
 - Specific information about commercial games is not widely available.
@@ -1203,8 +1203,8 @@ Mainly aimed at learning and studying modern ECS architectures, being ideal for 
 
 **Lumix Engine** is an open-source 3D engine written in C++ that offers an integrated visual editor and support for modern rendering systems. It is suitable for developers looking for a solid and extensible foundation for 3D projects.
 
-- **Written in:** [C++](https://terminalroot.com/tags#cpp)
-- **Game development languages:** [C++](https://terminalroot.com/tags#cpp)
+- **Written in:** [C++](https://en.terminalroot.com.br/tags#cpp)
+- **Game development languages:** [C++](https://en.terminalroot.com.br/tags#cpp)
 
 **Famous games made with Lumix Engine:**
 - There are no records of widely recognized commercial games.
@@ -1216,8 +1216,8 @@ Mainly aimed at learning and studying modern ECS architectures, being ideal for 
 
 **Limon Engine** is a multiplatform 3D engine focused on first-person shooter games. It stands out for its ease of use and study, being a lightweight and free option for independent developers.
 
-- **Written in:** [C++](https://terminalroot.com/tags#cpp)
-- **Languages ​​for game development:** [C++](https://terminalroot.com/tags#cpp)
+- **Written in:** [C++](https://en.terminalroot.com.br/tags#cpp)
+- **Languages ​​for game development:** [C++](https://en.terminalroot.com.br/tags#cpp)
 
 **Famous games made with Limon Engine:**
 - No records of known commercial games.
@@ -1229,8 +1229,8 @@ Mainly aimed at learning and studying modern ECS architectures, being ideal for 
 
 **Hazel Engine** is an early-stage game engine created by [The Cherno](https://www.youtube.com/@TheCherno)(*Yan Chernikov*). It serves as an educational base for developers interested in learning about engine creation, with a focus on rendering and system architecture.
 
-- **Written in:** [C++](https://terminalroot.com/tags#cpp)
-- **Game development languages:** [C++](https://terminalroot.com/tags#cpp)
+- **Written in:** [C++](https://en.terminalroot.com.br/tags#cpp)
+- **Game development languages:** [C++](https://en.terminalroot.com.br/tags#cpp)
 
 **Famous games made with Hazel Engine:**
 - No records of known commercial games.
@@ -1242,8 +1242,8 @@ Mainly aimed at learning and studying modern ECS architectures, being ideal for 
 
 **ezEngine** is an open source game engine written in C++, offering a modular architecture and support for modern rendering features. It is suitable for developers looking for a flexible foundation for custom projects.
 
-- **Written in:** [C++](https://terminalroot.com/tags#cpp)
-- **Game development languages:** [C++](https://terminalroot.com/tags#cpp)
+- **Written in:** [C++](https://en.terminalroot.com.br/tags#cpp)
+- **Game development languages:** [C++](https://en.terminalroot.com.br/tags#cpp)
 
 **Famous games made with ezEngine:**
 - There are no records of widely recognized commercial games.
@@ -1255,8 +1255,8 @@ Mainly aimed at learning and studying modern ECS architectures, being ideal for 
 
 **RavEngine** is a modern 3D engine, written in C++23, with a focus on performance and ease of use. It supports multiple platforms and offers advanced features for developing games and interactive applications.
 
-- **Written in:** [C++23](https://terminalroot.com/tags#cpp)
-- **Game development languages:** [C++](https://terminalroot.com/tags#cpp)
+- **Written in:** [C++23](https://en.terminalroot.com.br/tags#cpp)
+- **Game development languages:** [C++](https://en.terminalroot.com.br/tags#cpp)
 
 **Famous games made with RavEngine:**
 - No records of known commercial games.
@@ -1268,8 +1268,8 @@ Mainly aimed at learning and studying modern ECS architectures, being ideal for 
 
 **Thunder Engine** is a modular, cross-platform, open-source game engine designed for 2D and 3D game development with support for scripting, custom GUI, animations, physics, and an entity-based scene system (ECS).
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
-- **Game development languages:** **[C++](https://terminalroot.com/tags#cpp)** and **[AngelScript](https://www.angelcode.com/angelscript/)**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
+- **Game development languages:** **[C++](https://en.terminalroot.com.br/tags#cpp)** and **[AngelScript](https://www.angelcode.com/angelscript/)**
 
 **Main features:**
 - Entity/component system
@@ -1291,8 +1291,8 @@ Aimed at developers who prefer full control of the code and customization, with 
 
 **Adria** is an experimental and minimalist game engine, focused on learning and exploring engine design concepts in **C++**. Its code is simple, straightforward and aims to facilitate the understanding of the architecture of a 2D engine.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
-- **Languages ​​for game development:** **[C++](https://terminalroot.com/tags#cpp)**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
+- **Languages ​​for game development:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
 
 > No commercial or famous games. Adria is an engine for study and experimentation, not aimed at producing commercial games.
 
@@ -1305,7 +1305,7 @@ Recommended for those who want to understand how an engine works inside, with an
 
 **Irrlicht Engine** is an open-source, lightweight, cross-platform 3D engine created by Nikolaus Gebhardt in 2003. It supports rendering via OpenGL, DirectX, and its own renderer, as well as offering a scene system, skeletal animation, particles, built-in GUI, and shader support. It is known for its ease of use and broad compatibility with both old and new hardware.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
 - **Languages ​​for game development:** **C++**; unofficial bindings for Java, Python, Lua, C#, among others.
 
 **Famous games made with Irrlicht Engine:**
@@ -1325,7 +1325,7 @@ Recommended for those who want to understand how an engine works inside, with an
 
 **Crystal Space** is a modular and cross-platform 3D engine started in 1997 by Jorrit Tyberghein. Supports OpenGL, skeletal animation (CAL3D), physics via ODE/Bullet, shaders, software rendering, and scripting with Python and Lua. Although discontinued, it was a solid foundation for open source projects.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
 - **Game development languages:** **C++**, with support for **Python** and **Lua** via plugins.
 
 **Famous games made with Crystal Space:**
@@ -1342,7 +1342,7 @@ Recommended for those who want to understand how an engine works inside, with an
 
 **Delta3D** is an open source 3D engine initially developed by the US Naval Postgraduate School. Focused on simulations and training, it integrates OpenSceneGraph, Cal3D, OpenAL and PhysX, offering support for AI, physics and advanced rendering.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
 - **Game development languages:** **C++**
 
 **Notable projects using Delta3D:**
@@ -1355,7 +1355,7 @@ Recommended for those who want to understand how an engine works inside, with an
 
 **Rootex** is an open-source game engine developed by **SDSLabs** with a focus on modularity, **component-based architecture (ECS)** and integrated tools to facilitate the development of 2D and 3D games. It offers a built-in editor, scripting support, resource management, scene system and basic physics. Ideal for learning and small to medium-sized projects.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
 - **Languages ​​for game development:** **[Lua](https://www.lua.org/)**
 
 > There are no records of famous commercial games made with Rootex. The engine is mainly used for educational purposes and experimentation.
@@ -1369,8 +1369,8 @@ Engine aimed at learning modern game engine concepts, with a focus on code clari
 
 **Bamboo** is an open source game engine focused on performance and modularity. Inspired by modern engines like Unity and Unreal, it was created with the goal of offering a solid foundation for 2D and 3D games, with an entity-component system (ECS), visual editor, physics support, rendering, and scripting.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
-- **Languages ​​for game development:** **[C#](https://terminalroot.com/tags#csharp)** (via integration with the Mono runtime)
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
+- **Languages ​​for game development:** **[C#](https://en.terminalroot.com.br/tags#csharp)** (via integration with the Mono runtime)
 
 > It does not yet have any major commercial games, as it is an engine under development and more focused on independent studies and projects.
 
@@ -1383,7 +1383,7 @@ Although it is not widely used in the industry, **Bamboo** is an excellent examp
 
 **Urho3D** is a lightweight, cross-platform 2D/3D engine inspired by OGRE and Horde3D. It supports rendering via Direct3D9/11, OpenGL, OpenGL ES and WebGL, and offers scene, physics, animation, networking and scripting in Lua and AngelScript.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
 - **Game development languages:** **C++**, **Lua**, **AngelScript**
 
 **Famous games made with Urho3D:**
@@ -1399,7 +1399,7 @@ Although it is not widely used in the industry, **Bamboo** is an excellent examp
 
 **GDevelop** is an open-source, cross-platform 2D engine aimed at beginners and developers with no programming experience. It uses a visual event system for game logic and exports to HTML5, Android, Windows, Linux, and macOS.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)** and **JavaScript**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)** and **JavaScript**
 - **Languages ​​for game development:** Visual event system; extensible with **JavaScript**
 
 **Famous games made with GDevelop:**
@@ -1415,8 +1415,8 @@ Although it is not widely used in the industry, **Bamboo** is an excellent examp
 
 **AnKi 3D Engine** is a high-performance graphics and simulation engine focused on real-time games and simulations. It is aimed at experienced programmers looking for control over modern rendering.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
-- **Languages ​​for game development:** **[C++](https://terminalroot.com/tags#cpp)**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
+- **Languages ​​for game development:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
 
 **Famous games made with AnKi 3D Engine:**
 - No notable commercial games. It is mostly used for personal projects and advanced graphics tests.
@@ -1428,8 +1428,8 @@ Although it is not widely used in the industry, **Bamboo** is an excellent examp
 
 **Bgfx** is a multiplatform graphics library for rendering 2D and 3D graphics, not being a complete game engine, but used as a base for graphics engines and applications.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
-- **Languages ​​for game development:** **[C++](https://terminalroot.com/tags#cpp)** (with bindings for C, C#, Rust, Lua, etc.)
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
+- **Languages ​​for game development:** **[C++](https://en.terminalroot.com.br/tags#cpp)** (with bindings for C, C#, Rust, Lua, etc.)
 
 **Famous games/engines that use Bgfx:**
 - *The Machinery*
@@ -1443,8 +1443,8 @@ Although it is not widely used in the industry, **Bamboo** is an excellent examp
 
 **Nebula Engine** (also known as **Nebula3** or **Nebula Device**) is a modular engine used primarily by European studios such as Radon Labs, focusing on PC and console games.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
-- **Game development languages:** **[C++](https://terminalroot.com/tags#cpp)** and scripting with **Lua**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
+- **Game development languages:** **[C++](https://en.terminalroot.com.br/tags#cpp)** and scripting with **Lua**
 
 **Famous games made with Nebula Engine:**
 - *Drakensang: The Dark Eye*
@@ -1457,8 +1457,8 @@ Although it is not widely used in the industry, **Bamboo** is an excellent examp
 
 **U3D** (Universal 3D) is an open source graphics engine aimed at interactive 3D applications, originally developed as part of an Intel standard to facilitate the interoperability of 3D graphics across different platforms. Currently, the project is maintained by the community and focuses on 3D rendering and visualization, being used more in technical and scientific applications than in commercial games.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
-- **Languages ​​for game/application development:** **[C++](https://terminalroot.com/tags#cpp)**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
+- **Languages ​​for game/application development:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
 
 > No commercially famous games. U3D is mostly used in:
 
@@ -1471,8 +1471,8 @@ Despite the name suggesting a focus on games, U3D is an engine more focused on i
 
 **Metaverse Engine** is the core of the Roblox platform, a proprietary engine optimized for creating multiplayer, social, and immersive experiences.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
-- **Game development languages:** **[Lua](https://terminalroot.com/tags#lua)** (via Roblox Studio)
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
+- **Game development languages:** **[Lua](https://en.terminalroot.com.br/tags#lua)** (via Roblox Studio)
 
 **Famous games made with Metaverse Engine:**
 - *Brookhaven 🏡RP*
@@ -1488,7 +1488,7 @@ Despite the name suggesting a focus on games, U3D is an engine more focused on i
 
 **Quake Engine**, also known as id Tech 2, was a revolution in engine design in 1996, bringing true 3D rendering with BSP, dynamic lighting and mod support.
 
-- **Written in:** **[C](https://terminalroot.com/tags#c)** and parts in **[C++](https://terminalroot.com/tags#cpp)**
+- **Written in:** **[C](https://en.terminalroot.com.br/tags#c)** and parts in **[C++](https://en.terminalroot.com.br/tags#cpp)**
 - **Languages ​​for game development:** **[QuakeC](https://www.gamedev.net/tutorials/programming/general-and-gameplay-programming/introduction-to-quakec-r2437/)**
 
 **Famous games made with Quake Engine:**
@@ -1504,8 +1504,8 @@ Despite the name suggesting a focus on games, U3D is an engine more focused on i
 
 **Serious Engine** was created by Croteam to support large open environments with many simultaneous enemies, being extremely efficient for arcade shooters.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
-- **Languages ​​for game development:** **[C++](https://terminalroot.com/tags#cpp)** and scripts in **Lua**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
+- **Languages ​​for game development:** **[C++](https://en.terminalroot.com.br/tags#cpp)** and scripts in **Lua**
 
 **Famous games made with Serious Engine:**
 - *Serious Sam: The First Encounter*
@@ -1519,8 +1519,8 @@ Despite the name suggesting a focus on games, U3D is an engine more focused on i
 
 **VQEngine** is an open-source game engine designed for learning and experimentation, with a focus on clean structure and modularity. Developed by **vilbeyli**, the engine implements modern rendering concepts, ECS (Entity Component System) and resource management.
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
-- **Game development languages:** **[C++](https://terminalroot.com/tags#cpp)**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
+- **Game development languages:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
 
 **Technical features:**
 - **OpenGL**-based rendering
@@ -1540,7 +1540,7 @@ Ideal for developers interested in understanding how modern engines work under t
 
 **DarkPlaces Engine** is a heavily modified Quake-based engine with support for modern graphics, particles, dynamic shadows, and physics and networking improvements.
 
-- **Written in:** **[C](https://terminalroot.com/tags#c)** and **[C++](https://terminalroot.com/tags#cpp)**
+- **Written in:** **[C](https://en.terminalroot.com.br/tags#c)** and **[C++](https://en.terminalroot.com.br/tags#cpp)**
 - **Game development languages:** **[QuakeC](https://www.gamedev.net/tutorials/programming/general-and-gameplay-programming/introduction-to-quakec-r2437/)**
 
 **Famous games made with DarkPlaces Engine:**
@@ -1555,8 +1555,8 @@ Ideal for developers interested in understanding how modern engines work under t
 
 **Godot C++ J.E.N.O.V.A** is an extension for the Godot 4 engine that allows the use of C++20 as a scripting language, integrating directly into the Godot editor.
 
-- **Written in:** [C++](https://terminalroot.com/tags#cpp)
-- **Game development languages:** [C++](https://terminalroot.com/tags#cpp) (via GDExtension), [GDScript](https://docs.godotengine.org/en/stable/getting_started/scripting/gdscript/gdscript_basics.html)
+- **Written in:** [C++](https://en.terminalroot.com.br/tags#cpp)
+- **Game development languages:** [C++](https://en.terminalroot.com.br/tags#cpp) (via GDExtension), [GDScript](https://docs.godotengine.org/en/stable/getting_started/scripting/gdscript/gdscript_basics.html)
 
 **Famous games made with Godot C++ J.E.N.O.V.A:**
 - Project in development; no notable games released so far.
@@ -1568,8 +1568,8 @@ Ideal for developers interested in understanding how modern engines work under t
 
 **Voxel Farm Engine** is an engine specialized in procedural generation of voxel terrains and environments, allowing the creation of destructible and expansive worlds.
 
-- **Written in:** [C++](https://terminalroot.com/tags#cpp)
-- **Game development languages:** [C++](https://terminalroot.com/tags#cpp), integration with [Unreal Engine](https://www.unrealengine.com/) and [Unity](https://unity.com/)
+- **Written in:** [C++](https://en.terminalroot.com.br/tags#cpp)
+- **Game development languages:** [C++](https://en.terminalroot.com.br/tags#cpp), integration with [Unreal Engine](https://www.unrealengine.com/) and [Unity](https://unity.com/)
 
 **Famous games made with Voxel Farm Engine:**
 - *EverQuest Next* (cancelled)
@@ -1582,8 +1582,8 @@ Ideal for developers interested in understanding how modern engines work under t
 
 **Genesis3D** is an open source 3D engine released in the late 90s, focused on facilitating game development by small teams.
 
-- **Written in:** [C](https://terminalroot.com/tags#c)/[C++](https://terminalroot.com.br/tags#cpp)
-- **Game development languages:** [C](https://terminalroot.com/tags#c)/[C++](https://terminalroot.com.br/tags#cpp)
+- **Written in:** [C](https://en.terminalroot.com.br/tags#c)/[C++](https://terminalroot.com.br/tags#cpp)
+- **Game development languages:** [C](https://en.terminalroot.com.br/tags#c)/[C++](https://terminalroot.com.br/tags#cpp)
 
 **Famous games made with Genesis3D:**
 - *Shadow of the Devil*
@@ -1596,8 +1596,8 @@ Ideal for developers interested in understanding how modern engines work under t
 
 **Void Engine** is an engine developed by Arkane Studios, based on id Tech 6, with approximately 70% of the code rewritten to meet the specific needs of the company's games.
 
-- **Written in:** [C++](https://terminalroot.com/tags#cpp)
-- **Languages ​​for game development:** [C++](https://terminalroot.com/tags#cpp)
+- **Written in:** [C++](https://en.terminalroot.com.br/tags#cpp)
+- **Languages ​​for game development:** [C++](https://en.terminalroot.com.br/tags#cpp)
 
 **Famous games made with Void Engine:**
 - *Dishonored 2*
@@ -1610,8 +1610,8 @@ Ideal for developers interested in understanding how modern engines work under t
 
 **Hero Engine** is an engine focused on the development of MMORPGs, offering real-time collaboration tools and integration with several third-party technologies.
 
-- **Written in:** [C++](https://terminalroot.com/tags#cpp), [C#](https://terminalroot.com/tags#csharp)
-- **Game development languages:** [HeroScript Language (HSL)](https://heroengine.com/), [C#](https://terminalroot.com/tags#csharp)
+- **Written in:** [C++](https://en.terminalroot.com.br/tags#cpp), [C#](https://en.terminalroot.com.br/tags#csharp)
+- **Game development languages:** [HeroScript Language (HSL)](https://heroengine.com/), [C#](https://en.terminalroot.com.br/tags#csharp)
 
 **Famous games made with Hero Engine:**
 - *Star Wars: The Old Republic*
@@ -1624,8 +1624,8 @@ Ideal for developers interested in understanding how modern engines work under t
 
 **Diesel Engine** is an engine originally developed by Grin for racing games, later adapted by Overkill Software for the *Payday* franchise.
 
-- **Written in:** [C++](https://terminalroot.com/tags#cpp)
-- **Game development languages:** [C++](https://terminalroot.com/tags#cpp)
+- **Written in:** [C++](https://en.terminalroot.com.br/tags#cpp)
+- **Game development languages:** [C++](https://en.terminalroot.com.br/tags#cpp)
 
 **Famous games made with Diesel Engine:**
 - *Payday: The Heist*
@@ -1638,8 +1638,8 @@ Ideal for developers interested in understanding how modern engines work under t
 
 **VRSFML** is a modern fork of **SFML (Simple and Fast Multimedia Library) [VERSION 3](https://www.reddit.com/r/sfml/comments/1hjhs2n/sfml_300_released/)** created by **Vittorio Romeo**, with a focus on high performance, simplicity and compatibility with modern C++. It incorporates significant improvements such as **batch rendering**, **integration with Dear ImGui**, **Emscripten support** (compilation to WebAssembly) and extensive use of modern C++ features (such as templates, ranges and coroutines).
 
-- **Written in:** **[C++](https://terminalroot.com/tags#cpp)**
-- **Game development languages:** **[C++](https://terminalroot.com/tags#cpp)**
+- **Written in:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
+- **Game development languages:** **[C++](https://en.terminalroot.com.br/tags#cpp)**
 
 **Differentials:**
 - Allows you to render hundreds of thousands of entities at 60 FPS with batch rendering.
@@ -1659,8 +1659,8 @@ Ideal for developers interested in understanding how modern engines work under t
 
 **REDengine** is a proprietary engine developed by CD Projekt RED, used in its main titles until the transition to Unreal Engine 5.
 
-- **Written in:** [C++](https://terminalroot.com/tags#cpp)
-- **Languages for game development:** [C++](https://terminalroot.com/tags#cpp)
+- **Written in:** [C++](https://en.terminalroot.com.br/tags#cpp)
+- **Languages for game development:** [C++](https://en.terminalroot.com.br/tags#cpp)
 
 **Famous games made with REDengine:**
 - *The Witcher 2: Assassins of Kings*

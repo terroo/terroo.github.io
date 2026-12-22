@@ -14,14 +14,14 @@ tags:
 
 ---
 
-**toricli.sh** is a tool written in [Go](https://terminalroot.com/tags#go), focused on making it easy to route application traffic via the command line. The goal is to simplify the use of anonymization on Linux without relying on complex configurations.
+**toricli.sh** is a tool written in [Go](https://en.terminalroot.com.br/tags#go), focused on making it easy to route application traffic via the command line. The goal is to simplify the use of anonymization on Linux without relying on complex configurations.
 
 It falls into the same category as tools like `torsocks`, but with a more direct and automated approach.
 
 ---
 
 ## Installation
-> For [Windows](https://terminalroot.com/tags#windows), use [WSL](https://learn.microsoft.com/en-us/windows/wsl/install)
+> For [Windows](https://en.terminalroot.com.br/tags#windows), use [WSL](https://learn.microsoft.com/en-us/windows/wsl/install)
 
 {% highlight bash %}
 # systemd

@@ -14,7 +14,7 @@ tags:
 
 ---
 
-**Genode OS Framework** is a toolkit for building highly secure special-purpose operating systems written in [C++](https://terminalroot.com/tags#cpp).
+**Genode OS Framework** is a toolkit for building highly secure special-purpose operating systems written in [C++](https://en.terminalroot.com.br/tags#cpp).
 
 It scales from embedded systems with as little as 4MB of memory to highly dynamic general-purpose workloads.
 
@@ -24,7 +24,7 @@ Programs can create and manage sub-sandboxes with their own resources, forming h
 
 Thanks to this rigid regime, the attack surface of critical security functions can be reduced by orders of magnitude compared to contemporary operating systems.
 
-The framework aligns L4 building principles with the [Unix](https://terminalroot.com/tags#unix) philosophy . In line with the Unix philosophy, Genode is a collection of small building blocks from which sophisticated systems can be composed.
+The framework aligns L4 building principles with the [Unix](https://en.terminalroot.com.br/tags#unix) philosophy . In line with the Unix philosophy, Genode is a collection of small building blocks from which sophisticated systems can be composed.
 
 But unlike Unix, these building blocks include not just applications, but all the classic operating system functionality, including kernels, device drivers, file systems, and protocol stacks.
 
@@ -38,15 +38,15 @@ But unlike Unix, these building blocks include not just applications, but all th
 # Download
 To download Genode, just access [this link](https://genode.org/download/index) there will be 4 options, and **Sculpt OS** is a general purpose operating system based on Genode, system images out of the box allow you to use Genode without having to build the system from scratch.
 
-You can download the image quickly with [wget](https://terminalroot.com/large-list-of-gnulinux-commands-by-categories/):
+You can download the image quickly with [wget](https://en.terminalroot.com.br/large-list-of-gnulinux-commands-by-categories/):
 
 
 {% highlight sh %}
 wget https://genode.org/files/sculpt/sculpt-21-10.img
 {% endhighlight %}
-> [Hash](https://terminalroot.com/what-is-and-how-to-generate-a-hash/) SHA256: `a6c1cf9b438f084fa9fe6b8dabc256e5f62c51eecdcfecb47fd262427a4d1444`
+> [Hash](https://en.terminalroot.com.br/what-is-and-how-to-generate-a-hash/) SHA256: `a6c1cf9b438f084fa9fe6b8dabc256e5f62c51eecdcfecb47fd262427a4d1444`
 
-Create a partition and copy it with the command [dd](https://terminalroot.com/list-of-30-modern-alternatives-to-unix-commands/):
+Create a partition and copy it with the command [dd](https://en.terminalroot.com.br/list-of-30-modern-alternatives-to-unix-commands/):
 > Example:
 {% highlight sh %}
 sudo dd if=sculpt-21-10.img of=/dev/sdx bs=1M conv=fsync

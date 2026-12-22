@@ -14,7 +14,7 @@ tags:
 
 ---
 
-In the previous article we showed how to generate [Hash](https://terminalroot.com/what-is-and-how-to-generate-a-hash/) with [MD5](https://terminalroot.com/how-to-generate-md5-hash-with-cpp-and-openssl/), as described there, the concepts will be similar.
+In the previous article we showed how to generate [Hash](https://en.terminalroot.com.br/what-is-and-how-to-generate-a-hash/) with [MD5](https://en.terminalroot.com.br/how-to-generate-md5-hash-with-cpp-and-openssl/), as described there, the concepts will be similar.
 
 Whirlpool (sometimes called WHIRLPOOL ) is a cryptographic hash function based on an [AES](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard) block cipher.
 

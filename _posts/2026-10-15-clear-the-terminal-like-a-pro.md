@@ -15,7 +15,7 @@ tags:
 
 **sclide** is an implementation of a *wipe* effect for terminals. It draws a horizontal line that sweeps across the screen, accompanied by a trail with four levels of shading. Then, when requested, it uses the same effect to progressively clear the terminal, line by line.
 
-The project was designed to be small, straightforward, and easy to integrate into other [C++](https://terminalroot.com/tags#cpp) programs.
+The project was designed to be small, straightforward, and easy to integrate into other [C++](https://en.terminalroot.com.br/tags#cpp) programs.
 
 Key features:
 
@@ -35,7 +35,7 @@ In action:
 ## Installation
 sclide is distributed as [C++](https://terminalroot.com.br/cpp) source code, and its installation basically consists of obtaining the `sclide.cpp` file and incorporating it into your project. There is no need to install an additional library.
 
-### [Windows](https://terminalroot.com/tags#windows)
+### [Windows](https://en.terminalroot.com.br/tags#windows)
 The recommended path is to use WSL (Windows Subsystem for Linux), since the project uses POSIX calls to query the terminal dimensions and write output.
 
 1\. Install WSL, if it is not already available, using PowerShell run as administrator:
@@ -62,8 +62,8 @@ cd sclide
 
 You can also compile C++ projects natively on Windows with other tools, but sclide's operation in that environment is not guaranteed by the original project.
 
-### [macOS](https://terminalroot.com/tags#macos)
-On macOS, you can use [Clang](https://terminalroot.com/tags#clang) provided by Apple's command-line tools.
+### [macOS](https://en.terminalroot.com.br/tags#macos)
+On macOS, you can use [Clang](https://en.terminalroot.com.br/tags#clang) provided by Apple's command-line tools.
 
 1\. Install the development tools, if necessary:
 
@@ -82,8 +82,8 @@ cd sclide
 
 4\. Compile your application using `clang++` or `g++`, with support for C++11 or higher.
 
-### [GNU/Linux](https://terminalroot.com/tags#gnulinux)
-On [Debian](https://terminalroot.com/tags#debian)- or [Ubuntu](https://terminalroot.com/tags#ubuntu)-based distributions, install [Git](https://terminalroot.com/tags#git) and the compiler:
+### [GNU/Linux](https://en.terminalroot.com.br/tags#gnulinux)
+On [Debian](https://en.terminalroot.com.br/tags#debian)- or [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu)-based distributions, install [Git](https://en.terminalroot.com.br/tags#git) and the compiler:
 
 {% highlight bash %}
 sudo apt update
@@ -135,7 +135,7 @@ Compile the program in the terminal:
 g++ -O3 -std=c++11 main.cpp -o example
 {% endhighlight %}
 
-Run it on macOS or [GNU/Linux](https://terminalroot.com/tags#gnulinux):
+Run it on macOS or [GNU/Linux](https://en.terminalroot.com.br/tags#gnulinux):
 
 {% highlight bash %}
 ./example

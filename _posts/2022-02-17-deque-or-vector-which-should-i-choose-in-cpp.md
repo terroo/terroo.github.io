@@ -19,7 +19,7 @@ tags:
 
 Deque (usually pronounced as "deck") is an irregular acronym: **D**ouble **e**nded **que**ue, in Portuguese means: **Double queue**, and that's exactly what it does.
 
-Double-ended queues are dynamically sized string containers that can be expanded or collapsed at both ends (front or back), unlike [Vector](https://terminalroot.com/two-dimensional-vectors-in-cpp/) which has a single row, in `std::deque` you can insert data either at the end, with `push_back()` equal in the vectors, or at the beginning: `front_back()` member function non-existent in vectors.
+Double-ended queues are dynamically sized string containers that can be expanded or collapsed at both ends (front or back), unlike [Vector](https://en.terminalroot.com.br/two-dimensional-vectors-in-cpp/) which has a single row, in `std::deque` you can insert data either at the end, with `push_back()` equal in the vectors, or at the beginning: `front_back()` member function non-existent in vectors.
 
 ---
 
@@ -131,9 +131,9 @@ int main( int argc , char **argv ){
 
 # Where `deque` has its biggest drawbacks:
 + Some operations may cost more than `std::vector`, depending on what type of data request your program makes more often.
-+ Export the data to [Linguagem C](https://terminalroot.com/tags#linguagemc) using [extern](https://terminalroot.com/definition-of-extern-in-cpp/) has incompatibility.
++ Export the data to [Linguagem C](https://en.terminalroot.com.br/tags#linguagemc) using [extern](https://en.terminalroot.com.br/definition-of-extern-in-cpp/) has incompatibility.
 
-Want to learn C++? Then, go to: <https://terminalroot.com/tags#cpp> .
+Want to learn C++? Then, go to: <https://en.terminalroot.com.br/tags#cpp> .
 
 ---
 

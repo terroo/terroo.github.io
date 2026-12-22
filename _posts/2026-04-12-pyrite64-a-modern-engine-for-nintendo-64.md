@@ -14,7 +14,7 @@ tags:
 
 ---
 
-**Pyrite64** is an open-source engine + visual editor for creating **native 3D Nintendo 64 games** — not "N64-style", but games that actually run on original hardware or accurate emulators. For development (scripting) with [C++](https://terminalroot.com/tags#cpp) or [C](https://terminalroot.com/tags#clanguage)
+**Pyrite64** is an open-source engine + visual editor for creating **native 3D Nintendo 64 games** — not "N64-style", but games that actually run on original hardware or accurate emulators. For development (scripting) with [C++](https://en.terminalroot.com.br/tags#cpp) or [C](https://en.terminalroot.com.br/tags#clanguage)
 
 What's the idea?
 
@@ -34,18 +34,18 @@ Features:
 
 ## Installation
 
-### [Windows](https://terminalroot.com/tags#windows)
+### [Windows](https://en.terminalroot.com.br/tags#windows)
 The project itself automates almost everything.
 
 1. Download the release (or clone the repo)
 2. Run the editor
 3. It automatically installs everything:
 
-### [GNU/Linux](https://terminalroot.com/tags#gnulinux)
+### [GNU/Linux](https://en.terminalroot.com.br/tags#gnulinux)
 
 Dependencies:
-* [GCC](https://terminalroot.com/tags#gcc)/[Clang](https://terminalroot.com/tags#llvm)
-* [CMake](https://terminalroot.com/tags#cmake)
+* [GCC](https://en.terminalroot.com.br/tags#gcc)/[Clang](https://en.terminalroot.com.br/tags#llvm)
+* [CMake](https://en.terminalroot.com.br/tags#cmake)
 * Basic `build` libs
 * `libdragon` toolchain
 
@@ -115,7 +115,7 @@ Typical workflow:
 Two options:
 
 * Node graph (visual)
-* [C++](https://terminalroot.com/tags#cpp) (more control)
+* [C++](https://en.terminalroot.com.br/tags#cpp) (more control)
 
 6. Build and run
 

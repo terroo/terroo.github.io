@@ -17,9 +17,9 @@ We are often developing applications where the complexity of several other datab
 
 Not to mention that saving data to simple files can be insecure and/or more complicated.
 
-The good thing about this is that there is [SQLite](https://terminalroot.com/tags#sqlite), which is simple, fast and secure. Here on the blog there is almost a series (if we can call it that) that shows similar procedures to this one in other [programming languages](https://terminalroot.com/tags#programming).
+The good thing about this is that there is [SQLite](https://en.terminalroot.com.br/tags#sqlite), which is simple, fast and secure. Here on the blog there is almost a series (if we can call it that) that shows similar procedures to this one in other [programming languages](https://en.terminalroot.com.br/tags#programming).
 
-Today we are going to see how to do this with [Java](https://terminalroot.com/tags#java), one of the most powerful languages when it comes to portability.
+Today we are going to see how to do this with [Java](https://en.terminalroot.com.br/tags#java), one of the most powerful languages when it comes to portability.
 
 Let's go step by step on how to connect Java to SQLite!
 
@@ -147,18 +147,18 @@ public class Base {
 
 ### 6. Now download SQLite JDBC [here](https://github.com/xerial/sqlite-jdbc/releases)
 
-> Example with [wget](https://terminalroot.com/2019/05/aprenda-a-explorar-o-comando-wget.html) for [GNU/Linux](https://terminalroot.com/tags#gnu):
+> Example with [wget](https://en.terminalroot.com.br/2019/05/aprenda-a-explorar-o-comando-wget.html) for [GNU/Linux](https://en.terminalroot.com.br/tags#gnu):
 {% highlight bash %}
 wget https://github.com/xerial/sqlite-jdbc/releases/download/3.36.0.3/sqlite-jdbc-3.36.0.3.jar
 {% endhighlight %}
 
-> Example with [PowerShell](https://terminalroot.com/how-to-install-powershell-on-ubuntu-and-getting-started/) for [MS/Windows](https://terminalroot.com/tags#windows):
+> Example with [PowerShell](https://en.terminalroot.com.br/how-to-install-powershell-on-ubuntu-and-getting-started/) for [MS/Windows](https://en.terminalroot.com.br/tags#windows):
 {% highlight ps %}1
 Invoke-WebRequest -Uri "https://github.com/xerial/sqlite-jdbc/releases/download/3.36.0.3/sqlite-jdbc-3.36.0.3.jar"
 {% endhighlight %}
 <!--https://lazyadmin.nl/powershell/download-file-powershell/-->
 
-> Example with [cURL](https://terminalroot.com/12-tips-for-you-to-use-commando-curl-as-a-ninja/), for [BSD] (https://terminalroot.com/tags#bsd)/[macOS](https://terminalroot.com/tags#macos):
+> Example with [cURL](https://en.terminalroot.com.br/12-tips-for-you-to-use-commando-curl-as-a-ninja/), for [BSD] (https://en.terminalroot.com.br/tags#bsd)/[macOS](https://en.terminalroot.com.br/tags#macos):
 {% highlight bash %}
 curl -LO https://github.com/xerial/sqlite-jdbc/releases/download/3.36.0.3/sqlite-jdbc-3.36.0.3.jar
 {% endhighlight %}

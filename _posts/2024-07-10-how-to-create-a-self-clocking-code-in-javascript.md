@@ -12,7 +12,7 @@ tags:
 
 ---
 
-Once I found a website that displayed the clock with its own code [JavaScript](https://terminalroot.com/tags#javascript), I ended up saving the code, because I wanted to understand it without the clock format and I ended up Losing the link with the original code, I saved and formatted it and the code was this:
+Once I found a website that displayed the clock with its own code [JavaScript](https://en.terminalroot.com.br/tags#javascript), I ended up saving the code, because I wanted to understand it without the clock format and I ended up Losing the link with the original code, I saved and formatted it and the code was this:
 
 {% highlight js %}
 (r = () => setInterval(t => {
@@ -79,7 +79,7 @@ D=Date()[16+(x/8|0)])?30:D*3,i+3),36)&1<<(x/2|0)%4+3*y},100 ))()
 </html>
 {% endhighlight %}
 
-If you want different sizes and styles, use [CSS](https://terminalroot.com/tags#css) to format the `<pre>` tag, example:
+If you want different sizes and styles, use [CSS](https://en.terminalroot.com.br/tags#css) to format the `<pre>` tag, example:
 {% highlight css %}
 pre {font-weight: bold; font-size: 30px;}
 {% endhighlight %}

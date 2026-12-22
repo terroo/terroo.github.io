@@ -13,7 +13,7 @@ tags:
 
 ---
 
-`std::any` is a feature of the C++ standard library that was introduced in [C++17](https://terminalroot.com/tags#cppdaily).
+`std::any` is a feature of the C++ standard library that was introduced in [C++17](https://en.terminalroot.com.br/tags#cppdaily).
 
 This component belongs to the set of type-safe container classes, providing a safe means to store and manipulate values of any type.
 
@@ -101,7 +101,7 @@ In the code above we saw that:
 + `std::make_any<T>` - Another way to create objects;
 + `some_data.type().name()` - Gets the data type without needing `typeinfo`.
 
-And you can use it for absolutely everything: `std::vector`, [Lambda](https://terminalroot.com/10-examples-of-using-lambda-functions-in-cpp/) and all existing data types!
+And you can use it for absolutely everything: `std::vector`, [Lambda](https://en.terminalroot.com.br/10-examples-of-using-lambda-functions-in-cpp/) and all existing data types!
 
 And the guy asks something else:
 > **- OK! What if I want to end the lifetime of `std::any` manually?**

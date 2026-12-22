@@ -12,11 +12,11 @@ tags:
 
 ---
 
-`ffpp` is a dynamic library written in [C++](https://terminalroot.com.br/cpp) with an [API](https://terminalroot.com/tags#api) for most major tasks using [FFmpeg](https://ffmpeg.org). Much faster for GUI applications than using processes.
+`ffpp` is a dynamic library written in [C++](https://terminalroot.com.br/cpp) with an [API](https://en.terminalroot.com.br/tags#api) for most major tasks using [FFmpeg](https://ffmpeg.org). Much faster for GUI applications than using processes.
 
 ![ffpp](https://github.com/terroo/ffpp/raw/main/resources/ffpp-running-gnu.png)
 
-> Running on [GNU](https://terminalroot.com/tags#gnu)/[Linux](https://terminalroot.com/tags#gnulinux).
+> Running on [GNU](https://en.terminalroot.com.br/tags#gnu)/[Linux](https://en.terminalroot.com.br/tags#gnulinux).
 
 
 <!-- SQUARE - GAMES ROOT -->
@@ -31,9 +31,9 @@ data-ad-slot="5351066970"></ins>
 
 ---
 
-## Usage on [Windows](https://terminalroot.com/tags#windows)
+## Usage on [Windows](https://en.terminalroot.com.br/tags#windows)
 
-> Requires [Clang](https://terminalroot.com/how-to-install-the-new-version-of-clang-llvm-on-windows/)
+> Requires [Clang](https://en.terminalroot.com.br/how-to-install-the-new-version-of-clang-llvm-on-windows/)
 
 1. [Download `libffppwin`](https://bit.ly/libffppwin)
 
@@ -62,7 +62,7 @@ int main(){
 }
 {% endhighlight %}
 
-> Optional test video: [video.mp4](https://terminalroot.com/downloads/video.mp4)
+> Optional test video: [video.mp4](https://en.terminalroot.com.br/downloads/video.mp4)
 
 5. Compile and run:
 
@@ -70,7 +70,7 @@ int main(){
 # PowerShell
 pwsh build.ps1 main.cpp # Or more files
 
-# Or: Windows [PowerShell](https://terminalroot.com/tags#powershell)
+# Or: Windows [PowerShell](https://en.terminalroot.com.br/tags#powershell)
 powershell build.ps1 main.cpp # Or more files
 
 # Or directly
@@ -89,17 +89,17 @@ pwsh -ExecutionPolicy Bypass -File build.ps1 main.cpp # Or more files
 
 ---
 
-## On [GNU](https://terminalroot.com/tags#gnu)/[Linux](https://terminalroot.com/tags#gnulinux)
+## On [GNU](https://en.terminalroot.com.br/tags#gnu)/[Linux](https://en.terminalroot.com.br/tags#gnulinux)
 
 Dependencies:
 
-### On [Arch](https://terminalroot.com/meet-the-arch-hurd/):
+### On [Arch](https://en.terminalroot.com.br/meet-the-arch-hurd/):
 
 {% highlight bash %}
 sudo pacman -S gcc ffmpeg make cmake pkg-config git
 {% endhighlight %}
 
-### On [Debian/Ubuntu/Mint](https://terminalroot.com/tags#ubuntu):
+### On [Debian/Ubuntu/Mint](https://en.terminalroot.com.br/tags#ubuntu):
 
 {% highlight bash %}
 sudo apt install build-essential ffmpeg make cmake pkg-config git
@@ -135,7 +135,7 @@ int main(){
 }
 {% endhighlight %}
 
-> Optional test video: [video.mp4](https://terminalroot.com/downloads/video.mp4)
+> Optional test video: [video.mp4](https://en.terminalroot.com.br/downloads/video.mp4)
 
 Compile and run:
 

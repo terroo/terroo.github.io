@@ -14,9 +14,9 @@ tags:
 
 ---
 
-For those who enjoy [Game Development](https://terminalroot.com/tags#gamedev) and already know [PHP](https://terminalroot.com/tags#php) and also want to combine these two passions in one.
+For those who enjoy [Game Development](https://en.terminalroot.com.br/tags#gamedev) and already know [PHP](https://en.terminalroot.com.br/tags#php) and also want to combine these two passions in one.
 
-[RayLib](https://terminalroot.com/create-games-for-windows-linux-and-web-with-raylib-c-cpp) is very useful to guarantee your *employment*.
+[RayLib](https://en.terminalroot.com.br/create-games-for-windows-linux-and-web-with-raylib-c-cpp) is very useful to guarantee your *employment*.
 
 Let's see the step by step process to achieve this goal!
 
@@ -31,7 +31,7 @@ sudo apt install libasound2-dev mesa-common-dev libx11-dev build-essential \
                   libxrandr-dev libxi-dev xorg-dev libgl1-mesa-dev pkg-config \
                   libglu1-mesa-dev php-cli php-dev git make gcc g++ cmake
 {% endhighlight %}
-> For other systems: [Windows](https://terminalroot.com/tags#windows), [macOS](https://terminalroot.com/tags#macos) and other [distros](https://terminalroot.com/tags#distros) see [this link](https://github.com/raysan5/raylib#build-and-installation) the procedure.
+> For other systems: [Windows](https://en.terminalroot.com.br/tags#windows), [macOS](https://en.terminalroot.com.br/tags#macos) and other [distros](https://en.terminalroot.com.br/tags#distros) see [this link](https://github.com/raysan5/raylib#build-and-installation) the procedure.
 
 ---
 
@@ -111,7 +111,7 @@ git checkout 2968648
 {% endhighlight %}
 > This *commit* refers to the line: `Initial Support for RayLib 4.0 Fonts need testing`, if you want to see it run: `git log --oneline`.
 
-Prepare the extension, run [Make](https://terminalroot.com/tags#make), enter `build`, build and install:
+Prepare the extension, run [Make](https://en.terminalroot.com.br/tags#make), enter `build`, build and install:
 {% highlight bash %}
 phpize # Prepare the extension
 ./configure
@@ -171,5 +171,5 @@ php -dextension=raylib main.php
 To learn **Raylib** and **PHP** see the links:
 + <https://www.raylib.com/>
 + <https://php.net/>
-+ <https://terminalroot.com/create-games-for-windows-linux-and-web-with-raylib-c-cpp/>
++ <https://en.terminalroot.com.br/create-games-for-windows-linux-and-web-with-raylib-c-cpp/>
 

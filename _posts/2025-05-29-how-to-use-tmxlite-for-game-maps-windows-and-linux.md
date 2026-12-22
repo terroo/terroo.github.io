@@ -14,22 +14,22 @@ tags:
 
 ---
 
-We've already made [a video](https://terminalroot.com/how-to-parser-tmx-with-cpp-to-tilemap/) showing how to render [maps](https://terminalroot.com/discover-10-options-for-map-editors/) for games made with [C++](https://terminalroot.com/tags#cpp). However, that [example](https://github.com/terroo/loadtmx) used [TinyXML2](https://terminalroot.com/how-to-parser-xml-with-tinyxml2-cpp/). There's a better alternative: **tmxlite**.
+We've already made [a video](https://en.terminalroot.com.br/how-to-parser-tmx-with-cpp-to-tilemap/) showing how to render [maps](https://en.terminalroot.com.br/discover-10-options-for-map-editors/) for games made with [C++](https://en.terminalroot.com.br/tags#cpp). However, that [example](https://github.com/terroo/loadtmx) used [TinyXML2](https://en.terminalroot.com.br/how-to-parser-xml-with-tinyxml2-cpp/). There's a better alternative: **tmxlite**.
 
-[tmxlite](https://github.com/fallahn/tmxlite) is a lightweight [C++](https://terminalroot.com.br/cpp) library used to load and read **TMX** map files (the format used by the [Tiled](https://terminalroot.com/how-to-parser-tmx-with-cpp-to-tilemap/) map editor).
+[tmxlite](https://github.com/fallahn/tmxlite) is a lightweight [C++](https://terminalroot.com.br/cpp) library used to load and read **TMX** map files (the format used by the [Tiled](https://en.terminalroot.com.br/how-to-parser-tmx-with-cpp-to-tilemap/) map editor).
 
 ### Features:
 * Focus on **efficient reading** of TMX maps.
 * Does not handle rendering: it only **loads and interprets `.tmx` data** (such as tiles, layers, objects, etc.).
 * Supports:
-  * [Tile](https://terminalroot.com/free-download-of-5-tileset-for-your-games/) layers (grid or chunk-based)
+  * [Tile](https://en.terminalroot.com.br/free-download-of-5-tileset-for-your-games/) layers (grid or chunk-based)
   * Object layers (rectangles, polygons, etc.)
   * Custom properties
-  * Maps encoded in [XML](https://terminalroot.com/how-to-parse-xml-with-expat-in-c-cpp/), [CSV](https://terminalroot.com/how-to-parse-csv-with-modern-cpp/), and [Base64](https://terminalroot.com/how-to-create-a-simple-encoder-and-decoder-with-cpp-the-right-way/)
+  * Maps encoded in [XML](https://en.terminalroot.com.br/how-to-parse-xml-with-expat-in-c-cpp/), [CSV](https://en.terminalroot.com.br/how-to-parse-csv-with-modern-cpp/), and [Base64](https://en.terminalroot.com.br/how-to-create-a-simple-encoder-and-decoder-with-cpp-the-right-way/)
 
 If you want to load `.tmx` maps into your C++ game (e.g. with SFML, SDL, OpenGL), **tmxlite** provides the structure to **read the data**, and you handle rendering and logic.
 
-Next, we’ll see how to **install**, **build**, and **run** `tmxlite` on [Windows](https://terminalroot.com/tags#windows) and [Ubuntu](https://terminalroot.com/tags#ubuntu) (or any [GNU](https://terminalroot.com/tags#gnu)/[Linux](https://terminalroot.com/tags#gnulinux) distro).
+Next, we’ll see how to **install**, **build**, and **run** `tmxlite` on [Windows](https://en.terminalroot.com.br/tags#windows) and [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu) (or any [GNU](https://en.terminalroot.com.br/tags#gnu)/[Linux](https://en.terminalroot.com.br/tags#gnulinux) distro).
 
 
 <!-- SQUARE - GAMES ROOT -->
@@ -49,13 +49,13 @@ data-ad-slot="5351066970"></ins>
 First, install the following dependencies:
 
 **Windows Dependencies**:
-* [Git](https://terminalroot.com/tags#git)
-* [GCC MinGW](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/)
+* [Git](https://en.terminalroot.com.br/tags#git)
+* [GCC MinGW](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/)
 * [Meson](https://winstall.app/apps/mesonbuild.meson)
 * [Ninja](https://winstall.app/apps/Ninja-build.Ninja)
-* Optional: [Clang](https://terminalroot.com/how-to-install-clang-on-windows-with-a-single-command/), as the **tmxlite** build might search for it.
+* Optional: [Clang](https://en.terminalroot.com.br/how-to-install-clang-on-windows-with-a-single-command/), as the **tmxlite** build might search for it.
 
-> Restart the [terminal](https://terminalroot.com/tags#terminal) (PowerShell) after installing dependencies.
+> Restart the [terminal](https://en.terminalroot.com.br/tags#terminal) (PowerShell) after installing dependencies.
 
 To install **tmxlite**, run the commands below one by one or save them in a PowerShell script:
 
@@ -74,7 +74,7 @@ Copy-Item -Path '.\tmxlite\tmxlite\include' -Destination 'C:\tmxlite' -Recurse
 
 > **Once tmxlite is installed, you can delete the cloned repo!**
 
-Since we’ll test it with [SFML](https://terminalroot.com.br/sfml) and compile with [GCC MinGW](https://terminalroot.com/how-to-compile-your-games-in-sfml-with-gcc-mingw-on-windows/), you’ll need the [SFML](https://terminalroot.com/tags#sfml) version for [GCC](https://terminalroot.com/tags#gcc):
+Since we’ll test it with [SFML](https://terminalroot.com.br/sfml) and compile with [GCC MinGW](https://en.terminalroot.com.br/how-to-compile-your-games-in-sfml-with-gcc-mingw-on-windows/), you’ll need the [SFML](https://en.terminalroot.com.br/tags#sfml) version for [GCC](https://en.terminalroot.com.br/tags#gcc):
 
 * **Download** [`SFML-2.5.1-windows-gcc-7.3.0-mingw-64-bit.zip`](https://www.sfml-dev.org/files/SFML-2.5.1-windows-gcc-7.3.0-mingw-64-bit.zip)
 * **Extract** it
@@ -82,10 +82,10 @@ Since we’ll test it with [SFML](https://terminalroot.com.br/sfml) and compile 
 
 **Preparing your project**:
 * Create folder: `New-Item -ItemType Directory -Path 'MyProject'`
-* Download `assets/` from [https://terminalroot.com/downloads/assets.zip](https://terminalroot.com/downloads/assets.zip) and extract it (**Extract here**)
+* Download `assets/` from [https://en.terminalroot.com.br/downloads/assets.zip](https://en.terminalroot.com.br/downloads/assets.zip) and extract it (**Extract here**)
 
 {% highlight powershell %}
-Invoke-WebRequest -Uri "https://terminalroot.com/downloads/assets.zip" -OutFile "assets.zip"
+Invoke-WebRequest -Uri "https://en.terminalroot.com.br/downloads/assets.zip" -OutFile "assets.zip"
 {% endhighlight %}
 
 If your extractor created a subfolder, move it so that `assets/` is at the root:
@@ -155,7 +155,7 @@ curl \
   grep ' version:'
 {% endhighlight %}
 
-Also create your project with: `mkdir MyProject`, download `assets/` from [https://terminalroot.com/downloads/assets.zip](https://terminalroot.com/downloads/assets.zip) and extract (**Extract here**). Make sure it looks like this (no subfolder):
+Also create your project with: `mkdir MyProject`, download `assets/` from [https://en.terminalroot.com.br/downloads/assets.zip](https://en.terminalroot.com.br/downloads/assets.zip) and extract (**Extract here**). Make sure it looks like this (no subfolder):
 
 {% highlight bash %}
 ./assets/
@@ -225,7 +225,7 @@ Now let's add **tmxlite** code.
 ### 02. Create the map object and load `./assets/map.tmx`
 > Place it just below `RenderWindow`.
 
-This `map.tmx` was created with [Tiled Map Editor](https://terminalroot.com/how-to-parser-tmx-with-cpp-to-tilemap/)
+This `map.tmx` was created with [Tiled Map Editor](https://en.terminalroot.com.br/how-to-parser-tmx-with-cpp-to-tilemap/)
 
 {% highlight cpp %}
 tmx::Map map;
@@ -552,8 +552,8 @@ After recompiling, it should look like this (red block simulates the **Player**)
 
 ---
 
-## Object-Oriented Version with [ECS](https://terminalroot.com/tags#ecs)
-For [game development](https://terminalroot.com/tags#gamedev), **Object-Oriented Programming** and **ECS** are highly recommended. ECS may be optional for smaller projects, but OOP is always helpful.
+## Object-Oriented Version with [ECS](https://en.terminalroot.com.br/tags#ecs)
+For [game development](https://en.terminalroot.com.br/tags#gamedev), **Object-Oriented Programming** and **ECS** are highly recommended. ECS may be optional for smaller projects, but OOP is always helpful.
 
 You can organize your code however you like. I usually follow this [video structure](https://youtu.be/2JDzJoEscr0). For large projects, ECS is ideal.
 
@@ -565,12 +565,12 @@ ECS structure:
 
 > `System.hpp` is unused but provided if you want to implement it.
 
-To test it, download the `.zip` from [https://terminalroot.com/downloads/ecs.zip](https://terminalroot.com/downloads/ecs.zip), extract it, build with [CMake](https://terminalroot.com/tags#cmake), and run.
+To test it, download the `.zip` from [https://en.terminalroot.com.br/downloads/ecs.zip](https://en.terminalroot.com.br/downloads/ecs.zip), extract it, build with [CMake](https://en.terminalroot.com.br/tags#cmake), and run.
 
 Example:
 
 {% highlight bash %}
-wget -q https://terminalroot.com/downloads/ecs.zip
+wget -q https://en.terminalroot.com.br/downloads/ecs.zip
 unzip ecs.zip -d ecs
 cd ecs
 cmake . -B build
@@ -579,11 +579,11 @@ cmake --build build
 {% endhighlight %}
 > This version already includes the camera.
 
-On Windows, [install CMake](https://terminalroot.com/how-to-install-cmake-on-windows/), set up [Clang](https://terminalroot.com/how-to-install-cmake-on-windows/), and build with `cmake -g "Unix Makefiles"` in the terminal, or omit the flag for MSVC builds.
+On Windows, [install CMake](https://en.terminalroot.com.br/how-to-install-cmake-on-windows/), set up [Clang](https://en.terminalroot.com.br/how-to-install-cmake-on-windows/), and build with `cmake -g "Unix Makefiles"` in the terminal, or omit the flag for MSVC builds.
 
 ---
 
-This article is long because it's part of the documentation for a [game](https://terminalroot.com/tags#games) I'm developing. I had to redo [sprites](https://libresprite.github.io/#!/), [maps](https://terminalroot.com/discover-10-options-for-map-editors/)... It’s still just a draft, but here’s an early idea. Made entirely from scratch:
+This article is long because it's part of the documentation for a [game](https://en.terminalroot.com.br/tags#games) I'm developing. I had to redo [sprites](https://libresprite.github.io/#!/), [maps](https://en.terminalroot.com.br/discover-10-options-for-map-editors/)... It’s still just a draft, but here’s an early idea. Made entirely from scratch:
 
 <iframe width="800" height="450" src="https://www.youtube.com/embed/huTTvdflpj4" title="RootDev :: Game (Development MODE) #cpp #sfml" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

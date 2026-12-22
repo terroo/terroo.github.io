@@ -20,12 +20,12 @@ Identifying true programmers is easy, not everyone has all these characteristics
 ---
 
 ## 00.
-For true programmers, all lists start from ZERO. Although they like languages such as: FORTRAN, [Lua](https://terminalroot.com/tags#lua), Julia, MatLab and among others, lists, arrays, matrices and tables.
+For true programmers, all lists start from ZERO. Although they like languages such as: FORTRAN, [Lua](https://en.terminalroot.com.br/tags#lua), Julia, MatLab and among others, lists, arrays, matrices and tables.
 
 ---
 
 ## 01.
-Programmers use Vim or forks, similar or competing to Vim, such as: [Emacs](https://terminalroot.com/tags#emacs), [Neovim](https://terminalroot.com/tags#neovim) and others. Having and creating your own shortcut keys in your environment is crucial for true programmers. Even [IDEs and editors](https://terminalroot.com/the-32-best-ides-text-editors-for-cpp/) that are not [Vim](https://terminalroot.com/tags#vim), they usually adapt and/or add features that make them similar to Vim!
+Programmers use Vim or forks, similar or competing to Vim, such as: [Emacs](https://en.terminalroot.com.br/tags#emacs), [Neovim](https://en.terminalroot.com.br/tags#neovim) and others. Having and creating your own shortcut keys in your environment is crucial for true programmers. Even [IDEs and editors](https://en.terminalroot.com.br/the-32-best-ides-text-editors-for-cpp/) that are not [Vim](https://en.terminalroot.com.br/tags#vim), they usually adapt and/or add features that make them similar to Vim!
 
 ---
 
@@ -35,7 +35,7 @@ All programmers have impostor syndrome. A true programmer never thinks he or she
 ---
 
 ## 03.
-Programmers prefer relational databases and the [SQL](https://terminalroot.com/tags#sql) language. Modern databases like MongoDB are cool and cute, but real programmers always want to use databases like: [MariaDB](https://terminalroot.com/tags#mariadb), [MySQL](https://terminalroot.com/tags#mysql), Oracle, [SQLite](https://terminalroot.com/tags#sqlite), DuckDB, Postgres, SQL Server and others that use the SQL language.
+Programmers prefer relational databases and the [SQL](https://en.terminalroot.com.br/tags#sql) language. Modern databases like MongoDB are cool and cute, but real programmers always want to use databases like: [MariaDB](https://en.terminalroot.com.br/tags#mariadb), [MySQL](https://en.terminalroot.com.br/tags#mysql), Oracle, [SQLite](https://en.terminalroot.com.br/tags#sqlite), DuckDB, Postgres, SQL Server and others that use the SQL language.
 
 ---
 

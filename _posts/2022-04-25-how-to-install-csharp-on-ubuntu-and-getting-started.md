@@ -16,9 +16,9 @@ tags:
 
 [C#](https://docs.microsoft.com/en-US/dotnet/csharp/) is a strong-typed, multi-paradigm programming language developed by Microsoft as part of the **.NET** platform.
 
-Its syntax is object-oriented and was based on [C++](https://terminalroot.com/tags#cpp) but includes many influences from other programming languages, such as Object Pascal and, mainly, [Java](https://terminalroot.com/tags#java).
+Its syntax is object-oriented and was based on [C++](https://en.terminalroot.com.br/tags#cpp) but includes many influences from other programming languages, such as Object Pascal and, mainly, [Java](https://en.terminalroot.com.br/tags#java).
 
-In this article we will see how to install on [Ubuntu](https://terminalroot.com/tags#ubuntu) **22.04**, however, you can adapt the instructions for any other version or even another distribution.
+In this article we will see how to install on [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu) **22.04**, however, you can adapt the instructions for any other version or even another distribution.
 
 ---
 
@@ -144,7 +144,7 @@ Now just run the binary:
 ---
 
 # See too:
-## [How to Install PowerShell on Ubuntu and First Steps](https://terminalroot.com/how-to-install-powershell-on-ubuntu-and-getting-started/)
+## [How to Install PowerShell on Ubuntu and First Steps](https://en.terminalroot.com.br/how-to-install-powershell-on-ubuntu-and-getting-started/)
 
 ---
 

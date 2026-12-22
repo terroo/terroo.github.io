@@ -14,9 +14,9 @@ tags:
 
 ---
 
-**Mousiki** is a **music player based on [TUI (Terminal User Interface)](https://terminalroot.com/tags#tui)**, meaning that instead of opening a traditional graphical interface, the entire experience takes place directly within the terminal.
+**Mousiki** is a **music player based on [TUI (Terminal User Interface)](https://en.terminalroot.com.br/tags#tui)**, meaning that instead of opening a traditional graphical interface, the entire experience takes place directly within the terminal.
 
-It was developed in [C++](https://terminalroot.com/tags#cpp) and uses a relatively lean architecture. The project uses [CMake](https://terminalroot.com/tags#cmake) for compilation and C++17 as the language standard.
+It was developed in [C++](https://en.terminalroot.com.br/tags#cpp) and uses a relatively lean architecture. The project uses [CMake](https://en.terminalroot.com.br/tags#cmake) for compilation and C++17 as the language standard.
 
 
 Among the available features are:
@@ -47,17 +47,17 @@ Installation is mainly based on **compiling the source code**.
 
 The main requirements indicated by the project are:
 
-* [Git](https://terminalroot.com/tags#git);
-* [CMake](https://terminalroot.com/tags#cmake);
-* [Compiler compatible with C++17](https://terminalroot.com/tags#gcc);
-* [FFmpeg](https://terminalroot.com/tags#ffmpeg);
+* [Git](https://en.terminalroot.com.br/tags#git);
+* [CMake](https://en.terminalroot.com.br/tags#cmake);
+* [Compiler compatible with C++17](https://en.terminalroot.com.br/tags#gcc);
+* [FFmpeg](https://en.terminalroot.com.br/tags#ffmpeg);
 * yt-dlp;
-* [Python 3](https://terminalroot.com/python);
+* [Python 3](https://en.terminalroot.com.br/python);
 * Python package `syncedlyrics`.
 
 ---
 
-## [GNU/Linux](https://terminalroot.com/tags#gnulinux)
+## [GNU/Linux](https://en.terminalroot.com.br/tags#gnulinux)
 
 {% highlight bash %}
 sudo apt update

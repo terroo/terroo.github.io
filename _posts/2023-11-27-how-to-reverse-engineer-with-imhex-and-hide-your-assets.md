@@ -12,20 +12,20 @@ tags:
 
 ---
 
-[ImHex](https://imhex.werwolv.net/) is a hexadecimal editor, written in [C++](https://terminalroot.com/tags#cpp), for reverse engineers, programmers and *people who they value their retinas when they work at 3 am*. 😃
+[ImHex](https://imhex.werwolv.net/) is a hexadecimal editor, written in [C++](https://en.terminalroot.com.br/tags#cpp), for reverse engineers, programmers and *people who they value their retinas when they work at 3 am*. 😃
 
 There are a multitude of things that can be done with ImHex. In this video we will see how it can be useful, for example, to "*hide*" the assets (images, fonts, audios, ...) of your games by transforming them into Hex!
 
-As an example, we will show how to implement it in [Game Development](https://terminalroot.com/tags#gamedev) more precisely in [SFML](https://terminalroot.com/tags#sfml).
+As an example, we will show how to implement it in [Game Development](https://en.terminalroot.com.br/tags#gamedev) more precisely in [SFML](https://en.terminalroot.com.br/tags#sfml).
 
 ---
 
 # 💾 How to install ImHex
 You can use compressed binary packages available in [Releases in the ImHex GitHub repository](https://github.com/WerWolv/ImHex/releases).
 
-There are packages for: [Windows](https://terminalroot.com/tags#windows) with MSYS2, [macOS](https://terminalroot.com/tags#macos), Debian(suitable for Ubuntu, Mint and among others), Arch and Fedora.
+There are packages for: [Windows](https://en.terminalroot.com.br/tags#windows) with MSYS2, [macOS](https://en.terminalroot.com.br/tags#macos), Debian(suitable for Ubuntu, Mint and among others), Arch and Fedora.
 
-Once downloaded, you can use the package. Example on [Ubuntu](https://terminalroot.com/tags#ubuntu):
+Once downloaded, you can use the package. Example on [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu):
 {% highlight bash %}
 wget -q https://github.com/WerWolv/ImHex/releases/download/v1.31.0/imhex-1.31.0-Ubuntu-23.04-x86_64.deb
 sudo apt install ./imhex-1.31.0-Ubuntu-23.04-x86_64.deb
@@ -37,7 +37,7 @@ Or you can also compile ImHex from scratch, which is how I did it...
 
 # 🚀 How to Compile and Install
 First of all, make sure you have the dependencies:
-### On [Ubuntu](https://terminalroot.com/tags#ubuntu), Debian, Mint:
+### On [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu), Debian, Mint:
 {% highlight bash %}
 apt install -y build-essential gcc-12 g++-12 lld ${PKGCONF:-} cmake ccache \
      libglfw3-dev libglm-dev libmagic-dev libmbedtls-dev libfreetype-dev \
@@ -56,12 +56,12 @@ dnf install -y cmake dbus-devel file-devel freetype-devel libcurl-devel gcc-c++ 
      mesa-libGL-devel glfw-devel lld mbedtls-devel gtk3-devel
 {% endhighlight %}
 
-### In [Gentoo](https://terminalroot.com/gentoo):
+### In [Gentoo](https://en.terminalroot.com.br/gentoo):
 {% highlight bash %}
 emerge -n yara mbedtls ccache nlohmann-json glfw fmt gtk
 {% endhighlight %}
 
-### In [MSYS2](https://terminalroot.com/tags#windows)
+### In [MSYS2](https://en.terminalroot.com.br/tags#windows)
 {% highlight bash %}
 pacman -S --needed --noconfirm \
    mingw-w64-x86_64-gcc\
@@ -103,7 +103,7 @@ rm -rf ImHex/
 ---
 
 # Usage
-In this example we will see how to hide your assets with ImHex and as a *guinea pig* we will use [SFML](https://terminalroot.com/tags#sfml). So to do this, follow the steps:
+In this example we will see how to hide your assets with ImHex and as a *guinea pig* we will use [SFML](https://en.terminalroot.com.br/tags#sfml). So to do this, follow the steps:
 
 ### 01. Choose an image, a font, or any other asset you want to reverse engineer with ImHex.
 ### 02. Click: File > Open File and select the file you want
@@ -180,6 +180,6 @@ int main(){
 # 📌 Useful links
 + <https://imhex.werwolv.net/>
 + <https://github.com/WerWolv/ImHex>
-+ [static assets](https://terminalroot.com/downloads/imhex-assets.tar.7z)
++ [static assets](https://en.terminalroot.com.br/downloads/imhex-assets.tar.7z)
 
 

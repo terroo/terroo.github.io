@@ -16,7 +16,7 @@ tags:
 ---
 
 
-**TUIOS** is a **[terminal](https://terminalroot.com/tags#terminal) multiplexer and window manager** that allows you to create multiple terminals and organize them in side-by-side layouts (BSP tiling).
+**TUIOS** is a **[terminal](https://en.terminalroot.com.br/tags#terminal) multiplexer and window manager** that allows you to create multiple terminals and organize them in side-by-side layouts (BSP tiling).
 
 ---
 

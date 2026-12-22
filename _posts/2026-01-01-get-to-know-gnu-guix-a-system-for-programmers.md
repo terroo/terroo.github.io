@@ -11,7 +11,7 @@ tags:
 
 ---
 
-**GNU Guix** is a [distro](https://terminalroot.com/tags#distros), package manager, and operating system from the [GNU](https://terminalroot.com/tags#gnu) project that proposes a radically different approach from most [GNU/Linux](https://terminalroot.com/tags#gnulinux) distributions. It is based on **functional management** (Guix System), focusing on **reproducibility**, **isolation**, and **total system control** by the user.
+**GNU Guix** is a [distro](https://en.terminalroot.com.br/tags#distros), package manager, and operating system from the [GNU](https://en.terminalroot.com.br/tags#gnu) project that proposes a radically different approach from most [GNU/Linux](https://en.terminalroot.com.br/tags#gnulinux) distributions. It is based on **functional management** (Guix System), focusing on **reproducibility**, **isolation**, and **total system control** by the user.
 
 Similar to [NixOS](https://terminalroot.com.br/2021/12/nixos-um-sistema-operacional-para-programadores.html), it uses the [GNU Guile (Scheme)](https://www.gnu.org/software/guile/) language to define packages, services, and the entire system configuration.
 
@@ -61,7 +61,7 @@ The selection screen is this one:
 ![GNU Guix](/assets/img/gnu/gnu-guix/02.png)
 
 ### Choosing the Graphical Environment
-During installation, you can also define your [Desktop Environment](https://terminalroot.com.br/2021/09/os-7-melhores-frameworks-cpp-para-criar-interface-grafica.html) or [Window Manager](https://terminalroot.com.br/2022/05/instale-esse-gerenciador-de-janelas-escrito-em-cpp.html), or even install your own (e.g., KDE Plasma), which is not in the list later, but already on this screen there are options: [GNOME](https://terminalroot.com/tags/#gnome), [XFCE](https://terminalroot.com.br/2021/12/nixos-um-sistema-operacional-para-programadores.html), [MATE](https://terminalroot.com.br/2016/05/como-alterar-o-icone-do-painel.html), Icewm, [Openbox](https://terminalroot.com.br/2021/11/os-17-melhores-temas-para-seu-openbox.html), [AwesomeWM](https://awesomewm.org/), [i3](https://github.com/terroo/i3-radius), [Ratpoison](https://www.nongnu.org/ratpoison/), and [Emacs EXWM](https://github.com/emacs-exwm/exwm):
+During installation, you can also define your [Desktop Environment](https://terminalroot.com.br/2021/09/os-7-melhores-frameworks-cpp-para-criar-interface-grafica.html) or [Window Manager](https://terminalroot.com.br/2022/05/instale-esse-gerenciador-de-janelas-escrito-em-cpp.html), or even install your own (e.g., KDE Plasma), which is not in the list later, but already on this screen there are options: [GNOME](https://en.terminalroot.com.br/tags/#gnome), [XFCE](https://terminalroot.com.br/2021/12/nixos-um-sistema-operacional-para-programadores.html), [MATE](https://terminalroot.com.br/2016/05/como-alterar-o-icone-do-painel.html), Icewm, [Openbox](https://terminalroot.com.br/2021/11/os-17-melhores-temas-para-seu-openbox.html), [AwesomeWM](https://awesomewm.org/), [i3](https://github.com/terroo/i3-radius), [Ratpoison](https://www.nongnu.org/ratpoison/), and [Emacs EXWM](https://github.com/emacs-exwm/exwm):
 
 ![GNU Guix graphical](/assets/img/gnu/gnu-guix/03.png)
 
@@ -78,7 +78,7 @@ To install anything, just use the `guix` command without `sudo`. Example, instal
 guix install vim
 {% endhighlight %}
 
-Remember that GNU Guix offers independent profiles, so [Vim](https://terminalroot.com/tags#vim) will only be available for your user.
+Remember that GNU Guix offers independent profiles, so [Vim](https://en.terminalroot.com.br/tags#vim) will only be available for your user.
 
 If you want to install globally, add the `vim` package to the `packages` section of `operating-system` in the path: `/etc/config.scm`, example of inclusion on the `append` line:
 
@@ -100,7 +100,7 @@ Then just install with `sudo`:
 sudo guix install vim
 {% endhighlight %}
 
-The package list has everything: [GNU GCC](https://terminalroot.com/tags#gcc), [GNU Make](https://terminalroot.com/tags#make), [Clang/LLVM](https://terminalroot.com/tags#clang), [CMake](https://terminalroot.com/tags#cmake), ... For all packages, see:
+The package list has everything: [GNU GCC](https://en.terminalroot.com.br/tags#gcc), [GNU Make](https://en.terminalroot.com.br/tags#make), [Clang/LLVM](https://en.terminalroot.com.br/tags#clang), [CMake](https://en.terminalroot.com.br/tags#cmake), ... For all packages, see:
 
 ### <https://packages.guix.gnu.org/>
 

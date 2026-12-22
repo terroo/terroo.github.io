@@ -24,11 +24,11 @@ Algumas tarefas básicas muitas vezes servem para memorizarmos conceitos fundame
 
 Some basic tasks often serve to memorize fundamental concepts.
 
-So, in this article today we will see how to get the current directory in 10 different programming languages. Among them: [C++](https://terminalroot.com/tags#cpp), [C](https://terminalroot.com/tags#clanguage), [Lua](https://terminalroot.com/tags#lua), [Java](https://terminalroot.com/tags#java), [Bash](https://terminalroot.com/tags#bash), [JavaScript](https://terminalroot.com/tags#javascript), [Python](https://terminalroot.com/tags#python), [PHP](https://terminalroot.com/tags#php), [Golang](https://terminalroot.com/tags#go) e [Ruby](https://terminalroot.com/tags#ruby).
+So, in this article today we will see how to get the current directory in 10 different programming languages. Among them: [C++](https://en.terminalroot.com.br/tags#cpp), [C](https://en.terminalroot.com.br/tags#clanguage), [Lua](https://en.terminalroot.com.br/tags#lua), [Java](https://en.terminalroot.com.br/tags#java), [Bash](https://en.terminalroot.com.br/tags#bash), [JavaScript](https://en.terminalroot.com.br/tags#javascript), [Python](https://en.terminalroot.com.br/tags#python), [PHP](https://en.terminalroot.com.br/tags#php), [Golang](https://en.terminalroot.com.br/tags#go) e [Ruby](https://en.terminalroot.com.br/tags#ruby).
 
 All were used as simply as possible and in a modern way. It will also serve to review how to concatenate and basic syntax.
 
-In each code there will also be a comment according to the language to compile and/or interpret via the [command line](https://terminalroot.com/tags#commands).
+In each code there will also be a comment according to the language to compile and/or interpret via the [command line](https://en.terminalroot.com.br/tags#commands).
 
 ---
 
@@ -93,7 +93,7 @@ echo "The current directory is: ${PWD}"
 ---
 
 # JavaScript
-> [Node.js](https://terminalroot.com/tags#nodejs)
+> [Node.js](https://en.terminalroot.com.br/tags#nodejs)
 
 {% highlight js %}
 console.log("The current directory is: " + process.cwd() )

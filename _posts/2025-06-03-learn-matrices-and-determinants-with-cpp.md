@@ -52,7 +52,7 @@ Converted entirely into `a`<sub>ij</sub>:
 
 <img src="/assets/img/math/mathjax/01.jpg" alt="" style="border:none;text-align:left">
 
-In [C++](https://terminalroot.com/tags#cpp), we can use [std::vector](https://terminalroot.com/two-dimensional-vectors-in-cpp/) or [std::array](https://terminalroot.com/how-to-use-stdarray-in-cpp/):
+In [C++](https://en.terminalroot.com.br/tags#cpp), we can use [std::vector](https://en.terminalroot.com.br/two-dimensional-vectors-in-cpp/) or [std::array](https://en.terminalroot.com.br/how-to-use-stdarray-in-cpp/):
 + Use `std::vector<std::vector<int>>` for **dynamic and flexible** size.
 + Use `std::array<std::array<int, 3>, 2>` for **fixed size known at compile time**.
 **Never use `std::list` for matrices.** It has inefficient random access.

@@ -15,11 +15,11 @@ tags:
 
 ---  
 
-I often create various [CLI](https://terminalroot.com/tags#cli) and [TUI](https://terminalroot.com/tags#tui) applications that heavily use ANSI color resources for the [terminal](https://terminalroot.com/tags#terminal). Usually, I need to pick the color in [GIMP](https://terminalroot.com/tags#gimp) or [rgb-tui](https://terminalroot.com/select-colors-in-terminal-with-rgb-tui/) and then assemble and test it to see how it will look.  
+I often create various [CLI](https://en.terminalroot.com.br/tags#cli) and [TUI](https://en.terminalroot.com.br/tags#tui) applications that heavily use ANSI color resources for the [terminal](https://en.terminalroot.com.br/tags#terminal). Usually, I need to pick the color in [GIMP](https://en.terminalroot.com.br/tags#gimp) or [rgb-tui](https://en.terminalroot.com.br/select-colors-in-terminal-with-rgb-tui/) and then assemble and test it to see how it will look.  
 
 To automate this step in development, I created `hexter`, which allows me to quickly and easily get the syntax of a hexadecimal color for the terminal (ANSI RGB).  
 
-I decided to build a command-line utility and also an [API](https://terminalroot.com/tags#api) to integrate into my projects. And I chose to make it available for anyone interested.  
+I decided to build a command-line utility and also an [API](https://en.terminalroot.com.br/tags#api) to integrate into my projects. And I chose to make it available for anyone interested.  
 
 
 <!-- SQUARE - GAMES ROOT -->
@@ -35,9 +35,9 @@ data-ad-slot="5351066970"></ins>
 ---  
 
 ## 📥 Installation  
-`hexter` was built with [C++](https://terminalroot.com/tags#cpp), so to compile and install it, you need the following installed on your system:  
-+ A C++ compiler: [GCC](https://terminalroot.com/tags#gcc) or [Clang](https://terminalroot.com/tags#clang)  
-+ And also [CMake](https://terminalroot.com/tags#cmake)  
+`hexter` was built with [C++](https://en.terminalroot.com.br/tags#cpp), so to compile and install it, you need the following installed on your system:  
++ A C++ compiler: [GCC](https://en.terminalroot.com.br/tags#gcc) or [Clang](https://en.terminalroot.com.br/tags#clang)  
++ And also [CMake](https://en.terminalroot.com.br/tags#cmake)  
 
 Then, just clone, build, and install:  
 {% highlight bash %}
@@ -59,7 +59,7 @@ hexter '#a6e22e'
 hexter fd6389  
 {% endhighlight %}
 
-If you have a file with your [color theme](https://terminalroot.com/top-8-best-color-themes-for-your-vim-neovim/), you can loop through it and get all the colors at once, for example:  
+If you have a file with your [color theme](https://en.terminalroot.com.br/top-8-best-color-themes-for-your-vim-neovim/), you can loop through it and get all the colors at once, for example:  
 
 {% highlight bash %}
 cat theme.txt  
@@ -90,7 +90,7 @@ Output:
 ---  
 
 ## 🔠 Use the API  
-You can also easily use the [API](https://terminalroot.com/tags#api) to get the hexadecimal color—just include the header and use `hexter::color`. There's also `hexter::off` to *turn off* a color, for example:  
+You can also easily use the [API](https://en.terminalroot.com.br/tags#api) to get the hexadecimal color—just include the header and use `hexter::color`. There's also `hexter::off` to *turn off* a color, for example:  
 
 {% highlight cpp %}
 #include <print>  

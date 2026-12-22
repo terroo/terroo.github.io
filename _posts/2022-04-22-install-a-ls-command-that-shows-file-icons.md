@@ -14,14 +14,14 @@ tags:
 
 ---
 
-There are several alternatives to the `ls` command, some of them you can find [in this article](https://terminalroot.com/list-of-30-modern-alternatives-to-unix-commands/) .
+There are several alternatives to the `ls` command, some of them you can find [in this article](https://en.terminalroot.com.br/list-of-30-modern-alternatives-to-unix-commands/) .
 
-And today we are going to get to know a new alternative that is written in [Golang](https://terminalroot.com/tags#go) and its differential in relation to [GNU Coreutils ls](https://www.gnu.org/software/coreutils/manual/html_node/ls-invocation.html#ls-invocation) is that in addition to listing the files, it also displays the icons according to the *mime-type* .
+And today we are going to get to know a new alternative that is written in [Golang](https://en.terminalroot.com.br/tags#go) and its differential in relation to [GNU Coreutils ls](https://www.gnu.org/software/coreutils/manual/html_node/ls-invocation.html#ls-invocation) is that in addition to listing the files, it also displays the icons according to the *mime-type* .
 
 # Installation
-It is possible to install it on different architectures and operating systems([Windows](https://terminalroot.com/tags#windows), [macOS](https://terminalroot.com/tags#macos), [BSD](https://terminalroot.com/tags#bsd)), to see the one corresponding to yours, go to [releases page](https://github.com/Yash-Handa/logo-ls/releases).
+It is possible to install it on different architectures and operating systems([Windows](https://en.terminalroot.com.br/tags#windows), [macOS](https://en.terminalroot.com.br/tags#macos), [BSD](https://en.terminalroot.com.br/tags#bsd)), to see the one corresponding to yours, go to [releases page](https://github.com/Yash-Handa/logo-ls/releases).
 
-In case for [GNU/Linux](https://terminalroot.com/tags#gnu) 64-bit, use the commands below:
+In case for [GNU/Linux](https://en.terminalroot.com.br/tags#gnu) 64-bit, use the commands below:
 
 {% highlight sh %}
 wget -q https://github.com/Yash-Handa/logo-ls/releases/download/v1.3.7/logo-ls_Linux_x86_64.tar.gz
@@ -58,7 +58,7 @@ Possible output:
 
 ![Logo ls](/assets/img/go/logo-ls-test.png)
 
-If you want it to be your default `ls`, just create an `alias` for it, example in [BASH](https://terminalroot.com/tags#bash):
+If you want it to be your default `ls`, just create an `alias` for it, example in [BASH](https://en.terminalroot.com.br/tags#bash):
 {% highlight sh %}
 echo 'alias ls="logo-ls"' >> ~/.bashrc
 execute $SHELL

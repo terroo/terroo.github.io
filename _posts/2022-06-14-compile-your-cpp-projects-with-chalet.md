@@ -13,16 +13,16 @@ tags:
 
 ---
 
-**Chalet** is a command line application that reads a JSON project file(*chalet.json*) and compiles your projects [C](https://terminalroot.com/tags#clanguage)/[ C++](https://terminalroot.com/tags#cpp).
+**Chalet** is a command line application that reads a JSON project file(*chalet.json*) and compiles your projects [C](https://en.terminalroot.com.br/tags#clanguage)/[ C++](https://en.terminalroot.com.br/tags#cpp).
 
-Behind the scenes, Chalet generates a build file [Ninja](https://terminalroot.com/tags#ninja) or [Make](https://terminalroot.com/tags#make) and runs some caching.
+Behind the scenes, Chalet generates a build file [Ninja](https://en.terminalroot.com.br/tags#ninja) or [Make](https://en.terminalroot.com.br/tags#make) and runs some caching.
 
 The Chalet project files focus on an intuitive language designed to be easy to understand while still providing a lot of control. Since projects are JSON, they can be easily integrated into IDEs.
 
 ---
 
 # Installation
-To install on a [GNU](https://terminalroot.com/tags#gnu)/[Linux](https://terminalroot.com/tags#linux) 64-bit system just download the [latest version](https://github.com/chalet-org/chalet/releases), unzip and move the binary to a `$PATH`, example:
+To install on a [GNU](https://en.terminalroot.com.br/tags#gnu)/[Linux](https://en.terminalroot.com.br/tags#linux) 64-bit system just download the [latest version](https://github.com/chalet-org/chalet/releases), unzip and move the binary to a `$PATH`, example:
 
 ```bash
 wget https://github.com/chalet-org/chalet/releases/download/v0.4.2/chalet-x86_64-linux-gnu.zip

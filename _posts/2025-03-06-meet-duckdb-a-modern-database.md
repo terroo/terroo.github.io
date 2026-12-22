@@ -16,15 +16,15 @@ tags:
 
 **DuckDB** is an open source column-oriented relational database management system (RDBMS), first released in 2019.
 
-It is designed to <u>provide high performance in complex queries on large databases in embedded configuration</u>, such as combining tables with hundreds of columns and billions of rows. Unlike other embedded databases (e.g. [SQLite](https://terminalroot.com/tags#sql)).
+It is designed to <u>provide high performance in complex queries on large databases in embedded configuration</u>, such as combining tables with hundreds of columns and billions of rows. Unlike other embedded databases (e.g. [SQLite](https://en.terminalroot.com.br/tags#sql)).
 
 > DuckDB does not compete with traditional DBMS such as **MSSQL**, **PostgreSQL**, etc.
 
-DuckDB uses a *vectorized query* processing engine. DuckDB is unique among database management systems because it has no external dependencies and can be built with just a [C++11](https://terminalroot.com/tags#cpp) compiler.
+DuckDB uses a *vectorized query* processing engine. DuckDB is unique among database management systems because it has no external dependencies and can be built with just a [C++11](https://en.terminalroot.com.br/tags#cpp) compiler.
 
-DuckDB also deviates from the traditional *Client-Server* model by running inside a host process (it has bindings, for example, to a [Python](https://terminalroot.com/tags#python) interpreter with the ability to put data directly into [NumPy](https://terminalroot.com/numcpp-numpy-for-cpp/) arrays).
+DuckDB also deviates from the traditional *Client-Server* model by running inside a host process (it has bindings, for example, to a [Python](https://en.terminalroot.com.br/tags#python) interpreter with the ability to put data directly into [NumPy](https://en.terminalroot.com.br/numcpp-numpy-for-cpp/) arrays).
 
-There are numerous situations in which using DuckDB can be advantageous. Below we will see how to install DuckDB, which can be installed on any [operating system](https://terminalroot.com/tags#operatingsystem), we will see how to install it on [Ubuntu](https://terminalroot.com/tags#ubuntu) and on [Windows](https://terminalroot.com/tags#windows), in addition to usability tips and comparisons with the [commands](https://terminalroot.com/tags#commands) from [GNU](https://terminalroot.com/tags#gnu)/[UNIX](https://terminalroot.com/tags#unix).
+There are numerous situations in which using DuckDB can be advantageous. Below we will see how to install DuckDB, which can be installed on any [operating system](https://en.terminalroot.com.br/tags#operatingsystem), we will see how to install it on [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu) and on [Windows](https://en.terminalroot.com.br/tags#windows), in addition to usability tips and comparisons with the [commands](https://en.terminalroot.com.br/tags#commands) from [GNU](https://en.terminalroot.com.br/tags#gnu)/[UNIX](https://en.terminalroot.com.br/tags#unix).
 
 
 <!-- SQUARE - GAMES ROOT -->
@@ -43,7 +43,7 @@ data-ad-slot="5351066970"></ins>
 
 As mentioned, DuckDB can be used on any operating system. The procedure is to download and move it to the system folder responsible for storing the programs, however, it is also possible to install it via [pip](https://pypi.org/project/pip/).
 
-### Example on [Ubuntu](https://terminalroot.com/tags#ubuntu):
+### Example on [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu):
 #### 01. **Update the system:**
 First, it is good practice to update the system before installing new packages. 
 {% highlight bash %}
@@ -108,7 +108,7 @@ data-ad-slot="8549252987"></ins>
 ---
 
 ## How to use DuckDB
-Here are some examples of queries in DuckDB and their approximate equivalents in [GNU](https://terminalroot.com/tags#gnu)/[UNIX](https://terminalroot.com/tags#unix) commands:
+Here are some examples of queries in DuckDB and their approximate equivalents in [GNU](https://en.terminalroot.com.br/tags#gnu)/[UNIX](https://en.terminalroot.com.br/tags#unix) commands:
 
 #### 01. **Select all rows from a table:**
 - **DuckDB:**
@@ -163,7 +163,7 @@ sort -t, -k1 arquivo.csv
 
 ---
 
-## Using DuckDB via [REPL](https://terminalroot.com/create-repl-commands-easily/)
+## Using DuckDB via [REPL](https://en.terminalroot.com.br/create-repl-commands-easily/)
 To use DuckDB directly via the command line, simply invoke the `duckdb` command. Below is an example of creating a database, table, update, select, and more:
 {% highlight sql %}
 v1.2.1 8e52ec4395

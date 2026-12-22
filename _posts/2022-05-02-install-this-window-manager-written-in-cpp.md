@@ -17,18 +17,18 @@ tags:
 
 **WMDerland** is a Tiling Window Manager for the X11 server and uses space partitioning trees.
 
-It was written in [C++](https://terminalroot.com/tags#cpp), has *gaps*(spaces) between windows and can be easily configured by a file with `INI` syntax.
+It was written in [C++](https://en.terminalroot.com.br/tags#cpp), has *gaps*(spaces) between windows and can be easily configured by a file with `INI` syntax.
 
 ---
 
 # Installation
 Before installing you from the following dependencies:
 
-+ [Git](https://terminalroot.com/tags#git)
-+ [LibX11](https://terminalroot.com/5-quick-tips-for-cpp#02-get-your-screen-resolution)
-+ [G++](https://terminalroot.com/tags#g++)/[GCC](https://terminalroot.com/tags#gcc)
-+ [Make](https://terminalroot.com/tags#make)
-+ [CMake](https://terminalroot.com/tags#cmake)
++ [Git](https://en.terminalroot.com.br/tags#git)
++ [LibX11](https://en.terminalroot.com.br/5-quick-tips-for-cpp#02-get-your-screen-resolution)
++ [G++](https://en.terminalroot.com.br/tags#g++)/[GCC](https://en.terminalroot.com.br/tags#gcc)
++ [Make](https://en.terminalroot.com.br/tags#make)
++ [CMake](https://en.terminalroot.com.br/tags#cmake)
 
 Example of installing dependencies on systems using the APT package manager:
 
@@ -72,7 +72,7 @@ mkdir -p ~/.config/wmderland
 cp /etc/xdg/wmderland/config ~/.config/wmderland/.
 {% endhighlight %}
 
-Not [configuration file](https://github.com/aesophor/wmderland/blob/master/example/config) or [terminal emulator](https://terminalroot.com/the-10-best-terminal-emulators-for-your-linux/) default is [rxvt-unicode](http://software.schmorp.de/pkg/rxvt-unicode.html), if you didn't have it installed change the **line 178** of the configuration file and substitute `urxvt` for your terminal, for example if you use `gnome-terminal`:
+Not [configuration file](https://github.com/aesophor/wmderland/blob/master/example/config) or [terminal emulator](https://en.terminalroot.com.br/the-10-best-terminal-emulators-for-your-linux/) default is [rxvt-unicode](http://software.schmorp.de/pkg/rxvt-unicode.html), if you didn't have it installed change the **line 178** of the configuration file and substitute `urxvt` for your terminal, for example if you use `gnome-terminal`:
 
 {% highlight sh %}
 sed -i 's/exec urxvt/exec gnome-terminal/g' ~/.config/wmderland/config

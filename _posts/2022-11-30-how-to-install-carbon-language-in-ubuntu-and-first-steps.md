@@ -16,15 +16,15 @@ tags:
 
 Carbon, or Carbon-Lang, is an experimental, general-purpose programming language. 
 
-The project is [open-source](https://terminalroot.com/tags#opensource) and was started by [Google](https://terminalroot.com/compile-your-cpp-programs-with-google-bazel/), following in the footsteps of previous Google-made programming languages (Go and Dart). Google engineer **Chandler Carruth** first introduced Carbon at the CppNorth conference in Toronto in July 2022. He stated that Carbon was created to be a [C++](https://terminalroot.com/tags#cpp) successor. 
+The project is [open-source](https://en.terminalroot.com.br/tags#opensource) and was started by [Google](https://en.terminalroot.com.br/compile-your-cpp-programs-with-google-bazel/), following in the footsteps of previous Google-made programming languages (Go and Dart). Google engineer **Chandler Carruth** first introduced Carbon at the CppNorth conference in Toronto in July 2022. He stated that Carbon was created to be a [C++](https://en.terminalroot.com.br/tags#cpp) successor. 
 
 The language is expected for a 1.0 release to occur in 2024 or 2025. The language intends to fix several perceived shortcomings of C++ but otherwise provides a similar feature set. 
 
-The main goals of the language are readability and "bi-directional interoperability", as opposed to using a new language like [Rust](https://terminalroot.com/tags#rust) (which, while being based on [C++](https://terminalroot.com/tags#cppdaily), is not two-way compatible with C++ programs). Changes to the language will be decided by the Carbon leads.
+The main goals of the language are readability and "bi-directional interoperability", as opposed to using a new language like [Rust](https://en.terminalroot.com.br/tags#rust) (which, while being based on [C++](https://en.terminalroot.com.br/tags#cppdaily), is not two-way compatible with C++ programs). Changes to the language will be decided by the Carbon leads.
 
-Carbon's documents, design, implementation, and related tools are hosted on GitHub under the Apache-2.0 license with [LLVM](https://terminalroot.com/tags#llvm) Exception.
+Carbon's documents, design, implementation, and related tools are hosted on GitHub under the Apache-2.0 license with [LLVM](https://en.terminalroot.com.br/tags#llvm) Exception.
 
-In this article we will see how to install [Carbon](https://github.com/carbon-language/carbon-lang) in [Ubuntu](https://terminalroot.com/tags#ubuntu) and the first steps.
+In this article we will see how to install [Carbon](https://github.com/carbon-language/carbon-lang) in [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu) and the first steps.
 
 ---
 
@@ -56,7 +56,7 @@ eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 brew install gcc python@3.9 bazelisk llvm
 {% endhighlight %}
 
-### 06. Update [PIP](https://terminalroot.com/tags#python) and add `llvm` to the `$PATH` variable:
+### 06. Update [PIP](https://en.terminalroot.com.br/tags#python) and add `llvm` to the `$PATH` variable:
 {% highlight bash %}
 pip3.9 install -U pip
 export PATH="$(brew --prefix llvm)/bin:${PATH}"

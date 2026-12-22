@@ -14,11 +14,11 @@ tags:
 
 ---
 
-In the previous post: [Easily Create Stylish Letters for Terminal](https://terminalroot.com/easily-create-stylish-letters-for-terminal/), we showed how to generate names with fonts rendered in the terminal.
+In the previous post: [Easily Create Stylish Letters for Terminal](https://en.terminalroot.com.br/easily-create-stylish-letters-for-terminal/), we showed how to generate names with fonts rendered in the terminal.
 
 In this article we will show you how you can combine the previous information and create animations in the terminal.
 
-This might be interesting for you to add to some [command line](https://terminalroot.com/tags#comando) or [TUI](https://terminalroot.com/tags#tui) application that you intend or are developing, to be the introduction or help and even as a boot menu.
+This might be interesting for you to add to some [command line](https://en.terminalroot.com.br/tags#comando) or [TUI](https://en.terminalroot.com.br/tags#tui) application that you intend or are developing, to be the introduction or help and even as a boot menu.
 
 See the effects in one of the videos below and right after the video there is a tutorial explaining step by step how you can reproduce it on your machine!
 
@@ -28,7 +28,7 @@ See the effects in one of the videos below and right after the video there is a 
 
 ---
 
-These effects are an application written in [Python](https://terminalroot.com/tags#python) called: **TerminalTextEffects**, or just: **TTE**!
+These effects are an application written in [Python](https://en.terminalroot.com.br/tags#python) called: **TerminalTextEffects**, or just: **TTE**!
 
 TerminalTextEffects (TTE) is a terminal visual effects engine. TTE can be installed as a system application to produce effects in your terminal or as a Python library to activate effects in your Python scripts/applications.
 

@@ -16,11 +16,11 @@ tags:
 
 ---
 
-Everyone in the [UNIX/GNU world](https://terminalroot.com/tags#gnu) constantly uses the [cd command](https://terminalroot.com/50-gnu-commands-x-50-powershell-commands/) to navigate into folders through the terminal.
+Everyone in the [UNIX/GNU world](https://en.terminalroot.com.br/tags#gnu) constantly uses the [cd command](https://en.terminalroot.com.br/50-gnu-commands-x-50-powershell-commands/) to navigate into folders through the terminal.
 
-The `cd` command, also known as `chdir`, is a command implemented in command-line interfaces of various operating systems ([Unix](https://terminalroot.com/tags#unix) or any [Unix-like](https://terminalroot.com/tags#bsd) system, DOS, [Windows](https://terminalroot.com/tags#windows), OS/2 and AmigaOS). 
+The `cd` command, also known as `chdir`, is a command implemented in command-line interfaces of various operating systems ([Unix](https://en.terminalroot.com.br/tags#unix) or any [Unix-like](https://en.terminalroot.com.br/tags#bsd) system, DOS, [Windows](https://en.terminalroot.com.br/tags#windows), OS/2 and AmigaOS). 
 
-On [GNU](https://terminalroot.com/tags#gnu) systems (used by most Linux distros) it is a *shell builtin*, meaning it's a bit more complicated to create a [patch](https://terminalroot.com/how-to-create-apply-and-use-the-patch-command/).
+On [GNU](https://en.terminalroot.com.br/tags#gnu) systems (used by most Linux distros) it is a *shell builtin*, meaning it's a bit more complicated to create a [patch](https://en.terminalroot.com.br/how-to-create-apply-and-use-the-patch-command/).
 
 The `cd` command is very useful, however, one of the most *annoying* things is when you navigate into many folders and want to go back an exact number of steps, requiring commands like:
 
@@ -37,7 +37,7 @@ cd ..
 
 In both cases above, you need to go back *6 times*.
 
-But we can create a [Bash function](https://terminalroot.com/tags#bash) that reduces the amount of typing, making it faster and *like a boss* to go back to the 6th folder without much difficulty, like this: `cd -6`. Just add this function below to the end of your `~/.bashrc`:
+But we can create a [Bash function](https://en.terminalroot.com.br/tags#bash) that reduces the amount of typing, making it faster and *like a boss* to go back to the 6th folder without much difficulty, like this: `cd -6`. Just add this function below to the end of your `~/.bashrc`:
 
 {% highlight bash %}
 cd() {

@@ -35,7 +35,7 @@ data-ad-slot="5351066970"></ins>
 ---
 
 ## Compilation and Example
-Before compiling QuarkPhysics, you must have [SFML](https://terminalroot.com/tags#sfml) and [CMake](https://terminalroot.com/tags#cmake) installed on your system. After installing these dependencies, follow the steps below:
+Before compiling QuarkPhysics, you must have [SFML](https://en.terminalroot.com.br/tags#sfml) and [CMake](https://en.terminalroot.com.br/tags#cmake) installed on your system. After installing these dependencies, follow the steps below:
 
 Clone the repository:
 {% highlight bash %}
@@ -61,13 +61,13 @@ The output will be similar to the image below:
 
 ![QuarkPhysics run.png](/assets/img/gamedev/QuarkPhysics-tr-run.png)
 
-If you are unable to compile, try installing [nlohmann's json](https://terminalroot.com/json-cpp-for-creating-and-parsing-json-with-cpp/).
+If you are unable to compile, try installing [nlohmann's json](https://en.terminalroot.com.br/json-cpp-for-creating-and-parsing-json-with-cpp/).
 
 ---
 
 To integrate QuarkPhysics into your project, copy the "QuarkPhysics" folder to your project directory and use it as needed.
 
-In the case of [Godot](https://terminalroot.com/tags#godot) [see this integration](https://github.com/erayzesen/godot-quarkphysics).
+In the case of [Godot](https://en.terminalroot.com.br/tags#godot) [see this integration](https://github.com/erayzesen/godot-quarkphysics).
 
 For more information, access the [official repository](https://github.com/erayzesen/QuarkPhysics).
 

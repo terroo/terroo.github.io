@@ -14,12 +14,12 @@ tags:
 
 ---
 
-**sc-im** is a spreadsheet program made with [ncurses](https://terminalroot.com/tags#ncurses) for [terminal](https://terminalroot.com/tags#terminal) .
+**sc-im** is a spreadsheet program made with [ncurses](https://en.terminalroot.com.br/tags#ncurses) for [terminal](https://en.terminalroot.com.br/tags#terminal) .
 
-**sc-im** is based on [sc](https://en.wikipedia.org/wiki/Sc_(spreadsheet_calculator)) a similar application developed by **James Gosling**, the creator of [Java](https://terminalroot.com/tags#java).
+**sc-im** is based on [sc](https://en.wikipedia.org/wiki/Sc_(spreadsheet_calculator)) a similar application developed by **James Gosling**, the creator of [Java](https://en.terminalroot.com.br/tags#java).
 
 Some of the features of sc-im are:
-+ [Vim](https://terminalroot.com/tags#vim) style moves  to move between cells;
++ [Vim](https://en.terminalroot.com.br/tags#vim) style moves  to move between cells;
 + Undo and redo;
 + The number of lines can be expanded to 1,048,576 if desired;
 + CSV / delimited TAB / XLSX file import and export;
@@ -44,12 +44,12 @@ data-ad-slot="5351066970"></ins>
 
 # Installation
 To install first you will need the dependencies:
-+ [ncurses](https://terminalroot.com/tags#ncurses)
++ [ncurses](https://en.terminalroot.com.br/tags#ncurses)
 + [bison](https://www.gnu.org/software/bison/)
-+ [gcc](https://terminalroot.com/tags#gcc)
-+ [make](https://terminalroot.com/tags#make)
++ [gcc](https://en.terminalroot.com.br/tags#gcc)
++ [make](https://en.terminalroot.com.br/tags#make)
 + [pkg-config](https://www.freedesktop.org/wiki/Software/pkg-config/)
-+ [git](https://terminalroot.com/tags#git)
++ [git](https://en.terminalroot.com.br/tags#git)
 
 Once installed, just clone, compile and install:
 

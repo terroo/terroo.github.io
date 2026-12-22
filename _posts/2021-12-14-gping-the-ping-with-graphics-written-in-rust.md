@@ -67,7 +67,7 @@ sudo emerges net-misc/gping::dm9pZCAq
 ---
 
 # Use
-You can use with a single IP `gping [ip number]` or test performance on many IPs simultaneously. Example, now Terminal Root also owns the domain <https://terminalroot.com> , testing connectivity with address **.br** and **.com** and comparing both with <https:// google.com> would be the command:
+You can use with a single IP `gping [ip number]` or test performance on many IPs simultaneously. Example, now Terminal Root also owns the domain <https://en.terminalroot.com.br> , testing connectivity with address **.br** and **.com** and comparing both with <https:// google.com> would be the command:
 
 {% highlight sh %}
 gping terminalroot.com terminalroot.com.br google.com

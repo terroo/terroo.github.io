@@ -14,7 +14,7 @@ tags:
 
 ---
 
-**Quickshell** is a modern toolkit built with [C++](https://terminalroot.com/tags#cpp) for creating desktop interface components — bars, widgets, lock screens, launchers, and even complete environments — using [QtQuick + QML](https://terminalroot.com/tags#qt).
+**Quickshell** is a modern toolkit built with [C++](https://en.terminalroot.com.br/tags#cpp) for creating desktop interface components — bars, widgets, lock screens, launchers, and even complete environments — using [QtQuick + QML](https://en.terminalroot.com.br/tags#qt).
 
 + It is not a "bar program".
 + It is also not a complete, ready-made desktop.

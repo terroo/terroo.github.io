@@ -14,7 +14,7 @@ tags:
 
 ---
 
-**GnuCOBOL** (formerly known as *OpenCOBOL* and briefly as **[GNU](https://terminalroot.com/tags#gnu) Cobol**) is a free implementation of the COBOL programming language that is part of the GNU project. [GnuCOBOL](https://en.wikipedia.org/wiki/GnuCOBOL) translates COBOL code into [C](https://terminalroot.com/tags#linguagemc) and then compiles it using the native C compiler.
+**GnuCOBOL** (formerly known as *OpenCOBOL* and briefly as **[GNU](https://en.terminalroot.com.br/tags#gnu) Cobol**) is a free implementation of the COBOL programming language that is part of the GNU project. [GnuCOBOL](https://en.wikipedia.org/wiki/GnuCOBOL) translates COBOL code into [C](https://en.terminalroot.com.br/tags#linguagemc) and then compiles it using the native C compiler.
 
 ---
 
@@ -78,7 +78,7 @@ After the installation, you can test GnuCOBOL by creating a simple COBOL program
            STOP RUN.
 {% endhighlight %}
 
-To compile and run on [Ubuntu](https://terminalroot.com/tags#ubuntu) or [Windows](https://terminalroot.com/tags#windows), use the following commands:
+To compile and run on [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu) or [Windows](https://en.terminalroot.com.br/tags#windows), use the following commands:
 {% highlight bash %}
 cobc -x hello.cbl
 ./hello
@@ -92,7 +92,7 @@ hello.exe
 
 This should display "Hello, World!" in the terminal.
 
-For [macOS](https://terminalroot.com/tags#macos) and [BSD](https://terminalroot.com/tags#bsd) you can either use the system's package manager or download it, just like on Windows, directly from SourceForge:
+For [macOS](https://en.terminalroot.com.br/tags#macos) and [BSD](https://en.terminalroot.com.br/tags#bsd) you can either use the system's package manager or download it, just like on Windows, directly from SourceForge:
 > <https://sourceforge.net/projects/gnucobol/files/gnucobol/3.2/>
 
 ---

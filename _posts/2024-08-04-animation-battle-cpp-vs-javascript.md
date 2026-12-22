@@ -16,7 +16,7 @@ tags:
 
 ---
 
-In this video we created an animation that can serve as a prototype for a game introduction. The most interesting thing is that we tried to show equivalent code between [C++](https://terminalroot.com/tags#cpp) and [JavaScript](https://terminalroot.com/tags#javascript).
+In this video we created an animation that can serve as a prototype for a game introduction. The most interesting thing is that we tried to show equivalent code between [C++](https://en.terminalroot.com.br/tags#cpp) and [JavaScript](https://en.terminalroot.com.br/tags#javascript).
 
 The video has no speech, just background music, sound effects and step-by-step code in both programming languages.
 
@@ -189,7 +189,7 @@ int main(){
 
 </details>
 
-<a href="https://terminalroot.com/downloads/font.ttf.zip" class="btn btn-danger btn-lg" download>Click here to download the source used</a>
+<a href="https://en.terminalroot.com.br/downloads/font.ttf.zip" class="btn btn-danger btn-lg" download>Click here to download the source used</a>
 
 
 <!-- RECTANGLE 2 - OnParagragraph -->

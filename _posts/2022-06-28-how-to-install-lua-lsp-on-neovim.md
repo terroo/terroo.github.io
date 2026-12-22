@@ -17,21 +17,21 @@ Today we are going to start a series on how to install Language Server Protocol 
 
 This article assumes you already know:
 - What is an LSP, if you don't know see [here ](https://en.wikipedia.org/wiki/Language_Server_Protocol).
-- You already know how to configure your Neovim, if you don't know, see [here](https://terminalroot.com/all-about-neovim-with-lua-how-to-customize-from-zero/) .
-- You already have basic knowledge of Lua, if you don't, see [here](https://terminalroot.com/definitive-guide-to-lua-for-beginners/) .
+- You already know how to configure your Neovim, if you don't know, see [here](https://en.terminalroot.com.br/all-about-neovim-with-lua-how-to-customize-from-zero/) .
+- You already have basic knowledge of Lua, if you don't, see [here](https://en.terminalroot.com.br/definitive-guide-to-lua-for-beginners/) .
 
 In this first article of the series we will configure the LSP for Lua .
 
-Lua uses the LSP that is in the repository <https://github.com/sumneko/lua-language-server>, the same one used in [VS Code](https://terminalroot.com/tags#vscode) .
+Lua uses the LSP that is in the repository <https://github.com/sumneko/lua-language-server>, the same one used in [VS Code](https://en.terminalroot.com.br/tags#vscode) .
 
-For this article we are going to use [Ubuntu 22.04](https://terminalroot.com/tags#ubuntu) , if it is in a different version or different operating system or even in another distribution, just use `search ` from your package manager.
+For this article we are going to use [Ubuntu 22.04](https://en.terminalroot.com.br/tags#ubuntu) , if it is in a different version or different operating system or even in another distribution, just use `search ` from your package manager.
 
 ---
 
 # Dependencies
 First of all, make sure you have the following packages/software installed on your system:
-+ [Ninja Build](https://terminalroot.com/tags#ninja)
-+ [GCC](https://terminalroot.com/tags#gcc), [G++](https://terminalroot.com/tags#g++) and [Clang](https://terminalroot.com/tags#clang)
++ [Ninja Build](https://en.terminalroot.com.br/tags#ninja)
++ [GCC](https://en.terminalroot.com.br/tags#gcc), [G++](https://en.terminalroot.com.br/tags#g++) and [Clang](https://en.terminalroot.com.br/tags#clang)
 
 Example:
 
@@ -68,7 +68,7 @@ cd ../..
 {% endhighlight %}
 
 ### 3rd - Add the binary to your `$PATH`
-[Neovim](https://terminalroot.com/tags#neovim) already has several LSPs built in, what is missing is for it to find the path to the binary in its `$PATH`.
+[Neovim](https://en.terminalroot.com.br/tags#neovim) already has several LSPs built in, what is missing is for it to find the path to the binary in its `$PATH`.
 
 To do this, run the commands below:
 > If you used a path other than `~/.config/lsp` , change it accordingly.

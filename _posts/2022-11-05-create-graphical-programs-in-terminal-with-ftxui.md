@@ -15,16 +15,16 @@ tags:
 ---
 
 # Introduction
-**FTXUI** is a library for creating "graphical" applications for the terminal. It is available for [GNU](https://terminalroot.com/tags#gnu)/[Linux](https://terminalroot.com/tags#linux), [Windows](https://terminalroot.com/tags#windows) and [macOS](https://terminalroot.com/tags#macos), as well as being able to create apps for [WEB](https://terminalroot.com/tags#web) with WebAssembly.
+**FTXUI** is a library for creating "graphical" applications for the terminal. It is available for [GNU](https://en.terminalroot.com.br/tags#gnu)/[Linux](https://en.terminalroot.com.br/tags#linux), [Windows](https://en.terminalroot.com.br/tags#windows) and [macOS](https://en.terminalroot.com.br/tags#macos), as well as being able to create apps for [WEB](https://en.terminalroot.com.br/tags#web) with WebAssembly.
 
 We have some blog articles with publishing apps that were made with FTXUI:
-+ [View JSON interactively from the terminal](https://terminalroot.com/view-json-interactively-from-the-terminal/)
-+ [Select Colors in Terminal with RGB-TUI](https://terminalroot.com/select-colors-in-terminal-with-rgb-tui/)
++ [View JSON interactively from the terminal](https://en.terminalroot.com.br/view-json-interactively-from-the-terminal/)
++ [Select Colors in Terminal with RGB-TUI](https://en.terminalroot.com.br/select-colors-in-terminal-with-rgb-tui/)
 
 # How to install FTXUI
-First of all make sure you have the dependencies, which are: [g++](https://terminalroot.com/tags#gcc), [make](https://terminalroot.com/tags#make), [cmake](https://terminalroot.com/tags#cmake), [ncurses](https://terminalroot.com/tags#ncurses) and [git](https://terminalroot.com/tags#git) .
+First of all make sure you have the dependencies, which are: [g++](https://en.terminalroot.com.br/tags#gcc), [make](https://en.terminalroot.com.br/tags#make), [cmake](https://en.terminalroot.com.br/tags#cmake), [ncurses](https://en.terminalroot.com.br/tags#ncurses) and [git](https://en.terminalroot.com.br/tags#git) .
 
-For example installation in your distro we will use Ubuntu as a reference, example of installation of dependencies in [Ubuntu](https://terminalroot.com/tags#ubuntu):
+For example installation in your distro we will use Ubuntu as a reference, example of installation of dependencies in [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu):
 {% highlight bash %}
 sudo apt install g++ make cmake libncurses5-dev git
 {% endhighlight %}

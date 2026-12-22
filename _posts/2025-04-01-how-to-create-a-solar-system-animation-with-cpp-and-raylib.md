@@ -14,9 +14,9 @@ tags:
 
 ---
 
-In this video we made an animation with [C++](https://terminalroot.com/tags#cpp) and [Raylib](https://terminalroot.com/tags#raylib) similar to [this one](https://terminalroot.com/solar-system-made-with-html-css-and-pure-javascript/) that we showed a while ago.
+In this video we made an animation with [C++](https://en.terminalroot.com.br/tags#cpp) and [Raylib](https://en.terminalroot.com.br/tags#raylib) similar to [this one](https://en.terminalroot.com.br/solar-system-made-with-html-css-and-pure-javascript/) that we showed a while ago.
 
-At the end we made the [DEPLOY on the WEB](https://terminalroot.com/web/solarsystem).
+At the end we made the [DEPLOY on the WEB](https://en.terminalroot.com.br/web/solarsystem).
 
 ---
 

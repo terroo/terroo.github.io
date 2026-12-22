@@ -13,9 +13,9 @@ tags:
 
 ---
 
-We have already published once about an extension that removes several *gets* from any website that dirty your url: [Clean your URLs from Social Network Parameters and Others](https://terminalroot.com/clean-up-your-social-media-and-other-parameter-urls/).
+We have already published once about an extension that removes several *gets* from any website that dirty your url: [Clean your URLs from Social Network Parameters and Others](https://en.terminalroot.com.br/clean-up-your-social-media-and-other-parameter-urls/).
 
-But, today we're going to show you how to use a basic [JavaScript](https://terminalroot.com/tags#javascript) script to remove Facebook's `fbclid` from your website.
+But, today we're going to show you how to use a basic [JavaScript](https://en.terminalroot.com.br/tags#javascript) script to remove Facebook's `fbclid` from your website.
 
 Something like this:
 
@@ -47,7 +47,7 @@ Then just test and no more dirt!
 A quick and useful tip for many.
 
 ## See too:
-+ [Solar system made with HTML, CSS and pure Javascript](https://terminalroot.com/solar-system-made-with-html-css-and-pure-javascript/)
-+ [The 31 Best JavaScript Frameworks and Libraries](https://terminalroot.com/os-31-melhores-frameworks-e-bibliotecas-javascript/)
-+ [The 20 Best Engines for Game Development with JavaScript](https://terminalroot.com/the-20-best-engines-for-game-development-with-javascript/)
-+ [Create Window for HTML5 with Javascript](https://terminalroot.com/create-window-for-html5-with-javascript/)
++ [Solar system made with HTML, CSS and pure Javascript](https://en.terminalroot.com.br/solar-system-made-with-html-css-and-pure-javascript/)
++ [The 31 Best JavaScript Frameworks and Libraries](https://en.terminalroot.com.br/os-31-melhores-frameworks-e-bibliotecas-javascript/)
++ [The 20 Best Engines for Game Development with JavaScript](https://en.terminalroot.com.br/the-20-best-engines-for-game-development-with-javascript/)
++ [Create Window for HTML5 with Javascript](https://en.terminalroot.com.br/create-window-for-html5-with-javascript/)

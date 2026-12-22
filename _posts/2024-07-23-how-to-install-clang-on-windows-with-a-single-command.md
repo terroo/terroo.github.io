@@ -14,18 +14,18 @@ tags:
 <blockquote class="bg-danger text-white p-3 rounded">
 <h2>THIS ARTICLE IS DEPRECATED/OBSOLETE</h2>
     <p>Access this article below for the updated procedure:</p>
-    <h2><a href="https://terminalroot.com/how-to-install-the-new-version-of-clang-llvm-on-windows/">How to Install the New Version of Clang/LLVM on Windows</a></h2>
-    <h3><a href="https://terminalroot.com/how-to-install-the-new-version-of-clang-llvm-on-windows/">https://terminalroot.com/how-to-install-the-new-version-of-clang-llvm-on-windows/</a></h3>
+    <h2><a href="https://en.terminalroot.com.br/how-to-install-the-new-version-of-clang-llvm-on-windows/">How to Install the New Version of Clang/LLVM on Windows</a></h2>
+    <h3><a href="https://en.terminalroot.com.br/how-to-install-the-new-version-of-clang-llvm-on-windows/">https://en.terminalroot.com.br/how-to-install-the-new-version-of-clang-llvm-on-windows/</a></h3>
     <footer class="blockquote-footer text-white-50">Terminal Root</footer>
 </blockquote>
 
 ---
 
-We have already [shown](https://terminalroot.com/how-to-install-binary-clang-on-any-gnu-linux-distro/) that you can install [Clang](https://terminalroot.com/tags#clang) in [GNU/Linux](https://terminalroot.com/tags#gnulinux) distros without needing your package manager, as new versions often appears with features enabled that you wouldn't want.
+We have already [shown](https://en.terminalroot.com.br/how-to-install-binary-clang-on-any-gnu-linux-distro/) that you can install [Clang](https://en.terminalroot.com.br/tags#clang) in [GNU/Linux](https://en.terminalroot.com.br/tags#gnulinux) distros without needing your package manager, as new versions often appears with features enabled that you wouldn't want.
 
 I've seen people report, for example, that their LSP that uses `clangd` issues *warnings* for *not using headers*. Of course this can be disabled, but people like to have everything ready.
 
-In this article we will see that you can install **Clang/Clang++** on [Windows](https://terminalroot.com/tags#windows) with a single command.
+In this article we will see that you can install **Clang/Clang++** on [Windows](https://en.terminalroot.com.br/tags#windows) with a single command.
 
 In addition to having all the tools also available, such as:
 + clang REPL;
@@ -56,7 +56,7 @@ data-ad-slot="5351066970"></ins>
 ---
 
 ## The magic command
-The command below must be used in [PowerShell](https://terminalroot.com/tags#powershell).
+The command below must be used in [PowerShell](https://en.terminalroot.com.br/tags#powershell).
 
 ### 01. copy and paste into your properly opened PowerShell:
 
@@ -94,7 +94,7 @@ data-full-width-responsive="true"></ins>
 ---
 
 ### 03. Create environment variables
-After that, close PowerShell, or [Windows Terminal](https://apps.microsoft.com/detail/9n0dx20hk701?hl=en-US&gl=US), or even [VSCode](https://terminalroot.com/tags#vscode) which uses a built-in terminal.
+After that, close PowerShell, or [Windows Terminal](https://apps.microsoft.com/detail/9n0dx20hk701?hl=en-US&gl=US), or even [VSCode](https://en.terminalroot.com.br/tags#vscode) which uses a built-in terminal.
 
 + Now type: **Environment Variables**;
 + Select the first option, then click on the **Environment Variables** button in the window that opened;
@@ -105,15 +105,15 @@ After that, close PowerShell, or [Windows Terminal](https://apps.microsoft.com/d
 
 Now just open PowerShell again and note that the `clang --version` command will already have output indicating the version!
 
-Then just do a test and compile with `clang` for [C Language](https://terminalroot.com/tags#clanguage) or [Clang++](https://terminalroot.com/tags#cpp) for [C++ ](https://terminalroot.com/tags#cpp):
+Then just do a test and compile with `clang` for [C Language](https://en.terminalroot.com.br/tags#clanguage) or [Clang++](https://en.terminalroot.com.br/tags#cpp) for [C++ ](https://en.terminalroot.com.br/tags#cpp):
 
 ![Test clang++](/assets/img/windows/clang/run-clang.jpg)
 
 ---
 
 ## **OBSERVATION**
-Inside the `\bin` folder of the path you copied there will be an executable named `g++`, of course it is not [gcc/g++](https://terminalroot.com/tags#gcc), but rather the `clang++` renamed to `g++`, same with `gcc`.
+Inside the `\bin` folder of the path you copied there will be an executable named `g++`, of course it is not [gcc/g++](https://en.terminalroot.com.br/tags#gcc), but rather the `clang++` renamed to `g++`, same with `gcc`.
 
-If you have [MinGW](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/) installed on your system, it will still work, as Windows will give priority for this binary, I think it might be the order it was added to the system variables.
+If you have [MinGW](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/) installed on your system, it will still work, as Windows will give priority for this binary, I think it might be the order it was added to the system variables.
 
 But, just in case, it’s a good idea to test!

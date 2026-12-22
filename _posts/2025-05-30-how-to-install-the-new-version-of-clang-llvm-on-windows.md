@@ -15,7 +15,7 @@ tags:
 
 ---
 
-We already made [this post about installing Clang](https://terminalroot.com/how-to-install-clang-on-windows-with-a-single-command/), but it became obsolete. In this quick article, we’ll see how to do it easily.
+We already made [this post about installing Clang](https://en.terminalroot.com.br/how-to-install-clang-on-windows-with-a-single-command/), but it became obsolete. In this quick article, we’ll see how to do it easily.
 
 
 <!-- SQUARE - GAMES ROOT -->
@@ -36,7 +36,7 @@ data-ad-slot="5351066970"></ins>
 
 First, remove the directory and also the path from the environment variable.
 
-> Open [PowerShell](https://terminalroot.com/tags#powershell) as administrator.
+> Open [PowerShell](https://en.terminalroot.com.br/tags#powershell) as administrator.
 
 Remove the installation:
 
@@ -54,7 +54,7 @@ Remove the environment variable:
 
 ### Installing Clang/LLVM MinGW
 
-This version does not depend on [MSVC](https://terminalroot.com/tags#msvc).
+This version does not depend on [MSVC](https://en.terminalroot.com.br/tags#msvc).
 
 Just use [WinGet](https://winstall.app/apps/MartinStorsjo.LLVM-MinGW.UCRT):
 
@@ -157,7 +157,7 @@ Includes:
 
 ## See also:
 
-* [How to Install the New Version of GCC MinGW on Windows](https://terminalroot.com/how-to-install-the-new-version-of-gcc-mingw-on-windows/)
-* [How to Use Tmxlite for Game Maps (Windows and Linux)](https://terminalroot.com/how-to-use-tmxlite-for-game-maps-windows-and-linux/)
+* [How to Install the New Version of GCC MinGW on Windows](https://en.terminalroot.com.br/how-to-install-the-new-version-of-gcc-mingw-on-windows/)
+* [How to Use Tmxlite for Game Maps (Windows and Linux)](https://en.terminalroot.com.br/how-to-use-tmxlite-for-game-maps-windows-and-linux/)
 
 

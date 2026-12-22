@@ -14,9 +14,9 @@ tags:
 
 ---
 
-**CSFML** is an *interface* of [SFML](https://terminalroot.com/tags#sfml) for the [C Language](https://terminalroot.com/tags#clanguage), because [SFML](https://terminalroot.com/tags#sfml) only works natively in [C++](https://terminalroot.com/cpp).
+**CSFML** is an *interface* of [SFML](https://en.terminalroot.com.br/tags#sfml) for the [C Language](https://en.terminalroot.com.br/tags#clanguage), because [SFML](https://en.terminalroot.com.br/tags#sfml) only works natively in [C++](https://en.terminalroot.com.br/cpp).
 
-It is available for [Windows](https://terminalroot.com/tags#windows), [GNU/Linux](https://terminalroot.com/tags#gnu) and [macOS](https:/ /terminalroot.com/tags#macos).
+It is available for [Windows](https://en.terminalroot.com.br/tags#windows), [GNU/Linux](https://en.terminalroot.com.br/tags#gnu) and [macOS](https:/ /terminalroot.com/tags#macos).
 
 The good thing about having **CSFML** also installed on your system is that several other programming languages that have *bindings* for SFML, use CSFML as a *wrapper* instead of **SFML** itself.
 
@@ -105,7 +105,7 @@ export LD_LIBRARY_PATH="${LD_LIBRARY_PATH}:/usr/local/lib"
 > You can add this line to your `~/.bashrc` to automate this addition and not need to run this command every time you run CSFML binaries!
 
 
-The names of the functions and how to use them are very intuitive, because if you already know [SFML](https://terminalroot.com/tags#sfml) it is easy to deduce.
+The names of the functions and how to use them are very intuitive, because if you already know [SFML](https://en.terminalroot.com.br/tags#sfml) it is easy to deduce.
 
 For more information visit the links:
 + Repository: <https://github.com/SFML/CSFML>

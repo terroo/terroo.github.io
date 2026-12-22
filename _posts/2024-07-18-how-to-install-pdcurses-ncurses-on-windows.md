@@ -16,16 +16,16 @@ tags:
 
 ---
 
-**PDCurses** is a text-based user interface library that provides an API compatible with [ncurses](https://terminalroot.com/ncurses).
+**PDCurses** is a text-based user interface library that provides an API compatible with [ncurses](https://en.terminalroot.com.br/ncurses).
 
-With **PDCurses** it is possible to develop [TUI](https://terminalroot.com/tags#tui) applications regardless of the platform. It is designed to be used on a variety of operating systems, including [Windows](https://terminalroot.com/tags#windows), DOS, OS/2, and [Unix-like](https://terminalroot) .com/tags#unix).
+With **PDCurses** it is possible to develop [TUI](https://en.terminalroot.com.br/tags#tui) applications regardless of the platform. It is designed to be used on a variety of operating systems, including [Windows](https://en.terminalroot.com.br/tags#windows), DOS, OS/2, and [Unix-like](https://terminalroot) .com/tags#unix).
 
 ---
 
 ## Dependencies
-First of all, you need to have the following tools installed on your [Windows](https://terminalroot.com/tags#windows):
+First of all, you need to have the following tools installed on your [Windows](https://en.terminalroot.com.br/tags#windows):
 
-+ **01**. **[MinGW](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/)**: You can (and should) install according to this article: [How to Install GCC/G++ MinGW on Windows](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/)
++ **01**. **[MinGW](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/)**: You can (and should) install according to this article: [How to Install GCC/G++ MinGW on Windows](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/)
 > Remember to rename the `mingw32-make` file to `make` only, in path: `C:\mingw64\bin\mingw32-make`(`.exe`) to `C:\mingw64\bin\make`(`.exe`).
 
 + **02**. **[Git](https://git-scm.com/download/win)**: <https://git-scm.com/download/win>.
@@ -35,7 +35,7 @@ First of all, you need to have the following tools installed on your [Windows](h
 ## How to Compile and Install PDCurses on Windows
 After all dependencies are satisfied, now let's clone, compile and install the PDCurses library.
 
-Open [Windows Terminal](https://apps.microsoft.com/detail/9n0dx20hk701?hl=en-US&gl=US) or [PowerShell](https://terminalroot.com/tags#powershell) or even `CMD` and follow the steps.
+Open [Windows Terminal](https://apps.microsoft.com/detail/9n0dx20hk701?hl=en-US&gl=US) or [PowerShell](https://en.terminalroot.com.br/tags#powershell) or even `CMD` and follow the steps.
 > Tip: The ideal thing to do after opening one of these applications is to enter the *Desktop*, as we will be sure there will be no permission problems:
 {% highlight bash %}
 cd Desktop

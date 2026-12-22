@@ -13,7 +13,7 @@ tags:
 
 ---
 
-**C++ Faker** is a modern open source library that uses [C++20](https://terminalroot.com/tags#cpp) to generate fake data for testing during the development of your applications.
+**C++ Faker** is a modern open source library that uses [C++20](https://en.terminalroot.com.br/tags#cpp) to generate fake data for testing during the development of your applications.
 
 The library is heavily inspired by [Faker.js](https://fakerjs.dev/).
 
@@ -24,7 +24,7 @@ Despite using in conjunction with [LibFMT](https://github.com/fmtlib/fmt) and [G
 
 ## For you to test from scratch:
 
-### 01. create a project, enter it and start a repository [Git](https://terminalroot.com/tags#git):
+### 01. create a project, enter it and start a repository [Git](https://en.terminalroot.com.br/tags#git):
 {% highlight bash %}
 mkdir myproject
 cd myproject

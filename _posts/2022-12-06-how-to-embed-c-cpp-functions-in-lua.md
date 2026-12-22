@@ -16,9 +16,9 @@ tags:
 
 Currently, it is very common to develop parts of an application using a *scripting language* and another part using a lower-level language that has better performance.
 
-In 90% of cases, the lowest-level language chosen is [C](https://terminalroot.com/tags#clanguage)/[C++](https://terminalroot.com/tags#cpp), so many scripting languages like [Python](https://terminalroot.com/tags#python), Perl, and [Ruby](https://terminalroot.com/tags#ruby) have some way of communicating with C.
+In 90% of cases, the lowest-level language chosen is [C](https://en.terminalroot.com.br/tags#clanguage)/[C++](https://en.terminalroot.com.br/tags#cpp), so many scripting languages like [Python](https://en.terminalroot.com.br/tags#python), Perl, and [Ruby](https://en.terminalroot.com.br/tags#ruby) have some way of communicating with C.
 
-[Lua](https://terminalroot.com/tags#lua) is no different and provides an [API](https://www.lua.org/pil/24.html) so that Lua code can communicate with C code and vice versa.
+[Lua](https://en.terminalroot.com.br/tags#lua) is no different and provides an [API](https://www.lua.org/pil/24.html) so that Lua code can communicate with C code and vice versa.
 
 [Lua](https://terminalroot.com.br/tags#lua) is an extensible language because we can define functions in C and use them in Lua programs. At the same time, Lua is also an extension language, since it is possible to embed Lua in a C application. The model for communicating with C code offered by Lua is based on a virtual stack, where both the C code and the Lua can push and pop values on the stack.
 

@@ -17,7 +17,7 @@ tags:
 ---
 
 We have already published an article that describes details of the code style in the article:
-+ [Know the details of the Indentation Styles](https://terminalroot.com/know-the-details-of-indentation-styles/)
++ [Know the details of the Indentation Styles](https://en.terminalroot.com.br/know-the-details-of-indentation-styles/)
 
 In this article, we are going to know a tool that formats our code according to the style we want, it is: **clang-format**.
 
@@ -26,7 +26,7 @@ ClangFormat(`clang-format`) is a toolkit that uses **LibFormat** that formats yo
 ---
 
 # Installation
-To install `clang-format`, you just need the collection of tools from [LLVM](https://terminalroot.com/tags#llvm), [here in this article](https://terminalroot.com/how-to-install-binary-clang-on-any-gnu-linux-distro/) there is the procedure downloading the binary and installing it, but you can also use your system's package manager to get, examples:
+To install `clang-format`, you just need the collection of tools from [LLVM](https://en.terminalroot.com.br/tags#llvm), [here in this article](https://en.terminalroot.com.br/how-to-install-binary-clang-on-any-gnu-linux-distro/) there is the procedure downloading the binary and installing it, but you can also use your system's package manager to get, examples:
 
 {% highlight bash %}
 # windows
@@ -51,7 +51,7 @@ emerge clang
 ---
 
 # Usage
-Suppose you have this code [C++](https://terminalroot.com/tags#cpp): `main.cpp`:
+Suppose you have this code [C++](https://en.terminalroot.com.br/tags#cpp): `main.cpp`:
 {% highlight cpp %}
 #include <iostream>
 #include <memory>
@@ -67,7 +67,7 @@ int main(){
 }
 {% endhighlight %}
 
-It is formatted the way I like it, but if I wanted to change it to the [GNU](https://terminalroot.com/tags#gnu) standard, I would just run the following command:
+It is formatted the way I like it, but if I wanted to change it to the [GNU](https://en.terminalroot.com.br/tags#gnu) standard, I would just run the following command:
 {% highlight bash %}
 clang-format -style=gnu main.cpp
 {% endhighlight %}
@@ -159,7 +159,7 @@ And to modify multiple files including header files, use this command as an exam
 find . -regex '.*\.\(cpp\|hpp\|cc\|c\|h\)' -exec clang-format -style=file -i {} \;
 {% endhighlight %}
 
-If you want to include it in your [Code Editor/IDE](https://terminalroot.com/the-32-best-ides-text-editors-for-cpp/) look for the name corresponding documentation. In the case of [Vim](https://terminalroot.com/tags#vim)/[Neovim](https://terminalroot.com/tags#neovim) use [vim-clang-format]( https://github.com/rhysd/vim-clang-format).
+If you want to include it in your [Code Editor/IDE](https://en.terminalroot.com.br/the-32-best-ides-text-editors-for-cpp/) look for the name corresponding documentation. In the case of [Vim](https://en.terminalroot.com.br/tags#vim)/[Neovim](https://en.terminalroot.com.br/tags#neovim) use [vim-clang-format]( https://github.com/rhysd/vim-clang-format).
 
 For more information see `clang-format --help` and the [official address of `clang-format`](https://clang.llvm.org/docs/ClangFormat.html).
 

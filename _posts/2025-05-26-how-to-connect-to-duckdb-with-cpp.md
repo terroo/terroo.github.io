@@ -14,10 +14,10 @@ tags:
 
 ---
 
-We have already written an initial article about [DuckDB](https://terminalroot.com/meet-duckdb-a-modern-database/) that explains initial concepts, installation and first steps. For more information, access the link:
-+ [Meet DuckDB, a modern database](https://terminalroot.com/meet-duckdb-a-modern-database/)
+We have already written an initial article about [DuckDB](https://en.terminalroot.com.br/meet-duckdb-a-modern-database/) that explains initial concepts, installation and first steps. For more information, access the link:
++ [Meet DuckDB, a modern database](https://en.terminalroot.com.br/meet-duckdb-a-modern-database/)
 
-In this article, we will see how to connect to DuckDB using the API with [C++](https://terminalroot.com/tags#cpp)
+In this article, we will see how to connect to DuckDB using the API with [C++](https://en.terminalroot.com.br/tags#cpp)
 
 
 <!-- SQUARE - GAMES ROOT -->
@@ -41,7 +41,7 @@ The [DuckDB API for C++](https://duckdb.org/docs/stable/clients/cpp) is not yet 
 </blockquote>
 </figure>
 
-That's why they recommend that you use the [C](https://duckdb.org/docs/stable/clients/c/connect) [API](https://terminalroot.com/tags#clanguage) which works perfectly. To do this, just access the page: <https://duckdb.org/docs/installation/> and choose the data according to your system. In my case, I chose:
+That's why they recommend that you use the [C](https://duckdb.org/docs/stable/clients/c/connect) [API](https://en.terminalroot.com.br/tags#clanguage) which works perfectly. To do this, just access the page: <https://duckdb.org/docs/installation/> and choose the data according to your system. In my case, I chose:
 + [Stable Release:C/C++:Linux:Direct download:x86\_64](https://duckdb.org/docs/installation/?version=stable&environment=cplusplus&platform=linux&download_method=direct&architecture=x86_64)
 
 Then just click on the `.zip` that will be made available and download it, or download it with [wget](https://www.gnu.org/software/wget/):
@@ -128,7 +128,7 @@ sudo mkdir -p /usr/local/include/duckdb
 sudo cp duckdb.h /usr/local/include/duckdb/
 {% endhighlight %}
 
-+ **02**. Move the [dynamic library](https://terminalroot.com/difference-between-static-and-dynamic-libraries/) to `lib`
++ **02**. Move the [dynamic library](https://en.terminalroot.com.br/difference-between-static-and-dynamic-libraries/) to `lib`
 > And update the system's shared library cache.
 {% highlight bash %}
 sudo cp libduckdb.so /usr/local/lib/

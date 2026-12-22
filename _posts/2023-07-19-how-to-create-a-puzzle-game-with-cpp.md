@@ -14,9 +14,9 @@ tags:
 
 ---
 
-This article describes **step by step** how to create a **PUZZLE GAME**. This type of game involves an interesting logic to train our knowledge in [C++](https://terminalroot.com/tags#cpp) and [Game Development](https://terminalroot.com/tags#gamedev).
+This article describes **step by step** how to create a **PUZZLE GAME**. This type of game involves an interesting logic to train our knowledge in [C++](https://en.terminalroot.com.br/tags#cpp) and [Game Development](https://en.terminalroot.com.br/tags#gamedev).
 
-We are going to use [SFML](https://terminalroot.com/tags#sfml) to create this game, but you can adapt the logic to any [other library](https://terminalroot.com/tags#sdl2) or [game engine](https://terminalroot.com/tags#allegro).
+We are going to use [SFML](https://en.terminalroot.com.br/tags#sfml) to create this game, but you can adapt the logic to any [other library](https://en.terminalroot.com.br/tags#sdl2) or [game engine](https://en.terminalroot.com.br/tags#allegro).
 
 ---
 

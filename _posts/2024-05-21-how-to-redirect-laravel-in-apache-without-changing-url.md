@@ -15,7 +15,7 @@ tags:
 
 ---
 
-[Laravel](https://terminalroot.com/tags#laravel) has been frequently used by web developers and many are deploying it on hosting servers with common plans where there is only [Apache](https://terminalroot.com/tags#apache) available in a simple way.
+[Laravel](https://en.terminalroot.com.br/tags#laravel) has been frequently used by web developers and many are deploying it on hosting servers with common plans where there is only [Apache](https://en.terminalroot.com.br/tags#apache) available in a simple way.
 
 Many times you are making a development version and do not want to remove the files from the root of your project and replace them with the *beta* version, among many other reasons.
 

@@ -13,7 +13,7 @@ tags:
 
 ---
 
-**[GCC](https://terminalroot.com/tags#gcc) 14** has several new usability improvements. Although *GCC 15* is already available, many systems still do not have it available in the package manager repositories, but GCC 14 does! Like in [Ubuntu](https://terminalroot.com/tags#ubuntu), for example.
+**[GCC](https://en.terminalroot.com.br/tags#gcc) 14** has several new usability improvements. Although *GCC 15* is already available, many systems still do not have it available in the package manager repositories, but GCC 14 does! Like in [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu), for example.
 
 If you are updating your system, but there are still no updates available, it may be because it is not the default yet, but you can install it and set it as the default for your system.
 
@@ -33,7 +33,7 @@ data-ad-slot="5351066970"></ins>
 ---
 
 ## Installation
-To install, on [Ubuntu](https://terminalroot.com/tags#ubuntu), for example, just use APT:
+To install, on [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu), for example, just use APT:
 
 First, update the repository list:
 {% highlight bash %}
@@ -103,7 +103,7 @@ data-ad-slot="8549252987"></ins>
 ---
 
 ## Additional
-If you are having problems with your [LSP](https://terminalroot.com/lsp-autocomplete-and-machine-learning/) `clangd` also install these libraries for compatibility with [Clang](https://terminalroot.com/tags#clang):
+If you are having problems with your [LSP](https://en.terminalroot.com.br/lsp-autocomplete-and-machine-learning/) `clangd` also install these libraries for compatibility with [Clang](https://en.terminalroot.com.br/tags#clang):
 
 {% highlight bash %}
 sudo apt install libstdc++-14-dev libc++-dev libc++abi-dev
@@ -160,7 +160,7 @@ alias g++="g++ -specs=$GCC_SPEC_FILE"
 
 ---
 
-You can use the same logic for the command: `gcc` for the [C Language](https://terminalroot.com/tags#clanguage).
+You can use the same logic for the command: `gcc` for the [C Language](https://en.terminalroot.com.br/tags#clanguage).
 
 For more information, visit the links below:
 + <https://gcc.gnu.org/gcc-14/changes.html>

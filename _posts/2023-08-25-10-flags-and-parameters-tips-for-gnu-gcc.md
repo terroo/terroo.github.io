@@ -20,7 +20,7 @@ The GNU GCC is a collection of compilers that was initially created only for the
 ---
 
 # How to install GNU GCC
-For Windows specifically, you can also directly access this link: [How to Install GCC/G++ MinGW on Windows](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/) and on any other system just use their package manager.
+For Windows specifically, you can also directly access this link: [How to Install GCC/G++ MinGW on Windows](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/) and on any other system just use their package manager.
 
 All the links mentioned here I will leave in the description of this video.
 

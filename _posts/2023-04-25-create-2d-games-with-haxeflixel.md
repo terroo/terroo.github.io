@@ -16,11 +16,11 @@ tags:
 
 **HaxeFlixel** is a free and easy-to-use cross-platform 2D game engine built with the [Haxe](https://haxe.org/) programming language and the [OpenFL](https://openfl.org) framework.
 
-It is available for several platforms, such as: [Windows](https://terminalroot.com/tags#windows), [macOS](https://terminalroot.com/tags#macos), [Android](https://terminalroot.com/tags#android), iOS, [Web](https://terminalroot.com/tags#html) and [GNU/Linux](https://terminalroot.com /tags#gnu).
+It is available for several platforms, such as: [Windows](https://en.terminalroot.com.br/tags#windows), [macOS](https://en.terminalroot.com.br/tags#macos), [Android](https://en.terminalroot.com.br/tags#android), iOS, [Web](https://en.terminalroot.com.br/tags#html) and [GNU/Linux](https://en.terminalroot.com.br /tags#gnu).
 
-**Haxe** is a high-level programming language that can produce applications and source code for many different computing platforms from one codebase, including: [JavaScript](https://terminalroot.com. br/tags#javascript) , [C++](https://terminalroot.com/tags#cpp) , [Java](https://terminalroot.com/tags#java), [PHP](https ://terminalroot.com/tags#php), [C#](https://terminalroot.com/tags#csharp), [Python](https://terminalroot.com/tags#python), [Lua](https://terminalroot.com/tags#lua) and [Node.js](https://terminalroot.com/tags#nodejs).
+**Haxe** is a high-level programming language that can produce applications and source code for many different computing platforms from one codebase, including: [JavaScript](https://terminalroot.com. br/tags#javascript) , [C++](https://en.terminalroot.com.br/tags#cpp) , [Java](https://en.terminalroot.com.br/tags#java), [PHP](https ://terminalroot.com/tags#php), [C#](https://en.terminalroot.com.br/tags#csharp), [Python](https://en.terminalroot.com.br/tags#python), [Lua](https://en.terminalroot.com.br/tags#lua) and [Node.js](https://en.terminalroot.com.br/tags#nodejs).
 
-It is free and open source software, released under the MIT license. The compiler, written in [OCaml](https://terminalroot.com/tags#ocaml), is released under the **GNU General Public License (GPL) version 2**.
+It is free and open source software, released under the MIT license. The compiler, written in [OCaml](https://en.terminalroot.com.br/tags#ocaml), is released under the **GNU General Public License (GPL) version 2**.
 
 ---
 
@@ -49,7 +49,7 @@ haxelib install lime openfl flixel
 ---
 
 # Creating a basic example
-Create a project/folder and enter it through the terminal: [Windows Terminal](https://apps.microsoft.com/store/detail/windows-terminal/9N0DX20HK701), [PowerShell](https://terminalroot.com /tags#powershell), [Ubuntu Terminal](https://terminalroot.com/tags#terminal),... run the command:
+Create a project/folder and enter it through the terminal: [Windows Terminal](https://apps.microsoft.com/store/detail/windows-terminal/9N0DX20HK701), [PowerShell](https://en.terminalroot.com.br /tags#powershell), [Ubuntu Terminal](https://en.terminalroot.com.br/tags#terminal),... run the command:
 
 {% highlight bash %}
 flixel tpl -n "HelloWorld"
@@ -57,7 +57,7 @@ flixel tpl -n "HelloWorld"
 > This will create a folder named **HelloWorld** with all the files needed for your project.
 
 Inside the *HelloWorld* folder in your project there will be a subfolder called `source` and in it a file: `PlayState.hx`, open this file with your preferred [code editor]();
-> Remembering that there are extensions for Haxe in [VS Code](https://terminalroot.com/tags#vscode), [Vim](https://terminalroot.com/tags#vim), [Neovim](https://terminalroot.com/tags#neovim) and among many others, including for the IDE [Visual Studio](https://marketplace.visualstudio.com/items?itemName=nadako.vshaxe).
+> Remembering that there are extensions for Haxe in [VS Code](https://en.terminalroot.com.br/tags#vscode), [Vim](https://en.terminalroot.com.br/tags#vim), [Neovim](https://en.terminalroot.com.br/tags#neovim) and among many others, including for the IDE [Visual Studio](https://marketplace.visualstudio.com/items?itemName=nadako.vshaxe).
 
 Insert this code to the file
 

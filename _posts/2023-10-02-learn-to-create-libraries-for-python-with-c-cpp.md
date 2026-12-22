@@ -14,9 +14,9 @@ tags:
 
 ---
 
-In this article we will see: how to create libraries for [Python](https://terminalroot.com/tags#python) with [C++](https://terminalroot.com/tags#cpp), the process is similar to the [post/video we saw on C++ for Lua](https://terminalroot.com/how-to-embed-c-cpp-functions-in-lua/).
+In this article we will see: how to create libraries for [Python](https://en.terminalroot.com.br/tags#python) with [C++](https://en.terminalroot.com.br/tags#cpp), the process is similar to the [post/video we saw on C++ for Lua](https://en.terminalroot.com.br/how-to-embed-c-cpp-functions-in-lua/).
 
-The libraries of several programming languages are written in [C](https://terminalroot.com/tags#clanguage) and [C++](https://terminalroot.com/how-to-edit-images-with-cpp-and-imagemagick/), as the performance is much higher than writing in the language itself.
+The libraries of several programming languages are written in [C](https://en.terminalroot.com.br/tags#clanguage) and [C++](https://en.terminalroot.com.br/how-to-edit-images-with-cpp-and-imagemagick/), as the performance is much higher than writing in the language itself.
 
 There are a large number of libraries for Python that are written in C++, the most famous are:
 + [Tensorflow](https://github.com/tensorflow/tensorflow)
@@ -188,7 +188,7 @@ I made the library of that code from [video that plays MP3 with C++]() and creat
 If you want to test on your machine, follow the steps:
 
 i1. Copy and create the files (`playmp3.hpp` and `playmp3.cpp`) from the playmp3 video post available at:
-[🎶 How to Play MP3 with C++ 🎻 🎼 Code Music](https://terminalroot.com/how-to-play-mp3-with-cpp/)
+[🎶 How to Play MP3 with C++ 🎻 🎼 Code Music](https://en.terminalroot.com.br/how-to-play-mp3-with-cpp/)
 
 2. Create `main.cpp` and add the code below:
 {% highlight cpp %}

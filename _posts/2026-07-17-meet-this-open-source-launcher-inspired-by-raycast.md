@@ -16,7 +16,7 @@ tags:
 
 If you enjoy the Raycast experience but use Linux, you've probably already looked for a truly fast, modern, and extensible alternative. **Vicinae** was created exactly with that goal in mind.
 
-Vicinae is a launcher written in [C++](https://terminalroot.com.br/tags#cpp) and [Qt](https://terminalroot.com/tags#qt), offering native performance, low resource consumption, and compatibility with various extensions from the Raycast ecosystem available for [GNU/Linux](https://terminalroot.com/tags#gnulinux).
+Vicinae is a launcher written in [C++](https://terminalroot.com.br/tags#cpp) and [Qt](https://en.terminalroot.com.br/tags#qt), offering native performance, low resource consumption, and compatibility with various extensions from the Raycast ecosystem available for [GNU/Linux](https://en.terminalroot.com.br/tags#gnulinux).
 
 Available features include:
 

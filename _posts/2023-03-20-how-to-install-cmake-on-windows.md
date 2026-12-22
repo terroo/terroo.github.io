@@ -13,18 +13,18 @@ tags:
 
 ---
 
-[CMake](https://terminalroot.com/tags#cmake) is a system to automate compilation tasks of code files created in [C](https://terminalroot.com/tags#clanguage) and [C++](https://terminalroot.com/tags#cpp).
+[CMake](https://en.terminalroot.com.br/tags#cmake) is a system to automate compilation tasks of code files created in [C](https://en.terminalroot.com.br/tags#clanguage) and [C++](https://en.terminalroot.com.br/tags#cpp).
 
-On [Unix](https://terminalroot.com/tags#unix) type systems we can say that it is a "*[Makefile](https://terminalroot.com/tags#make)*" generator. He is classified as a [SCons](https://en.wikipedia.org/wiki/SCons).
+On [Unix](https://en.terminalroot.com.br/tags#unix) type systems we can say that it is a "*[Makefile](https://en.terminalroot.com.br/tags#make)*" generator. He is classified as a [SCons](https://en.wikipedia.org/wiki/SCons).
 
-We already made a brief introduction [here on the blog](https://terminalroot.com/how-to-compile-your-programs-with-cmake/) about CMake, but it is also possible to generate Makefiles in Windows, although CMake also generates files for [Visual Studio](https://terminalroot.com/the-32-best-ides-text-editors-for-cpp/).
+We already made a brief introduction [here on the blog](https://en.terminalroot.com.br/how-to-compile-your-programs-with-cmake/) about CMake, but it is also possible to generate Makefiles in Windows, although CMake also generates files for [Visual Studio](https://en.terminalroot.com.br/the-32-best-ides-text-editors-for-cpp/).
 
-Today we will see how to install CMake on [Windows](https://terminalroot.com/tags#windows).
+Today we will see how to install CMake on [Windows](https://en.terminalroot.com.br/tags#windows).
 
 ---
 
 # Dependencies
-As in this example we will use [GCC](https://terminalroot.com/tags#gcc), it is important that you have it installed on your Windows via [MinGW](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/), see [here how to do it](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/).
+As in this example we will use [GCC](https://en.terminalroot.com.br/tags#gcc), it is important that you have it installed on your Windows via [MinGW](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/), see [here how to do it](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/).
 
 Now let's go step by step!
 
@@ -81,7 +81,7 @@ Click on `Install` and wait for the installation to finish.
 ---
 
 # Testing CMake
-Open [PowerShell](https://terminalroot.com/how-to-install-powershell-on-ubuntu-and-getting-started/) or `CMD` and type the command:
+Open [PowerShell](https://en.terminalroot.com.br/how-to-install-powershell-on-ubuntu-and-getting-started/) or `CMD` and type the command:
 {% highlight bash %}
 cmake --version
 {% endhighlight %}
@@ -96,7 +96,7 @@ If the output is similar to the image below, everything is right and installed p
 
 + Create a folder, for example `MyProject`, enter it (by CMD or PowerShell, `cd MyProject`) and inside it do:
 
-+ Create a file named `CMakeLists.txt` with your [Preferred Code Editor or IDE](https://terminalroot.com/the-32-best-ides-text-editors-for-cpp/) and fill it with the code below:
++ Create a file named `CMakeLists.txt` with your [Preferred Code Editor or IDE](https://en.terminalroot.com.br/the-32-best-ides-text-editors-for-cpp/) and fill it with the code below:
 
 {% highlight cmake %}
 cmake_minimum_required(VERSION 3.10)
@@ -135,7 +135,7 @@ The output will be similar to the image below:
 
 [![13](/assets/img/cmake/win/13-cmake.jpg)](/assets/img/cmake/win/13-cmake.jpg)
 
-That's it, now you can compile your [C](https://terminalroot.com/tags#clanguage) and [C++](https://terminalroot.com/tags#cpp) code with CMake!
+That's it, now you can compile your [C](https://en.terminalroot.com.br/tags#clanguage) and [C++](https://en.terminalroot.com.br/tags#cpp) code with CMake!
 
 ---
 

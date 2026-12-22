@@ -14,9 +14,9 @@ tags:
 
 ---
 
-When I [created the Ter/Terlang programming language](https://terminalroot.com/i-created-my-own-programming-language-with-cpp/) one of the things I wanted it to have was precisely: the ease of being able to *hack* the language and incorporate functions built in by the programmer.
+When I [created the Ter/Terlang programming language](https://en.terminalroot.com.br/i-created-my-own-programming-language-with-cpp/) one of the things I wanted it to have was precisely: the ease of being able to *hack* the language and incorporate functions built in by the programmer.
 
-In other words, you can create your own [native functions](https://terminalroot.com.br/mylang/#21-funções-nativas). This will be interesting when I start incorporating libraries, mainly from [GameDev](https://terminalroot.com/tags#gamedev), such as: [SFML](https://terminalroot.com/tags#sfml), [SDL](https://terminalroot.com/tags#sdl), [Raylib](https://terminalroot.com/tags#raylib) and others to be used by [Ter/Terlang](https://github.com/terroo/terlang).
+In other words, you can create your own [native functions](https://terminalroot.com.br/mylang/#21-funções-nativas). This will be interesting when I start incorporating libraries, mainly from [GameDev](https://en.terminalroot.com.br/tags#gamedev), such as: [SFML](https://en.terminalroot.com.br/tags#sfml), [SDL](https://en.terminalroot.com.br/tags#sdl), [Raylib](https://en.terminalroot.com.br/tags#raylib) and others to be used by [Ter/Terlang](https://github.com/terroo/terlang).
 
 In this example, we will create the native function: `helloworld()`, that is, when printing this function, it should display the message: *Hello, World!*.
 
@@ -96,7 +96,7 @@ std::string HelloWorld::toString(){
 {% endhighlight %}
 + The member function `arity()` needs to return the number of arguments it receives. Since the function `helloworld()` does not receive any arguments, we return zero. If it were, for example, a function named `add(x, y)` that receives 2 arguments, we would need to return `return 2;`
 
-+ The member function `call()` always needs to have this initial `if` to check the number of arguments. All returns need to be transformed into [std::any](https://terminalroot.com/use-modern-cpp-stdany-in-your-projects/) with `std::any_cast`. Since we want it to return a `string`, we convert it to `std::string`, which will be the sentence that will be displayed.
++ The member function `call()` always needs to have this initial `if` to check the number of arguments. All returns need to be transformed into [std::any](https://en.terminalroot.com.br/use-modern-cpp-stdany-in-your-projects/) with `std::any_cast`. Since we want it to return a `string`, we convert it to `std::string`, which will be the sentence that will be displayed.
 
 + And finally `toString()` must always have this content so that we can map the error type and know that the failure is actually in this type of function.
 

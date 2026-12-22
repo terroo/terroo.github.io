@@ -13,9 +13,9 @@ tags:
 
 ---
 
-In this article we will continue our [Go Series](https://terminalroot.com/tags#series-go), the previous topics are:
-+ [Go Series: An approach to the Golang Programming Language](https://terminalroot.com/go-series-an-approach-to-the-golang-programming-language/)
-+ [Go Series: Variables, Concatenation, Constants and Data Types](https://terminalroot.com/go-series-variables-concatenation-constants-and-data-types/)
+In this article we will continue our [Go Series](https://en.terminalroot.com.br/tags#series-go), the previous topics are:
++ [Go Series: An approach to the Golang Programming Language](https://en.terminalroot.com.br/go-series-an-approach-to-the-golang-programming-language/)
++ [Go Series: Variables, Concatenation, Constants and Data Types](https://en.terminalroot.com.br/go-series-variables-concatenation-constants-and-data-types/)
 
 In this article we will see: **Arrays, Operators and Conditions**.
 
@@ -33,7 +33,7 @@ data-ad-slot="5351066970"></ins>
 ---
 
 ## Arrays
-Arrays in [Go](https://terminalroot.com/tags#go) are data structures that store a fixed sequence of elements of the same type. They are useful when you know in advance the exact number of elements that will be manipulated.
+Arrays in [Go](https://en.terminalroot.com.br/tags#go) are data structures that store a fixed sequence of elements of the same type. They are useful when you know in advance the exact number of elements that will be manipulated.
 
 #### Declaration
 {% highlight go %}

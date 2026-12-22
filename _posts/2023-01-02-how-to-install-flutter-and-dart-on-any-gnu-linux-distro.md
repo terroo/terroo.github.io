@@ -78,7 +78,7 @@ dart --version
 
 ---
 
-# Creating a [Hello, World!](https://terminalroot.com/hello-world-in-25-programming-languages-proposal-docs-and-links/) in Dart
+# Creating a [Hello, World!](https://en.terminalroot.com.br/hello-world-in-25-programming-languages-proposal-docs-and-links/) in Dart
 Create a file with the name you want and extension: `.dart`, example: `vim main.dart` and insert the content below:
 
 {% highlight dart %}
@@ -100,7 +100,7 @@ dart compile exe main.dart -o hello
 
 ---
 
-# Creating a [Hello, World!](https://terminalroot.com/tags#programming) with Flutter
+# Creating a [Hello, World!](https://en.terminalroot.com.br/tags#programming) with Flutter
 > <https://docs.flutter.dev/reference/flutter-cli>
 
 {% highlight bash %}
@@ -109,8 +109,8 @@ cd my_app
 flutter run
 {% endhighlight %}
 
-There are several ways to display, read the outputs, however the simplest is using [Google Chrome](https://terminalroot.com/tags#chrome). If `flutter run` doesn't list this option, do it like this:
-> Example Google Chrome binary path in [Gentoo](https://terminalroot.com/tags#gentoo).
+There are several ways to display, read the outputs, however the simplest is using [Google Chrome](https://en.terminalroot.com.br/tags#chrome). If `flutter run` doesn't list this option, do it like this:
+> Example Google Chrome binary path in [Gentoo](https://en.terminalroot.com.br/tags#gentoo).
 
 {% highlight bash %}
 CHROME_EXECUTABLE=/usr/bin/google-chrome-stable
@@ -142,7 +142,7 @@ Alternatively you can use [snapd](http://snapcraft.io/) to install:
 {% highlight bash %}
 sudo snap install flutter --classic
 {% endhighlight %}
-> Although native to [Ubuntu](https://terminalroot.com/tags#ubuntu), it is available for several distros!
+> Although native to [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu), it is available for several distros!
 >
 > For example in Gentoo: `emerge snapd`.
 

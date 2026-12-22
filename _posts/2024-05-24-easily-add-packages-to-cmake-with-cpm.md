@@ -21,7 +21,7 @@ To solve this problem there is **CPM**.
 ---
 
 # Usage
-Suppose you have this code [C++](https://terminalroot.com/tags#cpp):
+Suppose you have this code [C++](https://en.terminalroot.com.br/tags#cpp):
 {% highlight cpp %}
 #include <fmt/format.h>
 

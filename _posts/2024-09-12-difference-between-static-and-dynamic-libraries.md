@@ -26,7 +26,7 @@ There are two main types of libraries:
 A static library is a file that contains object code, which is linked into the program at compilation time.
 
 **Features**:
-+ **File Extension**: On [Unix](https://terminalroot.com/tags#unix)-like systems, static libraries usually have the extension `.a` (archive), while on Windows, the extension is `.lib`. + **Linking**: The library code is copied into the final executable during the linking process. This **results in a larger executable**, since it contains all the necessary library code.
++ **File Extension**: On [Unix](https://en.terminalroot.com.br/tags#unix)-like systems, static libraries usually have the extension `.a` (archive), while on Windows, the extension is `.lib`. + **Linking**: The library code is copied into the final executable during the linking process. This **results in a larger executable**, since it contains all the necessary library code.
 + **Performance**: Since all the necessary code is already present in the executable, execution tends to be faster. However, this also means that any updates to the library require recompilation of the program.
 + **Portability**: The executable is self-contained, and does not depend on the presence of library files on the system where it will be executed.
 

@@ -17,7 +17,7 @@ A profiler is a <u>tool used to measure and analyze the performance of a softwar
 
 It helps developers identify *bottlenecks*, optimize resource usage, and improve code efficiency. 
 
-**Tracy Profiler** is an example of a profiler that stands out for being a real-time performance analysis tool for applications written in [C++](https://terminalroot.com/tags#cpp).
+**Tracy Profiler** is an example of a profiler that stands out for being a real-time performance analysis tool for applications written in [C++](https://en.terminalroot.com.br/tags#cpp).
 
 ### Features of a Profiler like Tracy:
 #### 1. Performance Measurement:
@@ -37,7 +37,7 @@ It helps developers identify *bottlenecks*, optimize resource usage, and improve
 
 #### 5. Integration with Development Environments:
 + **Debug Tools**: Can be integrated with debug tools for more in-depth analysis.
-+ **Support for Multiple Platforms**: Works on multiple platforms, such as [Windows](https://terminalroot.com/tags#windows), [macOS](https://terminalroot.com/tags #macos) and [Linux](https://terminalroot.com/tags#gnulinux).
++ **Support for Multiple Platforms**: Works on multiple platforms, such as [Windows](https://en.terminalroot.com.br/tags#windows), [macOS](https://en.terminalroot.com.br/tags #macos) and [Linux](https://en.terminalroot.com.br/tags#gnulinux).
 
 ### How Tracy Profiler Stands Out:
 + **Low Overhead**: Tracy is designed to have minimal overhead, meaning it does not significantly impact application performance while profiling is active.
@@ -58,15 +58,15 @@ Tracy Profiler is a sophisticated profiling tool developed with a combination of
 
 The main tools and libraries used in the development of Tracy Profiler are:
 
-#### 1. [C++](https://terminalroot.com/tags#cpp):
-+ The main language used to develop Tracy Profiler. [C++](https://terminalroot.com/tags#cpp) is a common choice for performance tools because of its efficiency and low-level control over system resources.
-#### 2. [Dear ImGui](https://terminalroot.com/tags#imgui):
+#### 1. [C++](https://en.terminalroot.com.br/tags#cpp):
++ The main language used to develop Tracy Profiler. [C++](https://en.terminalroot.com.br/tags#cpp) is a common choice for performance tools because of its efficiency and low-level control over system resources.
+#### 2. [Dear ImGui](https://en.terminalroot.com.br/tags#imgui):
 + A GUI library for C++ that makes it easy to create intuitive, high-performance GUIs. Tracy uses Dear ImGui to build its user interface, allowing developers to view profiling data interactively and in real time.
 
-#### 3. [OpenGL](https://terminalroot.com/tags#imgui):
+#### 3. [OpenGL](https://en.terminalroot.com.br/tags#imgui):
 + A graphics API used for rendering. Tracy uses OpenGL along with Dear ImGui to design the graphical interface and performance graphs.
 
-#### 4. [GLFW](https://terminalroot.com/tags#glfw):
+#### 4. [GLFW](https://en.terminalroot.com.br/tags#glfw):
 + A library that provides a simple interface for creating windows, OpenGL contexts, and capturing input events. GLFW is used in Tracy to manage windows and keyboard and mouse input.
 
 #### 5. [Capstone Disassembly Framework](https://www.capstone-engine.org/):
@@ -75,7 +75,7 @@ The main tools and libraries used in the development of Tracy Profiler are:
 #### 6. [miniz](https://github.com/richgel999/miniz):
 + A zlib/deflate compression library used for data compression. Tracy uses miniz to compress profiling data, facilitating efficient data transmission and storage.
 
-#### 7. [Threads and Synchronization (C++ Standard Library)](https://terminalroot.com/tags#cppdaily):
+#### 7. [Threads and Synchronization (C++ Standard Library)](https://en.terminalroot.com.br/tags#cppdaily):
 + Tracy makes extensive use of threads to capture real-time performance data without significantly interfering with the performance of the monitored application.
 
 #### 8. [Network Programming (C++ Standard Library)](https://en.cppreference.com/w/cpp/experimental/networking):
@@ -112,11 +112,11 @@ If you want to download it right here, just click the button below:
 ---
 
 # Installation on macOS and GNU/Linux distros
-On [Unix](https://terminalroot.com/tags#unix) systems: [macOS](https://terminalroot.com/tags#macOS), [FreeBSD](https://terminalroot .com/tags#freebsd) and [GNU/Linux](https://terminalroot.com/tags#gnulinux) you will first need dependencies at both runtime and compile time.
+On [Unix](https://en.terminalroot.com.br/tags#unix) systems: [macOS](https://en.terminalroot.com.br/tags#macOS), [FreeBSD](https://terminalroot .com/tags#freebsd) and [GNU/Linux](https://en.terminalroot.com.br/tags#gnulinux) you will first need dependencies at both runtime and compile time.
 
-Use the **Package Manager** of your [operating system](https://terminalroot.com/tags#sistemasoperacionais), examples: Brew, APT, Pacman, pkg, emerge, ...
+Use the **Package Manager** of your [operating system](https://en.terminalroot.com.br/tags#sistemasoperacionais), examples: Brew, APT, Pacman, pkg, emerge, ...
 
-Example on [Ubuntu](https://terminalroot.com/tags#ubuntu) using APT:
+Example on [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu) using APT:
 > Search these package names for your system!
 
 {% highlight bash %}
@@ -210,7 +210,7 @@ wget -q https://github.com/wolfpld/tracy/releases/latest/download/tracy.pdf && x
 ---
 
 ### Additional information
-If you only clone and compile in a traditional way with [CMake](https://terminalroot.com/tags#cmake) or [Meson](https://terminalroot.com/tags#meson), that's just install the static library with CMake and the dynamic one with Meson, example:
+If you only clone and compile in a traditional way with [CMake](https://en.terminalroot.com.br/tags#cmake) or [Meson](https://en.terminalroot.com.br/tags#meson), that's just install the static library with CMake and the dynamic one with Meson, example:
 
 > CMake
 {% highlight bash %}

@@ -22,12 +22,12 @@ tags:
 + your area
 + and your number of main stars.
 
-Indicated for those who want to have this data for easy access and also for the [unixporners](https://terminalroot.com/tags#unixporn) on duty!
+Indicated for those who want to have this data for easy access and also for the [unixporners](https://en.terminalroot.com.br/tags#unixporn) on duty!
 
 ---
 
 # Installation
-`starfetch` was written in [C++](https://terminalroot.com/tags#cpp), so you will need a [compiler](https://terminalroot.com/tags#gcc) and also [Git](https://terminalroot.com/tags#git) to compile and, consequently, install on your system.
+`starfetch` was written in [C++](https://en.terminalroot.com.br/tags#cpp), so you will need a [compiler](https://en.terminalroot.com.br/tags#gcc) and also [Git](https://en.terminalroot.com.br/tags#git) to compile and, consequently, install on your system.
 
 To do this, just run the commands below:
 
@@ -58,6 +58,6 @@ For more information use `starfetch --help` and access the [repository](https://
 ---
 
 # See too:
-+ [Onefetch - Generate a fetch from your Git repository](https://terminalroot.com/onefetch-generate-a-fetch-from-your-git-repository/)
-+ [5 Tools for you to use in your WM](https://terminalroot.com/5-tools-for-you-to-use-on-your-wm/)
++ [Onefetch - Generate a fetch from your Git repository](https://en.terminalroot.com.br/onefetch-generate-a-fetch-from-your-git-repository/)
++ [5 Tools for you to use in your WM](https://en.terminalroot.com.br/5-tools-for-you-to-use-on-your-wm/)
 

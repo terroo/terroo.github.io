@@ -15,7 +15,7 @@ tags:
 
 ---
 
-`vix` is **a modern runtime/framework in [C++20](https://terminalroot.com/tags#cpp)** for building high-performance and distributed backend applications (offline-first, peer-to-peer, etc.) — a native alternative to Node/Deno, featuring async HTTP, routing, ORM, and modules.
+`vix` is **a modern runtime/framework in [C++20](https://en.terminalroot.com.br/tags#cpp)** for building high-performance and distributed backend applications (offline-first, peer-to-peer, etc.) — a native alternative to Node/Deno, featuring async HTTP, routing, ORM, and modules.
 
 It's used to create **web servers, APIs, and distributed applications in C++** with contemporary ergonomics (no garbage collector, no overhead from "old" frameworks). It features:
 
@@ -29,7 +29,7 @@ It's used to create **web servers, APIs, and distributed applications in C++** w
 
 ## Installation
 
-Clone the repository and compile with [CMake](https://terminalroot.com/tags#cmake):
+Clone the repository and compile with [CMake](https://en.terminalroot.com.br/tags#cmake):
 
 {% highlight sh %}
 git clone https://github.com/vixcpp/vix.git

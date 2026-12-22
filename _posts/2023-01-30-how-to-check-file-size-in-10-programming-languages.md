@@ -22,10 +22,10 @@ tags:
 
 ![{{ page.title }}]({{ page.image }} '{{ page.description }}')
 
-Today, once again, we are going to exercise our knowledge by creating routines that can be useful in different situations. And this time we will see how to know the size of a file in 10 different programming languages, they are: [C](https://terminalroot.com/tags#clanguage), [C++](https://terminalroot. com/tags#cpp), [Java](https://terminalroot.com/tags#java), [C#](https://terminalroot.com/tags#csharp), [PHP] (https://terminalroot.com/tags#php), [Lua](https://terminalroot.com/tags#lua), [Perl](https://terminalroot.com/tags #perl), [Python](https://terminalroot.com/tags#python), [JavaScript](https://terminalroot.com/tags#bash)/[Node.js](https: //terminalroot.com/tags#nodejs) and [Go/Golang](https://terminalroot.com/tags#go).
+Today, once again, we are going to exercise our knowledge by creating routines that can be useful in different situations. And this time we will see how to know the size of a file in 10 different programming languages, they are: [C](https://en.terminalroot.com.br/tags#clanguage), [C++](https://terminalroot. com/tags#cpp), [Java](https://en.terminalroot.com.br/tags#java), [C#](https://en.terminalroot.com.br/tags#csharp), [PHP] (https://en.terminalroot.com.br/tags#php), [Lua](https://en.terminalroot.com.br/tags#lua), [Perl](https://en.terminalroot.com.br/tags #perl), [Python](https://en.terminalroot.com.br/tags#python), [JavaScript](https://en.terminalroot.com.br/tags#bash)/[Node.js](https: //terminalroot.com/tags#nodejs) and [Go/Golang](https://en.terminalroot.com.br/tags#go).
 
 As in the article:
-+ [How to Get the Current Directory in 10 Different Programming Languages](https://terminalroot.com/how-to-get-current-directory-in-10-programming-languages/)
++ [How to Get the Current Directory in 10 Different Programming Languages](https://en.terminalroot.com.br/how-to-get-current-directory-in-10-programming-languages/)
 
 I'll just post the code for each of them!
 
@@ -35,7 +35,7 @@ You can compare the result using the command: `du -h file.iso`.
 
 ---
 
-# 01. [C](https://terminalroot.com/tags#clanguage)
+# 01. [C](https://en.terminalroot.com.br/tags#clanguage)
 > `filesize.c`
 
 {% highlight c %}
@@ -54,7 +54,7 @@ int main(){
 
 ---
 
-# 02. [C++](https://terminalroot.com/tags#cpp)
+# 02. [C++](https://en.terminalroot.com.br/tags#cpp)
 > `filesize.cpp`
 
 {% highlight cpp %}
@@ -72,7 +72,7 @@ int main(){
 
 ---
 
-# 03. [Java](https://terminalroot.com/tags#java)
+# 03. [Java](https://en.terminalroot.com.br/tags#java)
 > `FileSize.java`
 
 {% highlight java %}
@@ -90,7 +90,7 @@ public class FileSize {
 
 ---
 
-# 04. [Lua](https://terminalroot.com/tags#lua)
+# 04. [Lua](https://en.terminalroot.com.br/tags#lua)
 > `filesize.lua`
 
 {% highlight lua %}
@@ -102,7 +102,7 @@ print(size .. " MB")
 
 ---
 
-# 05. [Perl](https://terminalroot.com/tags#perl)
+# 05. [Perl](https://en.terminalroot.com.br/tags#perl)
 > `filesize.pl`
 
 {% highlight perl %}
@@ -116,7 +116,7 @@ print("$x MiB\n");
 
 ---
 
-# 06. [Python](https://terminalroot.com/tags#python)
+# 06. [Python](https://en.terminalroot.com.br/tags#python)
 > `filesize.py`
 
 {% highlight python %}
@@ -129,7 +129,7 @@ print( str( int( (size / 1024) / 1024) ) + " MB")
 
 ---
 
-# 07. [PHP](https://terminalroot.com/tags#php)
+# 07. [PHP](https://en.terminalroot.com.br/tags#php)
 > `filesize.php`
 
 {% highlight php %}
@@ -142,7 +142,7 @@ echo intval($x) . " MB\n";
 
 ---
 
-# 08. [C#](https://terminalroot.com/tags#csharp)
+# 08. [C#](https://en.terminalroot.com.br/tags#csharp)
 > `dotnet new console -o FileSize && cd FileSize && vim Program.cs`
 
 {% highlight csharp %}
@@ -154,7 +154,7 @@ Console.WriteLine( (size/1024) / 1024 + " MB" );
 
 ---
 
-# 09. [JavaScript](https://terminalroot.com/tags#javascript)/[Node.js](https://terminalroot.com/tags#nodejs)
+# 09. [JavaScript](https://en.terminalroot.com.br/tags#javascript)/[Node.js](https://en.terminalroot.com.br/tags#nodejs)
 > `filesize.js`
 
 {% highlight bash %}
@@ -168,7 +168,7 @@ console.log(parseInt(size) + " MB")
 
 ---
 
-# 10. [Golang/Go](https://terminalroot.com/tags#go)
+# 10. [Golang/Go](https://en.terminalroot.com.br/tags#go)
 > `filesize.go`
 
 {% highlight go %}

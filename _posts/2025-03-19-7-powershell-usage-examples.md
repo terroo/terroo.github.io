@@ -14,14 +14,14 @@ tags:
 
 ---
 
-[PowerShell](https://terminalroot.com/tags#powershell) is a task-based [command-line](https://terminalroot.com/tags#shell) and [scripting language](https://terminalroot.com.br/mylang) developed in [.NET](https://terminalroot.com/tags#csharp). Initially, it was just a Windows component.
+[PowerShell](https://en.terminalroot.com.br/tags#powershell) is a task-based [command-line](https://en.terminalroot.com.br/tags#shell) and [scripting language](https://terminalroot.com.br/mylang) developed in [.NET](https://en.terminalroot.com.br/tags#csharp). Initially, it was just a Windows component.
 
-It was written with [C#](https://terminalroot.com/tags#csharp) and its source code is [available on GitHub](https://github.com/PowerShell/PowerShell)
+It was written with [C#](https://en.terminalroot.com.br/tags#csharp) and its source code is [available on GitHub](https://github.com/PowerShell/PowerShell)
 
 ---
 
 ## Installation
-PowerShell is already available for [Windows](https://terminalroot.com/tags#windows) 10 and 11, so you don't need to install anything. But, if you are on another [operating system](https://terminalroot.com/tags#os), such as [Ubuntu](https://terminalroot.com/tags#ubuntu), for example, you can use [snap]():
+PowerShell is already available for [Windows](https://en.terminalroot.com.br/tags#windows) 10 and 11, so you don't need to install anything. But, if you are on another [operating system](https://en.terminalroot.com.br/tags#os), such as [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu), for example, you can use [snap]():
 
 {% highlight bash %}
 sudo snap install powershell --classic
@@ -48,7 +48,7 @@ data-ad-slot="5351066970"></ins>
 
 ---
 
-## 01. Creating a [Hello, World!](https://terminalroot.com/hello-world-in-25-programming-languages-proposal-docs-and-links/)
+## 01. Creating a [Hello, World!](https://en.terminalroot.com.br/hello-world-in-25-programming-languages-proposal-docs-and-links/)
 Create a file with the extension `.ps1`, for example: `main.ps1` and insert the content below:
 {% highlight powershell %}
 # Basic program with PowerShell
@@ -75,7 +75,7 @@ Invoke-WebRequest -Uri "http://0x0.st/81by.txt" -OutFile "logo-ps.png"
 ---
 
 ## 03. Create and use variables and concatenate:
-You need the *dollar sign* in [PHP](https://terminalroot.com/tags#php) and [Perl](https://terminalroot.com/tags#perl) style.
+You need the *dollar sign* in [PHP](https://en.terminalroot.com.br/tags#php) and [Perl](https://en.terminalroot.com.br/tags#perl) style.
 {% highlight powershell %}
 $url = "http://0x0.st/81by.txt"
 $file = "logo-ps.png"
@@ -136,7 +136,7 @@ SaveFile $url $file
 
 Some details in this code:
 + The function parameters need to use the function: `param()` that is inside the curly braces block
-+ In this specific case we need to call [Bash](https://terminalroot.com/tags#bash) style parameters side-by-side the function name: `SaveFile $1 $2` and not: `SaveFile($1, $2)`, but in some other cases, like *integers* we can use the style of most programming languages, for example:
++ In this specific case we need to call [Bash](https://en.terminalroot.com.br/tags#bash) style parameters side-by-side the function name: `SaveFile $1 $2` and not: `SaveFile($1, $2)`, but in some other cases, like *integers* we can use the style of most programming languages, for example:
 {% highlight powershell %}
 Function IncNumber {
     param($x)
@@ -165,7 +165,7 @@ data-ad-slot="8549252987"></ins>
 ---
 
 ## 06. Getting content from a file
-In this case, we will see the content of the file itself: `main.ps1`, command style [cat](https://terminalroot.com/meet-the-kat-command/):
+In this case, we will see the content of the file itself: `main.ps1`, command style [cat](https://en.terminalroot.com.br/meet-the-kat-command/):
 > We comment out the function call: `SaveFile` and add another line with:
 {% highlight powershell %}
 Get-Content "main.ps1"

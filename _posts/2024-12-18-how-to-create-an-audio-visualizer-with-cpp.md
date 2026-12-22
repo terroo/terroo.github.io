@@ -11,7 +11,7 @@ tags:
 
 ---
 
-🔊 In this video we create an Audio Spectrum with [C++](https://terminalroot.com/tags#cpp) and the libraries: [SFML](https://terminalroot.com/tags#sfml) and [FFTW](https://fftw.org), which is a C lib of [FFT](https://en.wikipedia.org/wiki/Fast_Fourier_transform), which is considered one of the most important algorithms in the world.
+🔊 In this video we create an Audio Spectrum with [C++](https://en.terminalroot.com.br/tags#cpp) and the libraries: [SFML](https://en.terminalroot.com.br/tags#sfml) and [FFTW](https://fftw.org), which is a C lib of [FFT](https://en.wikipedia.org/wiki/Fast_Fourier_transform), which is considered one of the most important algorithms in the world.
 
 ## Watch the video
 > The video is in Portuguese, however, it is possible to understand all the steps even without audio. But, if you want, you can also activate YouTube's automatic translation.

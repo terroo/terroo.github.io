@@ -15,7 +15,7 @@ tags:
 
 If you want to make your software logs LIKE A PRO, then **SpdLog** is the best option!
 
-It is a fast and complete [C++](https://terminalroot.com/tags#cpp) library for creating logs.
+It is a fast and complete [C++](https://en.terminalroot.com.br/tags#cpp) library for creating logs.
 
 ---
 

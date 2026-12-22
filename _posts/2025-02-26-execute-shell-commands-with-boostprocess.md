@@ -14,7 +14,7 @@ tags:
 
 ---
 
-[Boost.Process](https://www.boost.org/doc/libs/1_84_0/doc/html/process/reference.html) is a [C++](https://terminalroot.com/tags#cpp) library from [Boost](https://terminalroot.com/concept-installation-and-examples-of-using-the-boost-library/) that makes it easier to create and manage external processes, allowing you to **execute programs**, capture outputs, and handle inputs and errors efficiently.
+[Boost.Process](https://www.boost.org/doc/libs/1_84_0/doc/html/process/reference.html) is a [C++](https://en.terminalroot.com.br/tags#cpp) library from [Boost](https://en.terminalroot.com.br/concept-installation-and-examples-of-using-the-boost-library/) that makes it easier to create and manage external processes, allowing you to **execute programs**, capture outputs, and handle inputs and errors efficiently.
 
 It offers a modern and flexible interface for working with processes, encapsulating the implementation details of operating systems and providing features such as asynchronous execution, inter-process communication (IPC), stream output control, and runtime management.
 
@@ -85,7 +85,7 @@ With `std::system()`, you would need **manual pipes**, which is more laborious.
 ---
 
 ## Installation and Usage Examples
-To install Boost.Process, you can follow this article we made that shows both using package managers and downloading directly from the official LibBoost address: [Concept, Installation and Usage Examples of the Boost library](https://terminalroot.com/concept-installation-and-examples-of-using-the-boost-library/)
+To install Boost.Process, you can follow this article we made that shows both using package managers and downloading directly from the official LibBoost address: [Concept, Installation and Usage Examples of the Boost library](https://en.terminalroot.com.br/concept-installation-and-examples-of-using-the-boost-library/)
 
 ### Basic example
 This example shows how to run the `ls` command using Boost.Process:
@@ -127,17 +127,17 @@ If you want to use it with arguments, replace the line: `bp::child` with the one
 bp::child c("ls", "-l", "*.md", bp::std_out > pipe_stream);
 {% endhighlight %}
 
-In [Shells](https://terminalroot.com/tags#shell) that use [glob](https://en.wikipedia.org/wiki/Glob_(programming)) you may have a problem when using [wildcards](https://en.wikipedia.org/wiki/Wildcard_character), so use `bp::child` like this:
+In [Shells](https://en.terminalroot.com.br/tags#shell) that use [glob](https://en.wikipedia.org/wiki/Glob_(programming)) you may have a problem when using [wildcards](https://en.wikipedia.org/wiki/Wildcard_character), so use `bp::child` like this:
 {% highlight cpp %}
 //bp::child c("ls", bp::std_out > pipe_stream);
 bp::child c("/bin/sh", "-c", "ls -l *.md", bp::std_out > pipe_stream);
 {% endhighlight %}
-> This lists in detail all files with the [Markdown](https://terminalroot.com/tags#markdown) extension in the directory where you run the binary.
+> This lists in detail all files with the [Markdown](https://en.terminalroot.com.br/tags#markdown) extension in the directory where you run the binary.
 
 ---
 
 ## Another example
-This example displays the version of [GNU GCC](https://terminalroot.com/tags#gcc), if you have it installed on your system, but with a more appropriate failure handling for use.
+This example displays the version of [GNU GCC](https://en.terminalroot.com.br/tags#gcc), if you have it installed on your system, but with a more appropriate failure handling for use.
 
 {% highlight cpp %}
 #include <boost/process.hpp>
@@ -177,9 +177,9 @@ The ideal is to inform the full path of the program: `/usr/bin/gcc` instead of j
 ---
 
 ## Limitations
-Just like any other subprocess lib, a few commands will not work as expected, as they may be a [command](https://terminalroot.com/tags#commands) BUILT-IN Shell, such as: `history`.
+Just like any other subprocess lib, a few commands will not work as expected, as they may be a [command](https://en.terminalroot.com.br/tags#commands) BUILT-IN Shell, such as: `history`.
 
-We have already covered this in this article: [Using C++ as a Shell Script](https://terminalroot.com/using-cpp-as-shell-script/).
+We have already covered this in this article: [Using C++ as a Shell Script](https://en.terminalroot.com.br/using-cpp-as-shell-script/).
 
 Although it can display the history, if you try to clear the session, it will certainly not work. This happens because it is not a separate executable. When you run `history -c` in a subprocess, it is in a new shell that does not share the history of your main session.
 

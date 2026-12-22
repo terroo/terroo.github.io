@@ -12,7 +12,7 @@ tags:
 
 Making a code wait for a certain time is a practice used by many programmers.
 
-[C++](https://terminalroot.com/cpp) has multiple ways. In this article we will see some forms for [Linux](https://terminalroot.com/tags#linux) and also for [Windows](https://terminalroot.com/tags#windows) .
+[C++](https://en.terminalroot.com.br/cpp) has multiple ways. In this article we will see some forms for [Linux](https://en.terminalroot.com.br/tags#linux) and also for [Windows](https://en.terminalroot.com.br/tags#windows) .
 
 We will show 5 examples in each of them for the code to wait **2 seconds** in some cases also using **microseconds** and **milliseconds** .
 
@@ -72,7 +72,7 @@ It is still possible to use: `minutes`, `milliseconds` and among others.
 ---
 
 # 3º Using `Windows.h`
-Only for [Windows](https://terminalroot.com/tags#windows) if you want to create portable solutions, it would be something like this:
+Only for [Windows](https://en.terminalroot.com.br/tags#windows) if you want to create portable solutions, it would be something like this:
 
 {% highlight cpp %}
 #ifdef _WIN32
@@ -97,7 +97,7 @@ int main(){
 ---
 
 # 4º Using the `boost` Library
-[boost.org](https://www.boost.org/) is a collection of useful libraries for [C++](https://terminalroot.com/tags#cpp) that makes your code more portable.
+[boost.org](https://www.boost.org/) is a collection of useful libraries for [C++](https://en.terminalroot.com.br/tags#cpp) that makes your code more portable.
 > Check first if you have it installed on your system, although I find it difficult not to have it, as many things use it.
 
 For this example we use `boost::posix_time`:
@@ -124,6 +124,6 @@ g++ -lboost_thread -pthread sleep.cpp
 
 ---
 
-That's all for today, small daily doses that will always keep us tuned with [C++](https://terminalroot.com/#tags#cpp) !
+That's all for today, small daily doses that will always keep us tuned with [C++](https://en.terminalroot.com.br/#tags#cpp) !
 
 

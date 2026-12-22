@@ -13,7 +13,7 @@ tags:
 
 ---
 
-In [C++](https://terminalroot.com/tags#cpp), handling errors correctly is essential to ensure program stability and predictability.
+In [C++](https://en.terminalroot.com.br/tags#cpp), handling errors correctly is essential to ensure program stability and predictability.
 
 Two common mechanisms used for this purpose are **`std::runtime_error`**, which is part of the language's exception system, and **`std::exit`**, which terminates the process immediately.
 
@@ -36,7 +36,7 @@ data-ad-slot="5351066970"></ins>
 
 ## `std::runtime_error`
 
-`std::runtime_error` is a standard [C++](https://terminalroot.com/tags#cpp) library exception derived from `std::exception`.
+`std::runtime_error` is a standard [C++](https://en.terminalroot.com.br/tags#cpp) library exception derived from `std::exception`.
 It is used to signal **runtime errors** that prevent the normal continuation of the program.
 
 #### **Usage:**

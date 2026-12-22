@@ -16,7 +16,7 @@ tags:
 ---
 
 
-APTUI is a [TUI (Terminal User Interface)](https://terminalroot.com/tags#tui) written in [Go](https://terminalroot.com/tags#go) that acts as a frontend for APT.
+APTUI is a [TUI (Terminal User Interface)](https://en.terminalroot.com.br/tags#tui) written in [Go](https://en.terminalroot.com.br/tags#go) that acts as a frontend for APT.
 
 > The concept is simple: **do everything you already do with APT, but without leaving the screen and without typing repetitive commands**.
 

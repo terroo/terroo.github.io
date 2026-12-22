@@ -13,16 +13,16 @@ tags:
 
 ---
 
-**Vala** is an object-oriented [programming language](https://terminalroot.com/hello-world-in-25-programming-languages-proposal-docs-and-links/), with syntax inspired by [C#](https://terminalroot.com/tags#csharp).
+**Vala** is an object-oriented [programming language](https://en.terminalroot.com.br/hello-world-in-25-programming-languages-proposal-docs-and-links/), with syntax inspired by [C#](https://en.terminalroot.com.br/tags#csharp).
 
-With a self-hosted compiler that generates code in [C](https://terminalroot.com/c) that uses *GObject*, it was created to be used in developing applications for [GNOME](https://terminalroot.com/tags#gnome), and was later adopted by Elementary OS.
+With a self-hosted compiler that generates code in [C](https://en.terminalroot.com.br/c) that uses *GObject*, it was created to be used in developing applications for [GNOME](https://en.terminalroot.com.br/tags#gnome), and was later adopted by Elementary OS.
 
-In one of the videos we made on [Performance Tests with Programming Languages](https://github.com/terroo/langs-test-loop), Vala was in **1st Place** as the fastest in the Round 2 and in 3rd place in the ranking final second only to [C++](https://terminalroot.com/tags#cpp) and [C](https://terminalroot.com/tahs#clanguage), but it was ahead of languages such as: [Perl](https://terminalroot.com/tags#perl) and [Rust](https://terminalroot.com/tags#rust).
+In one of the videos we made on [Performance Tests with Programming Languages](https://github.com/terroo/langs-test-loop), Vala was in **1st Place** as the fastest in the Round 2 and in 3rd place in the ranking final second only to [C++](https://en.terminalroot.com.br/tags#cpp) and [C](https://en.terminalroot.com.br/tahs#clanguage), but it was ahead of languages such as: [Perl](https://en.terminalroot.com.br/tags#perl) and [Rust](https://en.terminalroot.com.br/tags#rust).
 
 ---
 
 # Installation
-To install the Vala programming language you can use your operating system's package manager. Example on [Ubuntu](https://terminalroot.com/tags#ubuntu):
+To install the Vala programming language you can use your operating system's package manager. Example on [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu):
 
 {% highlight bash %}
 sudo apt install valac

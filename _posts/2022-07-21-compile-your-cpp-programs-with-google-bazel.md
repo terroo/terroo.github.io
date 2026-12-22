@@ -16,9 +16,9 @@ tags:
 
 **Bazel** is an open source tool for building automation and testing software developed by [Google](https://google.com) .
 
-That is, Bazel is an alternative to [Make](https://terminalroot.com/tags#make)(from the GNU project) or **Ant** and **Maven**, both to compile programs in Java, developed by the company: Apache .
+That is, Bazel is an alternative to [Make](https://en.terminalroot.com.br/tags#make)(from the GNU project) or **Ant** and **Maven**, both to compile programs in Java, developed by the company: Apache .
 
-Bazel was written with the [Starlark](https://bazel.build/rules/language) programming language, a dialect of [Python](https://terminalroot.com/tags#python) .
+Bazel was written with the [Starlark](https://bazel.build/rules/language) programming language, a dialect of [Python](https://en.terminalroot.com.br/tags#python) .
 
 Bazel builds almost all Google products: Google Search, GMail, Google Docs, ...
 
@@ -63,7 +63,7 @@ data-ad-slot="5351066970"></ins>
 ---
 
 # Usage
-The most basic example of all, in this case for [C++](https://terminalroot.com/tags#cpp), would be a project with 3 files:
+The most basic example of all, in this case for [C++](https://en.terminalroot.com.br/tags#cpp), would be a project with 3 files:
 + Your program: `main.cpp`
 + The `BUILD` file that would have the macros to be processed
 + And an empty file named `WORKSPACE`, it serves to indicate the root of the project.

@@ -14,16 +14,16 @@ tags:
 
 ---
 
-**Tabby** is a [terminal emulator](https://terminalroot.com/the-10-best-terminal-emulators-for-your-linux/) available for [Windows](https://terminalroot.com/tags#windows), [macOS](https://terminalroot.com/tags#macos) and [GNU/Linux](https://terminalroot.com /tags#gnulinux) for several architectures including: `x86` and `ARM`.
+**Tabby** is a [terminal emulator](https://en.terminalroot.com.br/the-10-best-terminal-emulators-for-your-linux/) available for [Windows](https://en.terminalroot.com.br/tags#windows), [macOS](https://en.terminalroot.com.br/tags#macos) and [GNU/Linux](https://en.terminalroot.com.br /tags#gnulinux) for several architectures including: `x86` and `ARM`.
 
-It is infinitely customizable to use [Shell](https://terminalroot.com/tags#shell) locally or via [SSH](https://terminalroot.com/tags#ssh) and Telnet.
+It is infinitely customizable to use [Shell](https://en.terminalroot.com.br/tags#shell) locally or via [SSH](https://en.terminalroot.com.br/tags#ssh) and Telnet.
 
 ---
 
 # Installation
-You can download it directly from [their repository releases page](https://github.com/Eugeny/tabby/releases/tag/v1.0.205). As I said, there are binaries for different architectures and [operating systems](https://terminalroot.com/tags/#sistemasoperacionais).
+You can download it directly from [their repository releases page](https://github.com/Eugeny/tabby/releases/tag/v1.0.205). As I said, there are binaries for different architectures and [operating systems](https://en.terminalroot.com.br/tags/#sistemasoperacionais).
 
-For example, in [distros](https://terminalroot.com/tags#distros) [GNU/Linux](https://terminalroot.com/tags#linux) you can use up to one AppImage:
+For example, in [distros](https://en.terminalroot.com.br/tags#distros) [GNU/Linux](https://en.terminalroot.com.br/tags#linux) you can use up to one AppImage:
 > Example for: `x86_62`
 {% highlight bash %}
 wget -q https://github.com/Eugeny/tabby/releases/download/v1.0.205/tabby-1.0.205-linux-x64.AppImage
@@ -57,7 +57,7 @@ If you click on the gear icon (⚙️ ) in the top right corner, and then click 
 
 And many other customizations!
 
-I installed it and I'm enjoying it, I even wrote this article on [Neovim](https://terminalroot.com/tags#neovim) opened by **Tabby**.
+I installed it and I'm enjoying it, I even wrote this article on [Neovim](https://en.terminalroot.com.br/tags#neovim) opened by **Tabby**.
 
 For more information access:
 + [Official Page](https://tabby.sh/)

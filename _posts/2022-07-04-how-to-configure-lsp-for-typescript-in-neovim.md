@@ -14,9 +14,9 @@ tags:
 
 ---
 
-In [previous post](https://terminalroot.com/how-to-install-lua-lsp-on-neovim/) we showed how easy it is to configure LSP for the programming language [Lua](https://terminalroot.com/tags#lua) and in this article we will see how to configure LSP for one of the most used languages by web developers which is the famous one: [TypeScript](https://www.typescriptlang.org/) .
+In [previous post](https://en.terminalroot.com.br/how-to-install-lua-lsp-on-neovim/) we showed how easy it is to configure LSP for the programming language [Lua](https://en.terminalroot.com.br/tags#lua) and in this article we will see how to configure LSP for one of the most used languages by web developers which is the famous one: [TypeScript](https://www.typescriptlang.org/) .
 
-If you read the previous article you will see that there is no secret, however, having the [Neovim](https://terminalroot.com/tags#neovim) settings as [this other one](https://terminalroot.com/all-about-neovim-with-lua-how-to-customize-from-zero/) series, it's critical!
+If you read the previous article you will see that there is no secret, however, having the [Neovim](https://en.terminalroot.com.br/tags#neovim) settings as [this other one](https://en.terminalroot.com.br/all-about-neovim-with-lua-how-to-customize-from-zero/) series, it's critical!
 
 ---
 

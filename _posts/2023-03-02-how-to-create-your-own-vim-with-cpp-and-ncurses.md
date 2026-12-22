@@ -12,7 +12,7 @@ tags:
 
 ![{{ page.title }}]({{ page.image }} '{{ page.description }}')
 
-In this example we will make a [Vim](https://terminalroot.com/tags#vim)-style editor, only simpler, but it will include:
+In this example we will make a [Vim](https://en.terminalroot.com.br/tags#vim)-style editor, only simpler, but it will include:
 
 + File opening;
 + Save files;

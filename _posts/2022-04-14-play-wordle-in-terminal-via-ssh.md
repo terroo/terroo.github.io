@@ -27,15 +27,15 @@ Wordle has a single daily solution, with all players trying to guess the same wo
 ---
 
 # Clidle
-Clidle is the version of Wordle in the terminal with TUI (Terminal User Interface) written with the programming language [Golang](https://terminalroot.com/tags#go) .
+Clidle is the version of Wordle in the terminal with TUI (Terminal User Interface) written with the programming language [Golang](https://en.terminalroot.com.br/tags#go) .
 
-To run it on your system you don't need to install anything. Just use [command](https://terminalroot.com/tags#commands) [SSH](https://terminalroot.com/tags#ssh) as follows:
+To run it on your system you don't need to install anything. Just use [command](https://en.terminalroot.com.br/tags#commands) [SSH](https://en.terminalroot.com.br/tags#ssh) as follows:
 
 {% highlight sh %}
 ssh clidle.ddns.net -p 3000
 {% endhighlight %}
 
-If you want to run locally, just have [Go](https://terminalroot.com/tags#go) installed and use the command:
+If you want to run locally, just have [Go](https://en.terminalroot.com.br/tags#go) installed and use the command:
 
 {% highlight sh %}
 go install github.com/ajeetdsouza/clidle@latest

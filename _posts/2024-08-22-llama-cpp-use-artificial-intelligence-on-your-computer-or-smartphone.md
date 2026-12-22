@@ -13,9 +13,9 @@ tags:
 
 ---
 
-**llama.cpp** is an open source software library written in [C++](https://terminalroot.com/tags#cpp) that performs inference in several models of large languages, such as [Llama](https://llama.meta.com/). Along with the library, a [CLI](https://terminalroot.com/tags#cli) and a web server are included. It was developed together with the [GGML](https://github.com/ggerganov/ggml) project, a general-purpose tensor library.
+**llama.cpp** is an open source software library written in [C++](https://en.terminalroot.com.br/tags#cpp) that performs inference in several models of large languages, such as [Llama](https://llama.meta.com/). Along with the library, a [CLI](https://en.terminalroot.com.br/tags#cli) and a web server are included. It was developed together with the [GGML](https://github.com/ggerganov/ggml) project, a general-purpose tensor library.
 
-It was developed by **Georgi Gerganov**, a Physics graduate, at the end of 2022 and inspired by `LibNC` which was created by **Fabrice Bellard** inventor of [FFmpeg](https://terminalroot.com/15-examples-of-different-usage-of-ffmpeg/) and [QuickJS](https://github.com/bellard/quickjs).
+It was developed by **Georgi Gerganov**, a Physics graduate, at the end of 2022 and inspired by `LibNC` which was created by **Fabrice Bellard** inventor of [FFmpeg](https://en.terminalroot.com.br/15-examples-of-different-usage-of-ffmpeg/) and [QuickJS](https://github.com/bellard/quickjs).
 
 The difference with `LLaMA C++` is that it has no dependencies and works on computers without GPUs and smartphones. LLaMA.cpp uses the `GGUF` file format which is a binary format that stores tensors and metadata in a single file.
 
@@ -33,9 +33,9 @@ data-ad-slot="5351066970"></ins>
 ---
 
 ## Installation
-You can use pre-compiled binaries for [Windows](https://terminalroot.com/tags#windows), [macOS](https://terminalroot.com/tags#macos), [GNU/Linux](https://terminalroot.com/tags#gnulinux) and [FreeBSD](https://terminalroot.com/tags#freebsd).
+You can use pre-compiled binaries for [Windows](https://en.terminalroot.com.br/tags#windows), [macOS](https://en.terminalroot.com.br/tags#macos), [GNU/Linux](https://en.terminalroot.com.br/tags#gnulinux) and [FreeBSD](https://en.terminalroot.com.br/tags#freebsd).
 
-Just download it from the releases page. Example for [Ubuntu](https://terminalroot.com/tags#ubuntu)(it works and works on any distro, but you need to have the [cURL](https://terminalroot.com/using-curl-with-cpp/) lib installed):
+Just download it from the releases page. Example for [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu)(it works and works on any distro, but you need to have the [cURL](https://en.terminalroot.com.br/using-curl-with-cpp/) lib installed):
 > Example for build version: `3615`.
 
 {% highlight bash %}
@@ -45,7 +45,7 @@ cd build
 ./llama-cli --help
 {% endhighlight %}
 
-You can also compile from scratch, that's how I did it, because this way there are optimizations in the build for your hardware. Just clone the GitHub repository and compile with [make](https://terminalroot.com/tags#make):
+You can also compile from scratch, that's how I did it, because this way there are optimizations in the build for your hardware. Just clone the GitHub repository and compile with [make](https://en.terminalroot.com.br/tags#make):
 
 {% highlight bash %}
 git clone https://github.com/ggerganov/llama.cpp
@@ -65,7 +65,7 @@ curl -LO 'https://huggingface.co/Qwen/Qwen1.5-4B-Chat-GGUF/resolve/main/qwen1_5-
 > For more information, access the *Files and versions* tab at the link: <https://huggingface.co/Qwen/Qwen1.5-4B-Chat-GGUF>.
 
 Now just use `llama-cli` and run it with the following parameters:
-> In this example, let's assume that we want the [AI](https://terminalroot.com/tags#inteligenciaartificial) to answer: *What is C++?* (in English):
+> In this example, let's assume that we want the [AI](https://en.terminalroot.com.br/tags#inteligenciaartificial) to answer: *What is C++?* (in English):
 
 {% highlight bash %}
 ./llama-cli -m qwen1_5-4b-chat-q4_k_m.gguf -p "Whats is C++?" -n 128
@@ -98,6 +98,6 @@ I found the project excellent, mainly because you can use it on your machine at 
 But that's because my hardware is really outdated, but it still ran!
 
 There are some front-ends for LLaMA C++, including a web server and desktop, among them:
-+ [Open Playground](https://github.com/nat/openplayground), with UI made with [TypeScript](https://terminalroot.com/tags#typescript) and generation of scripts and connection to the LLaMA server through [Python](https://terminalroot.com/tags#python); + [LM Stuudio](https://lmstudio.ai/) the desktop application, made with [Electron.js](https://terminalroot.com/how-to-create-a-mini-project-with-electronjs/) available for Windows, macOS and GNU/Linux (via AppImage).
++ [Open Playground](https://github.com/nat/openplayground), with UI made with [TypeScript](https://en.terminalroot.com.br/tags#typescript) and generation of scripts and connection to the LLaMA server through [Python](https://en.terminalroot.com.br/tags#python); + [LM Stuudio](https://lmstudio.ai/) the desktop application, made with [Electron.js](https://en.terminalroot.com.br/how-to-create-a-mini-project-with-electronjs/) available for Windows, macOS and GNU/Linux (via AppImage).
 
 In addition to several others mentioned in the [llama.cpp](https://github.com/ggerganov/llama.cpp) [repository itself), in addition to several other information that you can get there!

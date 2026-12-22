@@ -15,14 +15,14 @@ tags:
 
 **Ccache** is a software development tool that caches builds so that next time the same build can be avoided and the results can be removed from the cache.
 
-This can greatly speed up recompilation time. Detection is done by [hash](https://terminalroot.com/what-is-and-how-to-generate-a-hash/) of different types of information that must be exclusive to the compilation and then using the *hash* sum to identify the cached output.
+This can greatly speed up recompilation time. Detection is done by [hash](https://en.terminalroot.com.br/what-is-and-how-to-generate-a-hash/) of different types of information that must be exclusive to the compilation and then using the *hash* sum to identify the cached output.
 
 Ccache is licensed under the [GNU General Public License](https://github.com/ccache/ccache/blob/master/LGPL-3.0.txt).
 
 ---
 
 # Installation
-To install Ccache you can build it from scratch and install it with the tools [CMake](https://terminalroot.com/tags#cmake) and [GNU Make](https://terminalroot.com/tags# make) by cloning the source code from the repository on [GitHub](https://terminalroot.com/tags#github):
+To install Ccache you can build it from scratch and install it with the tools [CMake](https://en.terminalroot.com.br/tags#cmake) and [GNU Make](https://en.terminalroot.com.br/tags# make) by cloning the source code from the repository on [GitHub](https://en.terminalroot.com.br/tags#github):
 {% highlight bash %}
 https://github.com/ccache/ccache
 cd ccache
@@ -31,7 +31,7 @@ cd build && make
 sudo make install
 {% endhighlight %}
 
-But, Cache is available in most package manager repositories. For example, to install on [Ubuntu](https://terminalroot.com/tags#ubuntu):
+But, Cache is available in most package manager repositories. For example, to install on [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu):
 {% highlight bash %}
 sudo apt install ccache
 {% endhighlight %}
@@ -39,13 +39,13 @@ sudo apt install ccache
 ---
 
 # Example of use
-We know that compilations that use [RegEx](https://terminalroot.com/tags#regex) tend to take a little longer than normal. Suppose you have [this code]() in [C++](https://terminalroot.com/tags#cpp):
+We know that compilations that use [RegEx](https://en.terminalroot.com.br/tags#regex) tend to take a little longer than normal. Suppose you have [this code]() in [C++](https://en.terminalroot.com.br/tags#cpp):
 {% highlight cpp %}
 #include <iostream>
 #include <regex>
 
 int main(){
-   std::string html = "<a href=\"https://terminalroot.com/\">This is a link</a>";
+   std::string html = "<a href=\"https://en.terminalroot.com.br/\">This is a link</a>";
    std::regex tags("<[^>]*>");
    std::string remove{};
    std::cout << std::regex_replace(html, tags, remove) << '\n';
@@ -57,9 +57,9 @@ To speed up compilation, you must pass the compilation command to `ccache`:
 {% highlight bash %}
 ccache g++ regex.cpp
 {% endhighlight %}
-> To compile with [GCC](https://terminalroot.com/tags#gcc)
+> To compile with [GCC](https://en.terminalroot.com.br/tags#gcc)
 
-Or, if it is with [Clang](https://terminalroot.com/tags#clang):
+Or, if it is with [Clang](https://en.terminalroot.com.br/tags#clang):
 {% highlight bash %}
 ccache clang++ regex.cpp
 {% endhighlight %}

@@ -16,19 +16,19 @@ tags:
 
 ---
 
-**qo** is a command-line tool written in [Go](https://terminalroot.com/tags#go) that allows you to run [SQL](https://terminalroot.com/tags#sql) queries on structured data. It features an interactive [TUI (Terminal User Interface)](https://terminalroot.com/tags#tui) where you write your query and see results in real time, and it also works seamlessly in [Unix](https://terminalroot.com/tags#unix) pipelines.
+**qo** is a command-line tool written in [Go](https://en.terminalroot.com.br/tags#go) that allows you to run [SQL](https://en.terminalroot.com.br/tags#sql) queries on structured data. It features an interactive [TUI (Terminal User Interface)](https://en.terminalroot.com.br/tags#tui) where you write your query and see results in real time, and it also works seamlessly in [Unix](https://en.terminalroot.com.br/tags#unix) pipelines.
 
 Its main features include:
 
-+ Query [JSON](https://terminalroot.com/tags#json), [CSV](https://terminalroot.com/tags#csv), and TSV files.
-+ Uses SQL syntax based on [SQLite](https://terminalroot.com/tags#sqlite).
++ Query [JSON](https://en.terminalroot.com.br/tags#json), [CSV](https://en.terminalroot.com.br/tags#csv), and TSV files.
++ Uses SQL syntax based on [SQLite](https://en.terminalroot.com.br/tags#sqlite).
 + Interactive interface for quickly testing queries.
 + Works in pipelines (`stdin` → `stdout`).
 + Open-source project written in Go under the MIT license.
 
 ## Installation
 
-Using [brew](https://terminalroot.com/tags#brew):
+Using [brew](https://en.terminalroot.com.br/tags#brew):
 {% highlight bash %}
 brew install qo
 {% endhighlight %}

@@ -13,7 +13,7 @@ tags:
 
 ---
 
-**HumHub** is a free and open-source social network software written on top of the Yii [PHP](https://terminalroot.com/tags#php) framework that provides an easy to use toolkit for creating and launching your own social network.
+**HumHub** is a free and open-source social network software written on top of the Yii [PHP](https://en.terminalroot.com.br/tags#php) framework that provides an easy to use toolkit for creating and launching your own social network.
 
 The platform can be used for internal communication and collaboration that can range from a few users up to huge Intranets that serve companies with hundreds and thousands of employees. The platform was meant to be self-hosted and currently comes with pretty normal requirements, working with most shared hosting environments around. HumHub also supports themes and modules to extend the functionality for almost all requirements.
 
@@ -93,7 +93,7 @@ I recommend you access the links below for more information:
 + <https://docs.humhub.org/docs/admin/server-setup/>
 
 If you want to see a video showing the procedure mentioned in this video, watch the video below:
-> Remembering that the video is in Portuguese and the example was made in [Gentoo](https://terminalroot.com/tags#gentoo), but you can enable subtitles and use automatic translation from Youtube. However, commands and procedures are universal!
+> Remembering that the video is in Portuguese and the example was made in [Gentoo](https://en.terminalroot.com.br/tags#gentoo), but you can enable subtitles and use automatic translation from Youtube. However, commands and procedures are universal!
 
 <iframe width="1253" height="705" src="https://www.youtube.com/embed/5ISZhc5nuuc?t=130" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 

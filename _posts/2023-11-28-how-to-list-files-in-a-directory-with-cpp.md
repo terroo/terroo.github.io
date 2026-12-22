@@ -16,7 +16,7 @@ When we are developing our applications, we often need common tasks to achieve t
 
 One of the most frequent things, among others, is to list files in a directory and we generally use the internet, however, it is very simple to understand the logic and establish this concept to reduce the waste of time carrying out research.
 
-In this quick tip we will see how to do this in a modern way with [C++](https://terminalroot.com/tags#cpp).
+In this quick tip we will see how to do this in a modern way with [C++](https://en.terminalroot.com.br/tags#cpp).
 
 ---
 
@@ -34,7 +34,7 @@ Its `namespace` is very large, so it is always interesting to *reduce* the path 
 {% highlight cpp %}
 namespace fs = std::filesystem;
 {% endhighlight %}
-> If you are using a [linter](https://terminalroot.com/how-to-use-clang-tidy-for-cpp/), it may accuse *warning*: `■ Namespace alias decl 'fs' is unused (fix available)`, this is because we declared it, but we haven't used it in our code yet, but we already will!
+> If you are using a [linter](https://en.terminalroot.com.br/how-to-use-clang-tidy-for-cpp/), it may accuse *warning*: `■ Namespace alias decl 'fs' is unused (fix available)`, this is because we declared it, but we haven't used it in our code yet, but we already will!
 
 Now let's create a *string* that will store the folder/directory we want to list the files in (e.g.: `/path/to/directory`), for these examples we will list the current directory:
 {% highlight cpp %}
@@ -52,7 +52,7 @@ for (const auto &entry : fs::directory_iterator(path)){
 
 After compiling normally and running, you will notice the files (and/or directories, if any) being listed.
 
-If you want to make sure that the files are being listed one at a time, you can *pause the display* with [sleep](https://terminalroot.com/4-different-ways-to-use-sleep-in-cpp/):
+If you want to make sure that the files are being listed one at a time, you can *pause the display* with [sleep](https://en.terminalroot.com.br/4-different-ways-to-use-sleep-in-cpp/):
 {% highlight cpp %}
 std::this_thread::sleep_for(std::chrono::seconds(1));
 {% endhighlight %}
@@ -93,7 +93,7 @@ To resolve this, in addition to respecting the order of tens, add the headers:
 #include <sstream> // std::stringstream
 {% endhighlight %}
 
-Create a function with an inner [lambda](https://terminalroot.com/10-examples-of-using-lambda-functions-in-cpp/):
+Create a function with an inner [lambda](https://en.terminalroot.com.br/10-examples-of-using-lambda-functions-in-cpp/):
 {% highlight cpp %}
 bool num_str_cmp(const fs::path& x, const fs::path& y) {
    auto get_number = [](const fs::path& path) {
@@ -113,7 +113,7 @@ bool num_str_cmp(const fs::path& x, const fs::path& y) {
 }
 {% endhighlight %}
 
-And now sort the [vector](https://terminalroot.com/two-dimensional-vectors-in-cpp/) with [sort](https://terminalroot.com/swapping-values-and-sorting-array-values/):
+And now sort the [vector](https://en.terminalroot.com.br/two-dimensional-vectors-in-cpp/) with [sort](https://en.terminalroot.com.br/swapping-values-and-sorting-array-values/):
 {% highlight cpp %}
 std::vector<fs::path> files_in_dir;
 std::copy(fs::directory_iterator(path), fs::directory_iterator(), std::back_inserter(files_in_dir));

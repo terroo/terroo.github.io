@@ -15,7 +15,7 @@ tags:
 ---
 
 # What is Catch2?
-**Catch2** is a Unit Testing framework for [C++](https://terminalroot.com/tags#cpp), but it also provides basic micro-benchmarking capabilities and simple BDD macros.
+**Catch2** is a Unit Testing framework for [C++](https://en.terminalroot.com.br/tags#cpp), but it also provides basic micro-benchmarking capabilities and simple BDD macros.
 
 The main advantage of Catch2 is that its use is simple and natural. Test names don't need to be valid identifiers, assertions look like normal C++ Boolean expressions, and sections provide a nice, local way to share setup and teardown code across tests.
 

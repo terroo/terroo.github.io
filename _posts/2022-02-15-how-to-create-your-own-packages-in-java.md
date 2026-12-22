@@ -15,9 +15,9 @@ tags:
 
 ![Java](./package.jpg)
 
-We already know that [Java](https://terminalroot.com/tags#java) has packages from [its API](https://docs.oracle.com/javase/8/docs/api/) and we usually import classes from the `java.util` package.
+We already know that [Java](https://en.terminalroot.com.br/tags#java) has packages from [its API](https://docs.oracle.com/javase/8/docs/api/) and we usually import classes from the `java.util` package.
 
-In this tutorial we will show you how to create your own packages in: [GNU](https://terminalroot.com/tags#gnu)/[LINUX](https://terminalroot.com/tags#linux), [\*BSD](https://terminalroot.com/tags#bsd), [macOS](https://terminalroot.com/tags#macos) and in [WSL/Windows](https://terminalroot.com/tags#windows) and import them into your own .
+In this tutorial we will show you how to create your own packages in: [GNU](https://en.terminalroot.com.br/tags#gnu)/[LINUX](https://en.terminalroot.com.br/tags#linux), [\*BSD](https://en.terminalroot.com.br/tags#bsd), [macOS](https://en.terminalroot.com.br/tags#macos) and in [WSL/Windows](https://en.terminalroot.com.br/tags#windows) and import them into your own .
 
 ---
 

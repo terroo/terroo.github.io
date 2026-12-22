@@ -14,12 +14,12 @@ tags:
 
 ---
 
-[LÖVE](https://love2d.org/) is a free and open-source *framework* for [game development](https://terminalroot.com/tags#gamedev).
+[LÖVE](https://love2d.org/) is a free and open-source *framework* for [game development](https://en.terminalroot.com.br/tags#gamedev).
 
-Written in [C++](https://terminalroot.com/tags#cpp) and uses [Lua](https://terminalroot.com/tags#lua) as the scripting language. It is available for [Windows](https://terminalroot.com/tags#windows), [macOS](https://terminalroot.com/tags#macos), [Android](https://terminalroot.com/tags#android), [GNU+Linux](https://terminalroot.com/tags#gnulinux) and [iOS](https://terminalroot.com/tags#swift).
+Written in [C++](https://en.terminalroot.com.br/tags#cpp) and uses [Lua](https://en.terminalroot.com.br/tags#lua) as the scripting language. It is available for [Windows](https://en.terminalroot.com.br/tags#windows), [macOS](https://en.terminalroot.com.br/tags#macos), [Android](https://en.terminalroot.com.br/tags#android), [GNU+Linux](https://en.terminalroot.com.br/tags#gnulinux) and [iOS](https://en.terminalroot.com.br/tags#swift).
 
-**LÖVE** is well known in [Game Development Competitions](https://terminalroot.com/tags#games). It supports and provides various resources from the [#gamedev](https://terminalroot.com/tags#gamedev) world, such as:
-+ [OpenGL](https://terminalroot.com/tags#opengl);
+**LÖVE** is well known in [Game Development Competitions](https://en.terminalroot.com.br/tags#games). It supports and provides various resources from the [#gamedev](https://en.terminalroot.com.br/tags#gamedev) world, such as:
++ [OpenGL](https://en.terminalroot.com.br/tags#opengl);
 + UTF-8;
 + PNG, JPEG, GIF, TGA and BMP images.
 + Audio formats: WAV, OGG and MP3;
@@ -61,7 +61,7 @@ sudo install -v love-11.5-x86_64.AppImage /usr/local/bin/love
 
 Now, to run it, regardless of where you are, just run the command: `love`!
 
-For Windows, just use [PowerShell](https://terminalroot.com/tags#powershell) or [Windows Terminal](https://apps.microsoft.com/detail/9n0dx20hk701). If you want to install, move it to the `C:\` drive, preferably in a folder named `LÖVE/love.exe` and add the **PATH** to use only as the `love` command too.
+For Windows, just use [PowerShell](https://en.terminalroot.com.br/tags#powershell) or [Windows Terminal](https://apps.microsoft.com/detail/9n0dx20hk701). If you want to install, move it to the `C:\` drive, preferably in a folder named `LÖVE/love.exe` and add the **PATH** to use only as the `love` command too.
 
 ---
 
@@ -72,7 +72,7 @@ mkdir MyProjectLove
 cd MyProjectLove
 {% endhighlight %}
 
-And within this project, create a file [Lua](https://terminalroot.com/definitive-guide-to-lua-for-beginners/) named: `main.lua` and insert the code below:
+And within this project, create a file [Lua](https://en.terminalroot.com.br/definitive-guide-to-lua-for-beginners/) named: `main.lua` and insert the code below:
 {% highlight moon %}
 function love.draw()
      love.graphics.print('Hello World!', 400, 300)
@@ -80,7 +80,7 @@ end
 {% endhighlight %}
 
 This code will create a window with a width of 400px and a height of 300px and will draw the phrase: 'Hello World' in this window.
-> To learn Lua quickly go to: <https://terminalroot.com/definitive-guide-to-lua-for-beginners/>.
+> To learn Lua quickly go to: <https://en.terminalroot.com.br/definitive-guide-to-lua-for-beginners/>.
 
 > **NOTE**: Do not run: `love main.lua`. It does not work!!! You will get a *blue error window* and information like: `Error: [love "boot.lua"]:330: Cannot load game at path ()...`.
 

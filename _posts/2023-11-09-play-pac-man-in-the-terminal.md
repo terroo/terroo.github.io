@@ -16,7 +16,7 @@ tags:
 
 **MyMan** is an unofficial, unlicensed clone of [the original Pac-Man](https://en.wikipedia.org/wiki/Pac-Man) and Puckman and their sequels and imitators.
 
-MyMan uses [Ncurses](https://terminalroot.com/tags#ncurses) to *design* the game environment. It is possible to play it on [GNU](https://terminalroot.com/tags#gnu)/[Linux](https://terminalroot.com/tags#linux), [Windows](https://terminalroot.com/tags#windows), [macOS](https://terminalroot.com/tags#macos) and among others.
+MyMan uses [Ncurses](https://en.terminalroot.com.br/tags#ncurses) to *design* the game environment. It is possible to play it on [GNU](https://en.terminalroot.com.br/tags#gnu)/[Linux](https://en.terminalroot.com.br/tags#linux), [Windows](https://en.terminalroot.com.br/tags#windows), [macOS](https://en.terminalroot.com.br/tags#macos) and among others.
 
 On Windows you will need the [PDCurses](https://pdcurses.org/) library.
 

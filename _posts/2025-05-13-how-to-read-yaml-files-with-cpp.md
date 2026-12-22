@@ -13,9 +13,9 @@ tags:
 
 ---
 
-`yaml-cpp` is a parser for YAML with [C++](https://terminalroot.com/tags#cpp).
+`yaml-cpp` is a parser for YAML with [C++](https://en.terminalroot.com.br/tags#cpp).
 
-With it you can read YAML files quickly through [C++](https://terminalroot.com/cpp) code.
+With it you can read YAML files quickly through [C++](https://en.terminalroot.com.br/cpp) code.
 
 
 <!-- SQUARE - GAMES ROOT -->
@@ -31,7 +31,7 @@ data-ad-slot="5351066970"></ins>
 ---
 
 ## Installation
-To install, just clone with [git](https://terminalroot.com/tags#git), compile and install with [CMake](https://terminalroot.com/tags#cmake), run the commands below:
+To install, just clone with [git](https://en.terminalroot.com.br/tags#git), compile and install with [CMake](https://en.terminalroot.com.br/tags#cmake), run the commands below:
 
 {% highlight bash %}
 git clone https://github.com/jbeder/yaml-cpp
@@ -138,7 +138,7 @@ int main(){
     return EXIT_SUCCESS;
 }
 {% endhighlight %}
-> Remember that in this example I used [std::println](https://terminalroot.com/how-to-install-gcc-14-and-use-cpp23/) instead of `iostream`.
+> Remember that in this example I used [std::println](https://en.terminalroot.com.br/how-to-install-gcc-14-and-use-cpp23/) instead of `iostream`.
 
 Compile using the flag for `yaml-cpp`:
 {% highlight bash %}

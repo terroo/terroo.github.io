@@ -18,7 +18,7 @@ tags:
 + Colorful progress bar
 + Estimated remaining time
 + Elapsed time tracking
-+ Works with [MSVC](https://terminalroot.com/how-to-compile-with-msvc-via-command-line/), [Clang](https://terminalroot.com/tags#clang), and [GCC](https://terminalroot.com/tags#gcc)
++ Works with [MSVC](https://en.terminalroot.com.br/how-to-compile-with-msvc-via-command-line/), [Clang](https://en.terminalroot.com.br/tags#clang), and [GCC](https://en.terminalroot.com.br/tags#gcc)
 + Written in C99 with minimal dependencies
 
 ---

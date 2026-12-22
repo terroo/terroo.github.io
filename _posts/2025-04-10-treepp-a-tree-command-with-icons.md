@@ -15,7 +15,7 @@ tags:
 
 ---
 
-I created another command with Modern [C++](https://terminalroot.com/tags#cpp) just to pass the time. It's another tree option, but with icons =)
+I created another command with Modern [C++](https://en.terminalroot.com.br/tags#cpp) just to pass the time. It's another tree option, but with icons =)
 
 ---
 

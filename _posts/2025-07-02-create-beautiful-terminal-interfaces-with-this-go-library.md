@@ -15,11 +15,11 @@ tags:
 
 ---  
 
-One of the things that has always fascinated me is terminal utilities, whether in [CLI](https://terminalroot.com/tags#cli) mode or [TUI](https://terminalroot.com/tags#tui). It’s no coincidence this blog has its name 😃.  
+One of the things that has always fascinated me is terminal utilities, whether in [CLI](https://en.terminalroot.com.br/tags#cli) mode or [TUI](https://en.terminalroot.com.br/tags#tui). It’s no coincidence this blog has its name 😃.  
 
 And one of the coolest libraries out there is **Charmbracelet Bubbles**.  
 
-I’ve been testing it for a few years, but this year I decided to actually learn it. Even though I do a lot with [C++](https://terminalroot.com/tags#cpp), Bubbles is for [Go](https://terminalroot.com/tags#go), and I still need to mature my Golang skills. That’s one of the reasons I created this [series](https://terminalroot.com.br/tags#series-go) on the blog—I’ll be using it frequently for quick references! 😎  
+I’ve been testing it for a few years, but this year I decided to actually learn it. Even though I do a lot with [C++](https://en.terminalroot.com.br/tags#cpp), Bubbles is for [Go](https://en.terminalroot.com.br/tags#go), and I still need to mature my Golang skills. That’s one of the reasons I created this [series](https://terminalroot.com.br/tags#series-go) on the blog—I’ll be using it frequently for quick references! 😎  
 
 **Bubbles** is a collection of TUI components that makes building terminal interfaces easier with reactive logic and an attractive visual design.  
 

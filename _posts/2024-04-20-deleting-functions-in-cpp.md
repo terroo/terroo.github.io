@@ -12,7 +12,7 @@ tags:
 
 ---
 
-In [C++](https://terminalroot.com/tags#cpp), the `delete` keyword is used in two different situations, depending on the context:
+In [C++](https://en.terminalroot.com.br/tags#cpp), the `delete` keyword is used in two different situations, depending on the context:
 
 ### 1. `delete` operator can be used to free dynamically allocated memory:
 > When you dynamically allocate memory using `new`, you need to free that memory when you no longer need it to avoid memory leaks. The `delete` operator is used to free dynamically allocated memory. On the other hand, for automatic use, you can (and should always use) [smart pointers](https://en.cppreference.com/book/intro/smart_pointers).

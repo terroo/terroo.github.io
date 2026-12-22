@@ -15,13 +15,13 @@ tags:
 
 Several times we need to convert our data to manipulate it in the desired way and even to make it difficult to display when necessary.
 
-For development purposes, it's good to have something ready to go faster, so I created a single `convert.hpp` file with a [Union](https://terminalroot.com/how-to-use-unions-in-cpp/) which has the member functions for this.
+For development purposes, it's good to have something ready to go faster, so I created a single `convert.hpp` file with a [Union](https://en.terminalroot.com.br/how-to-use-unions-in-cpp/) which has the member functions for this.
 
-I really don't like to fill the code with comments, because programmers know how to read the code of the [programming language](https://terminalroot.com/hello-world-in-25-programming-languages-proposal-docs-and-links/) that it is acquainted.
+I really don't like to fill the code with comments, because programmers know how to read the code of the [programming language](https://en.terminalroot.com.br/hello-world-in-25-programming-languages-proposal-docs-and-links/) that it is acquainted.
 
 However, I will inform some things in the code to make it easier to read and if you want to increment something, it will be easier, they are:
 
-+ Use `union` instead of `class` or `struct` for performance reasons as we saw [in this article](https://terminalroot.com/how-to-use-unions-in-cpp/);
++ Use `union` instead of `class` or `struct` for performance reasons as we saw [in this article](https://en.terminalroot.com.br/how-to-use-unions-in-cpp/);
 + I've assigned `static` so we don't need an instance and can be used more easily with the `::` operator;
 + I didn't enter `namespace`, because `static` itself will allow a *scope*;
 + Although the default for **classes**, **unions** and **structs** is to have capitalized names, I didn't use them because I think that, *typographically* in this case it's more pleasant;

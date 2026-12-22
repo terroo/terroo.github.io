@@ -17,14 +17,14 @@ tags:
 
 `assert` is a macro or function used to check conditions that *should* be true at runtime. If the condition fails, the program usually exits, and an error message is displayed. It is a useful tool for debugging, ensuring that certain conditions are met during development.
 
-## Using `assert` in [C++](https://terminalroot.com/tags#cpp) and [C](https://terminalroot.com/tags#clanguage)
+## Using `assert` in [C++](https://en.terminalroot.com.br/tags#cpp) and [C](https://en.terminalroot.com.br/tags#clanguage)
 
-In [C++](https://terminalroot.com/tags#cpp) and [C](https://terminalroot.com/tags#clanguage), `assert` is a macro defined in the header `<cassert>` (C++) or `<assert.h>` (C). It is primarily used to validate assumptions at runtime and can be disabled in production code by defining the `NDEBUG` macro.
+In [C++](https://en.terminalroot.com.br/tags#cpp) and [C](https://en.terminalroot.com.br/tags#clanguage), `assert` is a macro defined in the header `<cassert>` (C++) or `<assert.h>` (C). It is primarily used to validate assumptions at runtime and can be disabled in production code by defining the `NDEBUG` macro.
 
 + **Performance**: `assert` should be used primarily for debugging. In production code, it is common to disable it to improve performance.
 + **Error Messages**: Whenever possible, provide a descriptive message to facilitate debugging, especially in large projects.
 
-+ **Exceptions**: For critical validations, consider using exceptions (in [C++](https://terminalroot.com/tags#cpp) or [Python](https://terminalroot.com/tags#python)) or manual checks that are never disabled.
++ **Exceptions**: For critical validations, consider using exceptions (in [C++](https://en.terminalroot.com.br/tags#cpp) or [Python](https://en.terminalroot.com.br/tags#python)) or manual checks that are never disabled.
 
 
 <!-- SQUARE - GAMES ROOT -->
@@ -86,7 +86,7 @@ The operation is the same as in the C++ example, since `assert` in C is also use
 
 ---
 
-## Using `assert` in [Python](https://terminalroot.com/tags#python)
+## Using `assert` in [Python](https://en.terminalroot.com.br/tags#python)
 In Python, `assert` is a native language statement that works in a similar way. If the condition is false, an `AssertionError` exception is thrown. As in C/C++, `asserts` can be disabled in the production environment using the `-O` flag (optimize, `python -O script.py`) when running the script.
 
 {% highlight python %}
@@ -104,4 +104,4 @@ In this example: `assert b != 0` checks if `b` is non-zero. If `y` is zero, an `
 
 ---
 
-There are many implementations of `assert` mainly in [software that does unit testing](https://terminalroot.com/unit-test-and-benchmark-for-modern-cpp-with-catch2/), it is a powerful tool to avoid failures!
+There are many implementations of `assert` mainly in [software that does unit testing](https://en.terminalroot.com.br/unit-test-and-benchmark-for-modern-cpp-with-catch2/), it is a powerful tool to avoid failures!

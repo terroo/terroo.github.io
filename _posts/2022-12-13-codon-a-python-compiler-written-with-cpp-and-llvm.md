@@ -14,17 +14,17 @@ tags:
 
 ---
 
-**Codon** is a high-performance [Python](https://terminalroot.com/tags#python) compiler that compiles Python code to native machine code without any runtime overhead.
+**Codon** is a high-performance [Python](https://en.terminalroot.com.br/tags#python) compiler that compiles Python code to native machine code without any runtime overhead.
 
-The compiler was written with [C++](https://terminalroot.com/tags#cpp) and uses [LLVM](https://terminalroot.com/tags#llvm) as the final assembly code optimizer. Unlike Python, Codon supports native multithreading, which can lead to even greater speedups.
+The compiler was written with [C++](https://en.terminalroot.com.br/tags#cpp) and uses [LLVM](https://en.terminalroot.com.br/tags#llvm) as the final assembly code optimizer. Unlike Python, Codon supports native multithreading, which can lead to even greater speedups.
 
 ---
 
 # Installation
-You can compile Codon on your own machine, however there are precompiled binaries for [Linux](https://terminalroot.com/tags#linux) and [macOS](https://terminalroot.com /tags#macos).
+You can compile Codon on your own machine, however there are precompiled binaries for [Linux](https://en.terminalroot.com.br/tags#linux) and [macOS](https://en.terminalroot.com.br /tags#macos).
 
 In the case of Linux just run this command below:
-> You must have [cURL](https://terminalroot.com/using-curl-with-cpp/) installed.
+> You must have [cURL](https://en.terminalroot.com.br/using-curl-with-cpp/) installed.
 
 {% highlight bash %}
 /bin/bash -c "$(curl -fsSL https://exaloop.io/install.sh)"
@@ -44,7 +44,7 @@ codon --version
 ---
 
 # Usage
-Suppose you have this code [Python](https://terminalroot.com/tags#python) which is a *Fibonacci* function, you can interpret the code with Codon itself:
+Suppose you have this code [Python](https://en.terminalroot.com.br/tags#python) which is a *Fibonacci* function, you can interpret the code with Codon itself:
 {% highlight python %}
 def fib(n):
     a, b = 0, 1
@@ -66,7 +66,7 @@ codon build -release -exe fib.py
 ./fib
 {% endhighlight %}
 
-You can still compile with [LLVM] optimization(https://terminalroot.com/tags#llvm)
+You can still compile with [LLVM] optimization(https://en.terminalroot.com.br/tags#llvm)
 {% highlight bash %}
 codon build -release -llvm fib.py
 ./fib

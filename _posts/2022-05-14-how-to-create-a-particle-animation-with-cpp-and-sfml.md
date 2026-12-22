@@ -32,9 +32,9 @@ data-ad-slot="5351066970"></ins>
 ---
 
 # Install the dependencies
-+ [git](https://terminalroot.com/tags#git)
-+ [gcc/g++](https://terminalroot.com/tags#gcc)
-+ [GNU Make](https://terminalroot.com/tags#make)
++ [git](https://en.terminalroot.com.br/tags#git)
++ [gcc/g++](https://en.terminalroot.com.br/tags#gcc)
++ [GNU Make](https://en.terminalroot.com.br/tags#make)
 + [SFML](https://sfml-dev.org/)
 
 ---

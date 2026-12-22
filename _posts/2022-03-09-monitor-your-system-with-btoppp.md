@@ -13,15 +13,15 @@ tags:
 
 ---
 
-**btop++** or simply **btop** is another system monitor via [terminal](https://terminalroot.com/tags#terminal). Similar to some others that we have already published like: [gotop](https://terminalroot.com/install-gotop-a-graphical-terminal-system-monitor/), the difference is that it is written in [C++](https://terminalroot.com/cpp), that is, has better performance.
+**btop++** or simply **btop** is another system monitor via [terminal](https://en.terminalroot.com.br/tags#terminal). Similar to some others that we have already published like: [gotop](https://en.terminalroot.com.br/install-gotop-a-graphical-terminal-system-monitor/), the difference is that it is written in [C++](https://en.terminalroot.com.br/cpp), that is, has better performance.
 
 # Installation
-To install you will need a compiler for [C++](https://terminalroot.com/tags#cpp), for example [g++](https://gcc.gnu.org/):
+To install you will need a compiler for [C++](https://en.terminalroot.com.br/tags#cpp), for example [g++](https://gcc.gnu.org/):
 {% highlight sh %}
 sudo apt install g++
 {% endhighlight %}
 
-Then, just clone and compile [Makefile](https://terminalroot.com/how-to-create-a-makefile/):
+Then, just clone and compile [Makefile](https://en.terminalroot.com.br/how-to-create-a-makefile/):
 {% highlight sh %}
 https://github.com/aristocratos/btop
 cd btop

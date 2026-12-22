@@ -11,18 +11,18 @@ tags:
 
 ---
 
-[GNU Octave](https://octave.org/) is [free software](https://terminalroot.com/tags#freesoftware) written with [C++](https://terminalroot.com/tags#cpp) intended for carrying out numerical calculations and simulations.
+[GNU Octave](https://octave.org/) is [free software](https://en.terminalroot.com.br/tags#freesoftware) written with [C++](https://en.terminalroot.com.br/tags#cpp) intended for carrying out numerical calculations and simulations.
 
 It is often used as an open source alternative to [MATLAB](https://en.wikipedia.org/wiki/MATLAB), being compatible with the MATLAB programming language and providing a wide range of functionality for numerical analysis and computation. scientific.
 
-It has several integrated tools for plotting and 2D/3D visualization. It is available for [Windows](https://terminalroot.com/tags#windows), [macOS](https://terminalroot.com/tags#macos), [GNU/Linux](https://terminalroot.com/tags#gnulinux) and [BSD](https://terminalroot.com/tags#bsd).
+It has several integrated tools for plotting and 2D/3D visualization. It is available for [Windows](https://en.terminalroot.com.br/tags#windows), [macOS](https://en.terminalroot.com.br/tags#macos), [GNU/Linux](https://en.terminalroot.com.br/tags#gnulinux) and [BSD](https://en.terminalroot.com.br/tags#bsd).
 
 ---
 
 # Installation
 To install GNU Octave you can use your operating system's package manager or download the binary and run, or install, it manually.
 
-Example for recent versions of [Ubuntu](https://terminalroot.com/tags#ubuntu):
+Example for recent versions of [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu):
 {% highlight bash %}
 sudo apt install octave
 {% endhighlight %}
@@ -32,7 +32,7 @@ For other systems or distributions see the [GNU Octave download page](https://oc
 ---
 
 # Usage
-After installing, you can open octave graphically or via [command line](https://terminalroot.com/tags#commands). When running just the command below, a subshell will be launched that will interpret the GNU Octave commands after typing it and pressing enter:
+After installing, you can open octave graphically or via [command line](https://en.terminalroot.com.br/tags#commands). When running just the command below, a subshell will be launched that will interpret the GNU Octave commands after typing it and pressing enter:
 {% highlight bash %}
 octave
 {% endhighlight %}
@@ -54,7 +54,7 @@ The interface is very intuitive and you can use the tabs in the bottom right cor
 + **Variable editor**
 + **Editor**
 
-A basic example of use would be to create a graph that will display `y` as a function of `x`, using the *Command Window* or directly in the [terminal](https://terminalroot.com/tags#terminal) subshell:
+A basic example of use would be to create a graph that will display `y` as a function of `x`, using the *Command Window* or directly in the [terminal](https://en.terminalroot.com.br/tags#terminal) subshell:
 {% highlight python %}
 x = linspace(0, 2*pi, 100);
 y = sin(x);

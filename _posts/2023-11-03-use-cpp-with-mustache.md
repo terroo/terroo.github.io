@@ -14,9 +14,9 @@ tags:
 
 ---
 
-**Mustache** is a web template system with implementations available for several [programming languages](https://terminalroot.com/hello-world-in-25-programming-languages-proposal-docs-and-links/), including [C++]( https://terminalroot.com/tags#cpp).
+**Mustache** is a web template system with implementations available for several [programming languages](https://en.terminalroot.com.br/hello-world-in-25-programming-languages-proposal-docs-and-links/), including [C++]( https://en.terminalroot.com.br/tags#cpp).
 
-Mustache is described as a logicless system because it does not have any control flow instructions, however, both looping and conditional evaluation can be achieved using section tag processing lists and anonymous functions ([lambdas](https://terminalroot.com/10-examples-of-using-lambda-functions-in-cpp/)).
+Mustache is described as a logicless system because it does not have any control flow instructions, however, both looping and conditional evaluation can be achieved using section tag processing lists and anonymous functions ([lambdas](https://en.terminalroot.com.br/10-examples-of-using-lambda-functions-in-cpp/)).
 
 ## Supported Features
 This library supports all current Mustache features:

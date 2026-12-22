@@ -18,7 +18,7 @@ tags:
 
 `bible-tui` is a command-line utility that displays dynamic or selected Bible verses with different borders and color themes.  
 
-Built with [C++20](https://terminalroot.com/tags#cpp) and available in: English and **Portuguese**.  
+Built with [C++20](https://en.terminalroot.com.br/tags#cpp) and available in: English and **Portuguese**.  
 
 
 <!-- SQUARE - GAMES ROOT -->

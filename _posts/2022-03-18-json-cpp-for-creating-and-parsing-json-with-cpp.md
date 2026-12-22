@@ -13,10 +13,10 @@ tags:
 
 ---
 
-**JSON C++** is a utility for [Modern C++](https://terminalroot.com/tags#cpp) to create and read [JSON](https://terminalroot.com/view-json-interactively-from-the-terminal/) files.
+**JSON C++** is a utility for [Modern C++](https://en.terminalroot.com.br/tags#cpp) to create and read [JSON](https://en.terminalroot.com.br/view-json-interactively-from-the-terminal/) files.
 
 # Installation
-Make sure you already have [Git](https://terminalroot.com/tags#git), [GCC](https://terminalroot.com/tags#gcc) or [Clang](https://terminalroot.com/tags#clang), [CMake](https://terminalroot.com/tags#cmake), [GNU Make](https://terminalroot.com/tags#make) installed on your system.
+Make sure you already have [Git](https://en.terminalroot.com.br/tags#git), [GCC](https://en.terminalroot.com.br/tags#gcc) or [Clang](https://en.terminalroot.com.br/tags#clang), [CMake](https://en.terminalroot.com.br/tags#cmake), [GNU Make](https://en.terminalroot.com.br/tags#make) installed on your system.
 
 Then clone, build and install with the following commands:
 {% highlight sh %}

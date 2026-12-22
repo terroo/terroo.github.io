@@ -13,7 +13,7 @@ tags:
 
 ---
 
-In [C++](https://terminalroot.com/tags#cpp) a class can be declared within the scope of another class, this practice is known as: "*nested classes*".
+In [C++](https://en.terminalroot.com.br/tags#cpp) a class can be declared within the scope of another class, this practice is known as: "*nested classes*".
 
 Nested classes are considered to be within the scope of the enclosing class and are available for use within that scope. To refer to a nested class from a scope other than its immediate enclosing scope, you must use a fully qualified name.
 

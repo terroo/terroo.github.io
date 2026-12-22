@@ -18,7 +18,7 @@ It is commonly found on Unix-like systems and in functions such as a file synchr
 
 **Rsync** is open source under the terms of the GNU GPL Version 2.
 
-To install Rsync on your [Distro](https://terminalroot.com/tags#distros), examples:
+To install Rsync on your [Distro](https://en.terminalroot.com.br/tags#distros), examples:
 
 {% highlight sh %}
 emerge rsync # Gentoo, Funtoo, ...
@@ -149,7 +149,7 @@ total size is 45  speedup is 0.07
 ---
 
 ## 07. Copied with wildcards
-We know that you can use `*` to copy **glob** style, which is not [regex](https://terminalroot.com/30-examples-of-the-sed-command-with-regex/). So to copy only the txt files from the remote root directory.
+We know that you can use `*` to copy **glob** style, which is not [regex](https://en.terminalroot.com.br/30-examples-of-the-sed-command-with-regex/). So to copy only the txt files from the remote root directory.
 
 Remembering that the directory will not be created.
 {% highlight sh %}

@@ -15,11 +15,11 @@ tags:
 ---
 
 # Introduction
-[Dear ImGui](https://terminalroot.com/how-to-create-graphical-interfaces-with-dear-imgui-and-sfml/), in short, for those who don't know it yet, it creates immediate mode.
+[Dear ImGui](https://en.terminalroot.com.br/how-to-create-graphical-interfaces-with-dear-imgui-and-sfml/), in short, for those who don't know it yet, it creates immediate mode.
 
 This means that you don't create graphical interfaces from scratch with Dear ImGui. It uses a library that has graphical windows and overlays its widgets on that window to facilitate changes and configurations without having to leave the screen you are on.
 
-To focus on implementing ImGui in [SDL2](https://terminalroot.com/tags#sdl2), let's reuse that basic code we used [in this article](https://terminalroot.com/how-to-transform-your-games-into-c-cpp-for-the-web-with-emscripten-sdl2/) from SDL2!
+To focus on implementing ImGui in [SDL2](https://en.terminalroot.com.br/tags#sdl2), let's reuse that basic code we used [in this article](https://en.terminalroot.com.br/how-to-transform-your-games-into-c-cpp-for-the-web-with-emscripten-sdl2/) from SDL2!
 
 Let's start!
 
@@ -65,7 +65,7 @@ rm -rf imgui/
 ---
 
 # 02. Basic code
-Let's use the code made in the previous video: [How to Install SDL2 on Windows and Linux to Create C/C++ Games and First Steps](https://terminalroot.com/how-to-transform-your-games-into-c-cpp-for-the-web-with-emscripten-sdl2/).
+Let's use the code made in the previous video: [How to Install SDL2 on Windows and Linux to Create C/C++ Games and First Steps](https://en.terminalroot.com.br/how-to-transform-your-games-into-c-cpp-for-the-web-with-emscripten-sdl2/).
 > **Note: Download the image available in the other article**
 
 > `vim main.cpp`:

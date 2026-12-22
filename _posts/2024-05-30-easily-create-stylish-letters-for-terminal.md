@@ -14,7 +14,7 @@ tags:
 
 ---
 
-**tdfgo**, initials for "**T**he**D**raw **F**ont renderer in **Go**", that is, it is a: Stylish font renderer in [terminal](https://terminalroot.com/tags#terminal) made with the programming language: [Go](https://terminalroot.com/tags#go)
+**tdfgo**, initials for "**T**he**D**raw **F**ont renderer in **Go**", that is, it is a: Stylish font renderer in [terminal](https://en.terminalroot.com.br/tags#terminal) made with the programming language: [Go](https://en.terminalroot.com.br/tags#go)
 
 This utility was inspired by the CLI utility [tdfiglet](https://github.com/tat3r/tdfiglet).
 
@@ -31,7 +31,7 @@ data-ad-slot="5351066970"></ins>
 ---
 
 # Installation
-To install, you need to have the language [Go](https://terminalroot.com/tags#go) installed on your system and [Git](https://terminalroot.com/tags#git).
+To install, you need to have the language [Go](https://en.terminalroot.com.br/tags#go) installed on your system and [Git](https://en.terminalroot.com.br/tags#git).
 
 After that, simply clone and compile with the commands below:
 

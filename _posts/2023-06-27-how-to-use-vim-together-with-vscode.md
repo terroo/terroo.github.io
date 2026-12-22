@@ -14,9 +14,9 @@ tags:
 
 ---
 
-If you are one of those people who like [Vim](https://terminalroot.com/tags#vim), but at the same time I really like [VSCode](https://terminalroot.com/tags#vscode), then this article is for you!
+If you are one of those people who like [Vim](https://en.terminalroot.com.br/tags#vim), but at the same time I really like [VSCode](https://en.terminalroot.com.br/tags#vscode), then this article is for you!
 
-**VSCodeVim** is an extension for VSCode that makes it possible for you to use [Vim shortcuts](https://terminalroot.com/100-tips-for-the-vim-editor/) and commands inside VSCode!
+**VSCodeVim** is an extension for VSCode that makes it possible for you to use [Vim shortcuts](https://en.terminalroot.com.br/100-tips-for-the-vim-editor/) and commands inside VSCode!
 
 ---
 
@@ -38,7 +38,7 @@ Vim commands will also be available, examples:
 
 # Creating your mappings
 To create your mappings:
-+ type `Ctrl + Shift + p` or if you are on [macOS](https://terminalroot.com/tags#macos), type `CMD + Shift + p`
++ type `Ctrl + Shift + p` or if you are on [macOS](https://en.terminalroot.com.br/tags#macos), type `CMD + Shift + p`
 + Type: `preferences`
 + Select the option: `Open User Settings` type: `Vim`
 + Click on `Vim` and scroll down and click on the option: `Edit in settings.json`(Vim: Command Line Mode Key Bindings)

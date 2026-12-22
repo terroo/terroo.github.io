@@ -14,7 +14,7 @@ tags:
 
 ---
 
-**Kabmat** is a command line software written in [C++](https://terminalroot.com/tags#cpp) that uses the [ncurses](https://terminalroot.com/tags#ncurses) that facilitates the management of Kanban boards.
+**Kabmat** is a command line software written in [C++](https://en.terminalroot.com.br/tags#cpp) that uses the [ncurses](https://en.terminalroot.com.br/tags#ncurses) that facilitates the management of Kanban boards.
 
 Kanban is a style of organizing and executing tasks in real time, that is, it avoids the famous: procrastination, in short it would be:
 > Scheduled? Knife!
@@ -26,7 +26,7 @@ Kabmat coupled with the terminal, which is easy to access, makes it even easier 
 ---
 
 # Installation
-You will need the following dependencies: [git](https://terminalroot.com/tags#git), [make](https://terminalroot.com/tags#make) and [gcc/g++]( https://terminalroot.com/tags#gcc).
+You will need the following dependencies: [git](https://en.terminalroot.com.br/tags#git), [make](https://en.terminalroot.com.br/tags#make) and [gcc/g++]( https://en.terminalroot.com.br/tags#gcc).
 
 After having all the dependencies, clone the repository, compile and install with the commands:
 
@@ -55,7 +55,7 @@ kabmat
 
 Press keys on your keyboard to:
 + `c` → Create a new frame,
-+ `i` → To enter the insert mode(`INSERT`, style [Vim](https://terminalroot.com/tags#vim) and write the name of your quadroi and save with [ENTER].
++ `i` → To enter the insert mode(`INSERT`, style [Vim](https://en.terminalroot.com.br/tags#vim) and write the name of your quadroi and save with [ENTER].
 + `d` → And then to
 + Use the `j`, `k`, `l` and `h` keys to move one frame.
 + `d` → to delete

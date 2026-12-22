@@ -16,8 +16,8 @@ tags:
 
 OnWorks is a free hosting provider that lets you run a Desktop Environment just using your web browser.
 
-You can choose from several [distros](https://terminalroot.com/tags#distros) such as:
-[CentOS](https://terminalroot.com/take-multiple-free-red-hat-linux-courses/), Fedora , [Ubuntu](https://terminalroot.com/tags#ubuntu), Zorin OS and others.
+You can choose from several [distros](https://en.terminalroot.com.br/tags#distros) such as:
+[CentOS](https://en.terminalroot.com.br/take-multiple-free-red-hat-linux-courses/), Fedora , [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu), Zorin OS and others.
 
 
 <!-- SQUARE - GAMES ROOT -->

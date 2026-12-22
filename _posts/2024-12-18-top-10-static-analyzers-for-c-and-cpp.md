@@ -14,9 +14,9 @@ tags:
 
 ---
 
-With [software development](https://terminalroot.com/tags#development) becoming increasingly complex, ensuring code quality and security is essential.
+With [software development](https://en.terminalroot.com.br/tags#development) becoming increasingly complex, ensuring code quality and security is essential.
 
-In languages such as [C](https://terminalroot.com/tags#linguagemc) and [C++](https://terminalroot.com/tags#cpp), which offer high performance but also require special care due to manual memory management and the possibility of subtle errors, the use of static analyzers has become an indispensable practice.
+In languages such as [C](https://en.terminalroot.com.br/tags#linguagemc) and [C++](https://en.terminalroot.com.br/tags#cpp), which offer high performance but also require special care due to manual memory management and the possibility of subtle errors, the use of static analyzers has become an indispensable practice.
 
 These tools help identify bugs, vulnerabilities and style issues even before the program is executed, saving time, effort and, most importantly, avoiding critical failures in production.
 

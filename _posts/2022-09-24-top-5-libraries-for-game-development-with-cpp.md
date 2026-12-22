@@ -11,7 +11,7 @@ tags:
 
 ![{{ page.title }}]({{ page.image }} '{{ page.description }}')
 
-Today we are going to know 5 libraries for [Game Development](https://terminalroot.com/tags#gamedev) with [C++](https://terminalroot.com/tags#cpp).
+Today we are going to know 5 libraries for [Game Development](https://en.terminalroot.com.br/tags#gamedev) with [C++](https://en.terminalroot.com.br/tags#cpp).
 
 These libraries have classes that make it easier for the programmer to write code in relation to: listening for user input events, creating objects, adding extra resources, and so on.
 
@@ -20,7 +20,7 @@ These libraries have classes that make it easier for the programmer to write cod
 # 05. Oxygine
 ![Oxygine](/assets/img/gamedev/oxygine.jpg) 
 
-Oxygine is a [C++](https://terminalroot.com/tags#cpp) library for creating 2D games for the platforms: iOS, Android, [Windows](https://terminalroot.com/tags#windows), [Linux](https://terminalroot.com/tags#linux) and [macOS](https://terminalroot.com/tags#macos).
+Oxygine is a [C++](https://en.terminalroot.com.br/tags#cpp) library for creating 2D games for the platforms: iOS, Android, [Windows](https://en.terminalroot.com.br/tags#windows), [Linux](https://en.terminalroot.com.br/tags#linux) and [macOS](https://en.terminalroot.com.br/tags#macos).
 
 It is completely free and open source, licensed under the terms of the MIT License.
 
@@ -86,7 +86,7 @@ It is used by popular video playback software, emulators and games, including Va
 
 SDL works across platforms: Windows, macOS, Linux, iOS and Android, as well as others.
 
-It is written in [C](https://terminalroot.com/tags#languagec), works natively with C++, and bindings are available for many other .
+It is written in [C](https://en.terminalroot.com.br/tags#languagec), works natively with C++, and bindings are available for many other .
 
 It is distributed under the zlib license.
 
@@ -101,7 +101,7 @@ For more information about SDL, access the website: <https://libsdl.org> or the 
 
 **SFML (Simple and Fast Multimedia Library)** is a portable, easy-to-use library for multimedia programming and *2D game development*.
 
-It is written in C++ with available bindings for several other programming languages, including: [C](https://terminalroot.com/tags#langenmaier), D, [Python](https://terminalroot.com/tags#python), [Ruby](https://terminalroot.com/tags#ruby), OCaml, [Lua](https://terminalroot.com/tags#lua), .Net, [Go](https://terminalroot.com/tags#go) and many others.
+It is written in C++ with available bindings for several other programming languages, including: [C](https://en.terminalroot.com.br/tags#langenmaier), D, [Python](https://en.terminalroot.com.br/tags#python), [Ruby](https://en.terminalroot.com.br/tags#ruby), OCaml, [Lua](https://en.terminalroot.com.br/tags#lua), .Net, [Go](https://en.terminalroot.com.br/tags#go) and many others.
 
 > It can be thought of as an Object Oriented alternative to SDL.
 

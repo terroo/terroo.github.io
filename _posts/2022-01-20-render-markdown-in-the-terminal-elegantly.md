@@ -13,7 +13,7 @@ tags:
 
 ---
 
-**Glow** is a terminal-based [markdown](https://terminalroot.com/tags#markdown) file reader designed from the ground up to enhance the beauty - and power - of [CLI](https ://terminalroot.com/tags#commands).
+**Glow** is a terminal-based [markdown](https://en.terminalroot.com.br/tags#markdown) file reader designed from the ground up to enhance the beauty - and power - of [CLI](https ://terminalroot.com/tags#commands).
 
 Use it to discover markdown files, read documentation directly from the command line, and store markdown files in your own private collection so you can read them on the go.
 
@@ -22,7 +22,7 @@ By the way, all stored data is end-to-end encrypted: only you can decrypt it.
 ---
 
 # Installation
-Glow is available for different operating systems and [distributions](https://terminalroot.com/tags#distros) [Linux](https://terminalroot.com/tags#linux), see the procedure accordingly with your case:
+Glow is available for different operating systems and [distributions](https://en.terminalroot.com.br/tags#distros) [Linux](https://en.terminalroot.com.br/tags#linux), see the procedure accordingly with your case:
 
 {% highlight sh %}
 # macOS or Linux
@@ -64,7 +64,7 @@ data-ad-slot="5351066970"></ins>
 (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
 
-If none of the above options are available on your system then compile using [Go](https://terminalroot.com/tags#go):
+If none of the above options are available on your system then compile using [Go](https://en.terminalroot.com.br/tags#go):
 {% highlight sh %}
 git clone https://github.com/charmbracelet/glow.git
 cd glow

@@ -14,9 +14,9 @@ tags:
 
 ---
 
-Who never forgot reserved names from [MySQL/MariaDB](https://terminalroot.com/tags#mysql) or typed them incorrectly? To significantly lessen these problems, there is the `mycli` command.
+Who never forgot reserved names from [MySQL/MariaDB](https://en.terminalroot.com.br/tags#mysql) or typed them incorrectly? To significantly lessen these problems, there is the `mycli` command.
 
-**mycli** is a terminal client for [MySQL](https://terminalroot.com/tags#mysql) with autocomplete and syntax highlighting.
+**mycli** is a terminal client for [MySQL](https://en.terminalroot.com.br/tags#mysql) with autocomplete and syntax highlighting.
 
 ---
 

@@ -13,12 +13,12 @@ tags:
 
 ![{{ page.title }}]({{ page.image }} '{{ page.description }}')
 
-**Spectrum** is a console-based music player written in [C++](https://terminalroot.com/tags#cpp) and with the [FTXUI](https://terminalroot.com/create-graphical-programs-in-terminal-with-ftxui/) library, that is, you will have a [TUI](https://terminalroot.com/tags#tui) environment to view graphically the frequency of each part of your song.
+**Spectrum** is a console-based music player written in [C++](https://en.terminalroot.com.br/tags#cpp) and with the [FTXUI](https://en.terminalroot.com.br/create-graphical-programs-in-terminal-with-ftxui/) library, that is, you will have a [TUI](https://en.terminalroot.com.br/tags#tui) environment to view graphically the frequency of each part of your song.
 
 ---
 
 # Installation
-First of all you will need the following dependencies, example for [Ubuntu](https://terminalroot.com/tags#ubuntu):
+First of all you will need the following dependencies, example for [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu):
 
 {% highlight bash %}
 sudo apt install build-essential libasound2-dev libavcodec-dev \
@@ -64,7 +64,7 @@ spectrum
 
 ---
 
-We made a video about the [FTXUI](https://terminalroot.com/create-graphical-programs-in-terminal-with-ftxui/) library which can be seen at the address below:
-## <https://terminalroot.com/create-graphical-programs-in-terminal-with-ftxui/>
+We made a video about the [FTXUI](https://en.terminalroot.com.br/create-graphical-programs-in-terminal-with-ftxui/) library which can be seen at the address below:
+## <https://en.terminalroot.com.br/create-graphical-programs-in-terminal-with-ftxui/>
 
 For more information about Spectrum visit the [repository on GitHub](https://github.com/v1nns/spectrum).

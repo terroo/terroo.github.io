@@ -13,14 +13,14 @@ tags:
 
 ---
 
-**PyScript** is a framework that allows users to create and run [Python](https://terminalroot.com/tags#python) in the browser using the HTML interface.
+**PyScript** is a framework that allows users to create and run [Python](https://en.terminalroot.com.br/tags#python) in the browser using the HTML interface.
 
 PyScript aims to provide users with a first-class programming language that has consistent style rules, is more expressive, and is easier to learn.
 
 ---
 
 # Installation
-To implement it is very easy, just include the CDN of [CSS](https://terminalroot.com/tags#css) and [JavaScript](https://terminalroot.com/tags#javascript) in your code [HTML](https://terminalroot.com/tags#html), example:
+To implement it is very easy, just include the CDN of [CSS](https://en.terminalroot.com.br/tags#css) and [JavaScript](https://en.terminalroot.com.br/tags#javascript) in your code [HTML](https://en.terminalroot.com.br/tags#html), example:
 
 {% highlight html %}
 <link rel="stylesheet" href="https://pyscript.net/alpha/pyscript.css" />

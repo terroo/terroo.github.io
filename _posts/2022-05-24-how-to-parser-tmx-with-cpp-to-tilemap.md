@@ -21,20 +21,20 @@ It's just a class that has a static member function (so no need to instantiate) 
 The only dependency is the **TinyXML2** which we will detail later.
 
 For more information about TinyXML2, see this post:
-## [How to parser XML with TinyXML2 C++](https://terminalroot.com/how-to-parser-xml-with-tinyxml2-cpp/)
+## [How to parser XML with TinyXML2 C++](https://en.terminalroot.com.br/how-to-parser-xml-with-tinyxml2-cpp/)
 
 ---
 
 # How to use parser
 To use it, you need to either install [TinyXML2](https://github.com/leethomason/tinyxml2) or use it without installing [in this repository](https://github.com/terroo/tinyxml2) in short that I did a *fork*.
 
-But the best option is to install it on your system. Below example of installation on [Ubuntu](https://terminalroot.com/tags#ubuntu) and derivatives:
+But the best option is to install it on your system. Below example of installation on [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu) and derivatives:
 
 {% highlight sh %}
 sudo apt install libtinyxml2-dev
 {% endhighlight %}
 
-Now just clone with your preferred version control, example with [Git](https://terminalroot.com/tags#git)
+Now just clone with your preferred version control, example with [Git](https://en.terminalroot.com.br/tags#git)
 
 {% highlight sh %}
 git clone https://github.com/terroo/loadtmx

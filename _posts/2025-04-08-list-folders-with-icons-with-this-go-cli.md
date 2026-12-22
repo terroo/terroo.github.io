@@ -14,24 +14,24 @@ tags:
 
 ---
 
-[gtree](https://github.com/kitagry/gtree) is a command similar to the `tree` command that works on any [operating system](https://terminalroot.com/tags#so), written in [Go](https://terminalroot.com/tags#go) and that [displays file icons](https://terminalroot.com/install-a-ls-command-that-shows-file-icons/).
+[gtree](https://github.com/kitagry/gtree) is a command similar to the `tree` command that works on any [operating system](https://en.terminalroot.com.br/tags#so), written in [Go](https://en.terminalroot.com.br/tags#go) and that [displays file icons](https://en.terminalroot.com.br/install-a-ls-command-that-shows-file-icons/).
 
 ---
 
 ## Installation
-First you need to have the [Go](https://terminalroot.com/tags#series-go) programming language installed on your system, examples of how to install Go:
+First you need to have the [Go](https://en.terminalroot.com.br/tags#series-go) programming language installed on your system, examples of how to install Go:
 
-[Windows](https://terminalroot.com/tags#windows)(with [WinGet](https://winget.run/pkg/GoLang/Go.1.19) in [PowerShell](https://terminalroot.com/tags#powershell)):
+[Windows](https://en.terminalroot.com.br/tags#windows)(with [WinGet](https://winget.run/pkg/GoLang/Go.1.19) in [PowerShell](https://en.terminalroot.com.br/tags#powershell)):
 {% highlight powershell %}
 winget install -e --id GoLang.Go.1.19
 {% endhighlight %}
 
-[macOS](https://terminalroot.com/tags#macos)(with [Brew](https://formulaeew.sh/formula/go)):
+[macOS](https://en.terminalroot.com.br/tags#macos)(with [Brew](https://formulaeew.sh/formula/go)):
 {% highlight bash %}
 brew install go
 {% endhighlight %}
 
-[Ubuntu](https://terminalroot.com/tags#ubuntu)(with APT):
+[Ubuntu](https://en.terminalroot.com.br/tags#ubuntu)(with APT):
 {% highlight bash %}
 sudo apt install golang-go
 {% endhighlight %}
@@ -96,7 +96,7 @@ For more information, access the [repository on GitHub](https://github.com/kitag
 ---
 
 ## See also:
-### [Install an ls that shows file icons](https://terminalroot.com/install-a-ls-command-that-shows-file-icons/)
+### [Install an ls that shows file icons](https://en.terminalroot.com.br/install-a-ls-command-that-shows-file-icons/)
 + <https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/tree>
 + <https://en.wikipedia.org/wiki/Tree_(command)>
 + <https://github.com/kddnewton/tree>

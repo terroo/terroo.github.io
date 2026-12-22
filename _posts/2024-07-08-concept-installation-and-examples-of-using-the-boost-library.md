@@ -13,7 +13,7 @@ tags:
 
 ---
 
-[Boost](https://www.boost.org/) is a set of libraries for the [C++](https://terminalroot.com/tags#cpp) programming language that provides support for tasks and structures such as linear algebra, pseudorandom number generation, multithreading, image processing, regular expressions and unit testing.
+[Boost](https://www.boost.org/) is a set of libraries for the [C++](https://en.terminalroot.com.br/tags#cpp) programming language that provides support for tasks and structures such as linear algebra, pseudorandom number generation, multithreading, image processing, regular expressions and unit testing.
 
 It contains **164 individual libraries** (as of version `1.76`).
 
@@ -22,14 +22,14 @@ All **Boost** libraries are licensed under the `Boost Software License`, designe
 Many of Boost's founders are on the C++ standards committee (so the Boost website is often seen as the C++ website), and several libraries created by Boost have been accepted for incorporation into C++ (Technical Report 1), such as:
 + smart pointers;
 + thread;
-+ [RegEx](https://terminalroot.com/how-to-remove-html-tags-in-c-and-cpp-with-regex/);
-+ [random](https://terminalroot.com/generating-random-numbers-with-cpp/);
++ [RegEx](https://en.terminalroot.com.br/how-to-remove-html-tags-in-c-and-cpp-with-regex/);
++ [random](https://en.terminalroot.com.br/generating-random-numbers-with-cpp/);
 + `ratio` and `std::tuple`;
-+ [std::filesystem](https://terminalroot.com/using-cpp-as-shell-script/);
-+ [std::any](https://terminalroot.com/use-modern-cpp-stdany-in-your-projects/);
-+ [std::optional](https://terminalroot.com/how-to-use-stdoptional-in-modern-cpp/);
-+ [std::variant](https://terminalroot.com/cpp-concepts-and-examples-about-stdlessequal-stdvariant-and-stdvisit/);
-+ [std::string_view](https://terminalroot.com/10-examples-of-using-stringview-in-cpp/)
++ [std::filesystem](https://en.terminalroot.com.br/using-cpp-as-shell-script/);
++ [std::any](https://en.terminalroot.com.br/use-modern-cpp-stdany-in-your-projects/);
++ [std::optional](https://en.terminalroot.com.br/how-to-use-stdoptional-in-modern-cpp/);
++ [std::variant](https://en.terminalroot.com.br/cpp-concepts-and-examples-about-stdlessequal-stdvariant-and-stdvisit/);
++ [std::string_view](https://en.terminalroot.com.br/10-examples-of-using-stringview-in-cpp/)
 And almost everything, in fact! 😃
 
 The Boost community emerged around 1998, when the first version of the standard was released.
@@ -57,7 +57,7 @@ data-ad-slot="5351066970"></ins>
 It is interesting to use package managers such as: [Winget](https://github.com/microsoft/winget-cli), however, the best option is to use [vcpkg](https://github.com/microsoft /vcpkg)
 
 #### Using vcpkg
-vcpkg is a popular package manager for [C++](https://terminalroot.com/tags#cpp) that makes it easy to install libraries, including Boost.
+vcpkg is a popular package manager for [C++](https://en.terminalroot.com.br/tags#cpp) that makes it easy to install libraries, including Boost.
 
 + Download and install vcpkg:
 Open PowerShell and run the following commands to download and configure vcpkg:
@@ -73,7 +73,7 @@ Install Boost using `vcpkg`, still in PowerShell, run the command to install Boo
 .\vcpkg install boost
 {% endhighlight %}
 
-Integrate vcpkg with your development environment. To use the libraries installed by vcpkg, you need to integrate vcpkg with your development environment. For [Visual Studio](https://terminalroot.com/the-32-best-ides-text-editors-for-cpp/), run:
+Integrate vcpkg with your development environment. To use the libraries installed by vcpkg, you need to integrate vcpkg with your development environment. For [Visual Studio](https://en.terminalroot.com.br/the-32-best-ides-text-editors-for-cpp/), run:
 
 {% highlight bash %}
 .\vcpkg integrate install
@@ -100,7 +100,7 @@ Configure the Boost path in your development environment (such as Visual Studio)
 ---
 
 ### In Ubuntu:
-To install the **Boost** library on [Ubuntu](https://terminalroot.com/tags#ubuntu) via *APT*, run these commands on your [terminal](https://terminalroot.com. br/tags#terminal):
+To install the **Boost** library on [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu) via *APT*, run these commands on your [terminal](https://terminalroot.com. br/tags#terminal):
 
 {% highlight bash %}
 sudo apt update
@@ -131,7 +131,7 @@ data-ad-slot="8549252987"></ins>
 ---
 
 ### 01. Clean up whitespace at the beginning and end of a string
-You know that ready-made [PHP](https://terminalroot.com/tags#php) function that you wish existed in STL? Yes, the one that removes white spaces, often used to process `input` from [HTML](https://terminalroot.com/tags#html)?
+You know that ready-made [PHP](https://en.terminalroot.com.br/tags#php) function that you wish existed in STL? Yes, the one that removes white spaces, often used to process `input` from [HTML](https://en.terminalroot.com.br/tags#html)?
 
 At Boost, you just include the *header*: `string.hpp` and use it, for example:
 
@@ -162,7 +162,7 @@ std::string s = boost::lexical_cast<std::string>(456);
 ---
 
 ## 03. Replaces all occurrences of one substring with another.
-Once again, the people at [web development](https://terminalroot.com/tags#web), love using this functionality. And this in Boost just includes the `#include <boost/algorithm/string.hpp>`:
+Once again, the people at [web development](https://en.terminalroot.com.br/tags#web), love using this functionality. And this in Boost just includes the `#include <boost/algorithm/string.hpp>`:
 
 {% highlight cpp %}
 std::string s = "Hello World";
@@ -173,7 +173,7 @@ boost::algorithm::replace_all(s, "World", "Boost");
 ---
 
 ## 04. Creates functions and functors through argument binding.
-If you still don't understand why **bind arguments**, I suggest reading [this article](https://terminalroot.com/cppdaily-episode002-stdbind-e-stdplaceholders-10-examples/).
+If you still don't understand why **bind arguments**, I suggest reading [this article](https://en.terminalroot.com.br/cppdaily-episode002-stdbind-e-stdplaceholders-10-examples/).
 
 {% highlight cpp %}
 auto f = boost::bind(std::plus<int>(), 1, 2);
@@ -186,4 +186,4 @@ Several software use Boost, including: [Asio](https://en.wikipedia.org/wiki/Asio
 
 ---
 
-The official Boost website address is: <https://www.boost.org> and the official Boost repository on [GitHub](https://terminalroot.com/tags#github) can be found at the following address: <https://github.com/boostorg/boost>. And more useful links: <https://boost-spirit.com/home/> and <https://en.wikipedia.org/wiki/Boost_(C%2B%2B_libraries)>.
+The official Boost website address is: <https://www.boost.org> and the official Boost repository on [GitHub](https://en.terminalroot.com.br/tags#github) can be found at the following address: <https://github.com/boostorg/boost>. And more useful links: <https://boost-spirit.com/home/> and <https://en.wikipedia.org/wiki/Boost_(C%2B%2B_libraries)>.

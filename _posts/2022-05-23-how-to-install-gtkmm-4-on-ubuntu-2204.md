@@ -17,7 +17,7 @@ tags:
 
 **gtkmm-4.0** has several new improvements and features.
 
-In this article we will see how to compile on [Ubuntu](https://terminalroot.com/tags#ubuntu) 22.04 .
+In this article we will see how to compile on [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu) 22.04 .
 > Before following this tutorial, check if version 4 is already available in the repository, as some distros already have it. But anyway, it will serve as a learning experience or for new versions! 😃
 
 ---
@@ -25,8 +25,8 @@ In this article we will see how to compile on [Ubuntu](https://terminalroot.com/
 # Dependencies
 Install build dependencies
 
-By default, GNOME uses [Meson](https://terminalroot.com/tags#meson), but in all packages there is an alternative to compile with [GNU Autotools](https://terminalroot.com/ tags#autotools), in this case we will compile everything with Autotools:
-> It's also good to have [gtkmm-3.0](https://terminalroot.com/tags#gtkmm) to solve other dependencies. In addition to [Gtk4](https://www.gtk.org/) .
+By default, GNOME uses [Meson](https://en.terminalroot.com.br/tags#meson), but in all packages there is an alternative to compile with [GNU Autotools](https://en.terminalroot.com.br/ tags#autotools), in this case we will compile everything with Autotools:
+> It's also good to have [gtkmm-3.0](https://en.terminalroot.com.br/tags#gtkmm) to solve other dependencies. In addition to [Gtk4](https://www.gtk.org/) .
 
 {% highlight sh %}
 sudo apt install build-essential git g++ autotools-dev libgtkmm-3.0-dev \
@@ -92,7 +92,7 @@ data-ad-slot="5351066970"></ins>
 
 # Compile and install [gtkmm-4.0](http://www.gtkmm.org/)
 
-Download and check the [hash](https://terminalroot.com/tags#hash)
+Download and check the [hash](https://en.terminalroot.com.br/tags#hash)
 {% highlight sh %}
 wget https://download.gnome.org/sources/gtkmm/4.6/gtkmm-4.6.1.tar.xz
 wget https://download.gnome.org/sources/gtkmm/4.6/gtkmm-4.6.1.sha256sum

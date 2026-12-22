@@ -18,12 +18,12 @@ tags:
 
 ---
 
-**Gradle** is a build automation tool based on [Groovy](https://groovy-lang.org/). It supports several programming languages: [C++](https://terminalroot.com/tags#cpp), [Kotlin](https://terminalroot.com/tags#kotlin), [JavaScript]( https://terminalroot.com/tags#javascript), [Scala](https://terminalroot.com/tags#scala), [Swift](https://terminalroot.com/tags#swift) and [Groovy](https://terminalroot.com/tags#groovy).
+**Gradle** is a build automation tool based on [Groovy](https://groovy-lang.org/). It supports several programming languages: [C++](https://en.terminalroot.com.br/tags#cpp), [Kotlin](https://en.terminalroot.com.br/tags#kotlin), [JavaScript]( https://en.terminalroot.com.br/tags#javascript), [Scala](https://en.terminalroot.com.br/tags#scala), [Swift](https://en.terminalroot.com.br/tags#swift) and [Groovy](https://en.terminalroot.com.br/tags#groovy).
 
 ---
 
 # Installation
-You can use your operating system's package manager to search and install, examples: [Windows](https://terminalroot.com/tags#windows)(`winget`, `choco`, ...), [macOS](`brew`), [GNU/Linux](https://terminalroot.com/tags#gnu)(`apt`, `pacman`, ...).
+You can use your operating system's package manager to search and install, examples: [Windows](https://en.terminalroot.com.br/tags#windows)(`winget`, `choco`, ...), [macOS](`brew`), [GNU/Linux](https://en.terminalroot.com.br/tags#gnu)(`apt`, `pacman`, ...).
 
 However, if you want to install binaries directly, just download the latest version directly from the [releases page](https://gradle.org/releases/), unzip, install, like this:
 > Taking as an example the most current version according to the publication date of this article: `8.1.1`.
@@ -40,7 +40,7 @@ Once installed, check if everything is right by running the command plus the arg
 gradle --version
 {% endhighlight %}
 
-For Windows users unzip and move to `C:/` drive and copy folder path `C:\gradle-8.1.1\bin` and add to **System Environment Variables**, then open [Powershell ](https://terminalroot.com/tags#powershell) or [Windows Terminal](https://terminalroot.com/tags#windows) even `CMD` and run the same command to see the version.
+For Windows users unzip and move to `C:/` drive and copy folder path `C:\gradle-8.1.1\bin` and add to **System Environment Variables**, then open [Powershell ](https://en.terminalroot.com.br/tags#powershell) or [Windows Terminal](https://en.terminalroot.com.br/tags#windows) even `CMD` and run the same command to see the version.
 
 ---
 
@@ -55,7 +55,7 @@ task hello {
 }
 {% endhighlight %}
 
-Now inside the same directory that `build.gradle` is in [terminal](https://terminalroot.com/tags#terminal) run the command:
+Now inside the same directory that `build.gradle` is in [terminal](https://en.terminalroot.com.br/tags#terminal) run the command:
 {% highlight bash %}
 gradle -q hello
 {% endhighlight %}

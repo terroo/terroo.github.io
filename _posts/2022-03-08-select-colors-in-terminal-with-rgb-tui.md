@@ -14,9 +14,9 @@ tags:
 
 ---
 
-There are several *online* services and places where you can select colors either **RGB** or **Hexadecimal**, or even using [GIMP](https://terminalroot.com/tags#gimp) or any other similar software. However, having this service in [terminal](https://terminalroot.com/tags#terminal) is really notorious!
+There are several *online* services and places where you can select colors either **RGB** or **Hexadecimal**, or even using [GIMP](https://en.terminalroot.com.br/tags#gimp) or any other similar software. However, having this service in [terminal](https://en.terminalroot.com.br/tags#terminal) is really notorious!
 
-**rgb-tui** is a color picker written in [C++](https://terminalroot.com/tags#cpp) that is easy to install and use.
+**rgb-tui** is a color picker written in [C++](https://en.terminalroot.com.br/tags#cpp) that is easy to install and use.
 
 ---
 

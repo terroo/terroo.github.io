@@ -13,18 +13,18 @@ tags:
 
 ---
 
-Ghostty is a fast and feature-rich multiplatform terminal emulator developed in [Zig](https://terminalroot.com/tags#zig). Its distinguishing feature is that it combines performance, a native interface and compliance with modern standards, without compromising any of these aspects.
+Ghostty is a fast and feature-rich multiplatform terminal emulator developed in [Zig](https://en.terminalroot.com.br/tags#zig). Its distinguishing feature is that it combines performance, a native interface and compliance with modern standards, without compromising any of these aspects.
 
 ### Main Features
-- **Performance**: Uses GPU rendering (OpenGL on [GNU/Linux](https://terminalroot.com/tags#gnulinux), Metal on [macOS](https://terminalroot.com/tags#macos)), maintaining *60fps* even under intense load. In benchmarks, it outperforms terminals such as *iTerm* and *Terminal.app* in I/O speed.
+- **Performance**: Uses GPU rendering (OpenGL on [GNU/Linux](https://en.terminalroot.com.br/tags#gnulinux), Metal on [macOS](https://en.terminalroot.com.br/tags#macos)), maintaining *60fps* even under intense load. In benchmarks, it outperforms terminals such as *iTerm* and *Terminal.app* in I/O speed.
 
-- **Native Interface**: On macOS, it is a complete [SwiftUI](https://terminalroot.com/tags#swift) application with support for menus, preferences, and system integration. On Linux, it uses GTK4 and libadwaita, offering a visual experience consistent with the environment.
+- **Native Interface**: On macOS, it is a complete [SwiftUI](https://en.terminalroot.com.br/tags#swift) application with support for menus, preferences, and system integration. On Linux, it uses GTK4 and libadwaita, offering a visual experience consistent with the environment.
 
-- **Standards Compliance**: It extensively implements [xterm](https://terminalroot.com/tags#terminal) control sequences, in addition to supporting modern protocols such as [Kitty](https://terminalroot.com/tags#terminal) graphics and keyboard. It is compatible with existing [shells](https://terminalroot.com/tags#shell) and tools.
+- **Standards Compliance**: It extensively implements [xterm](https://en.terminalroot.com.br/tags#terminal) control sequences, in addition to supporting modern protocols such as [Kitty](https://en.terminalroot.com.br/tags#terminal) graphics and keyboard. It is compatible with existing [shells](https://en.terminalroot.com.br/tags#shell) and tools.
 
 - **Advanced Features**: Support for multiple windows, tabs, screen splitting, typographic ligatures, and inline graphics rendering.
 
-- **Embeddable Library**: Provides `libghostty`, a [C](https://terminalroot.com/c) library compatible for integration into other projects. The macOS application itself is a consumer of this library.
+- **Embeddable Library**: Provides `libghostty`, a [C](https://en.terminalroot.com.br/c) library compatible for integration into other projects. The macOS application itself is a consumer of this library.
 
 ### Current Status
 - Available for macOS and Linux.
@@ -47,7 +47,7 @@ data-ad-slot="5351066970"></ins>
 ---
 
 ## Installation
-On [Ubuntu](https://terminalroot.com/tags#ubuntu) I installed using the AppImage: [Ghostty-1.1.4-main+38445dc-x86_64.AppImage](https://github.com/pkgforge-dev/ghostty-appimage/releases)
+On [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu) I installed using the AppImage: [Ghostty-1.1.4-main+38445dc-x86_64.AppImage](https://github.com/pkgforge-dev/ghostty-appimage/releases)
 {% highlight bash %}
 wget https://github.com/pkgforge-dev/ghostty-appimage/releases/download/tip/Ghostty-1.1.4-main+38445dc-x86_64.AppImage
 chmod +x Ghostty-1.1.4-main+38445dc-x86_64.AppImage
@@ -70,7 +70,7 @@ dnf install ghostty
 > More here: <https://ghostty.org/docs/install/binary>
 
 ### Building from Scratch
-Install [Zig](https://terminalroot.com/tags#zig) via [this post](https://terminalroot.com/2021/11/primeiros-passos-com-a-linguagem-de-programacao-zig.html)
+Install [Zig](https://en.terminalroot.com.br/tags#zig) via [this post](https://en.terminalroot.com.br/2021/11/primeiros-passos-com-a-linguagem-de-programacao-zig.html)
 > Use the latest stable version (not the development *branch*) that according to this post until current date is version: `0.14.0`.
 
 To compile Ghostty:

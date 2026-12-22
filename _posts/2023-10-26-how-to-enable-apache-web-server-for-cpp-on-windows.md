@@ -14,7 +14,7 @@ tags:
 
 ---
 
-In this article we will see how to install [Apache](https://terminalroot.com/tags#apache) from scratch and prepare your environment on [Windows](https://terminalroot.com/tags#windows) for [development web](https://terminalroot.com/tags#web) with [Apache](https://terminalroot.com/tags#apache) and [C++](https://terminalroot.com/tags#cpp).
+In this article we will see how to install [Apache](https://en.terminalroot.com.br/tags#apache) from scratch and prepare your environment on [Windows](https://en.terminalroot.com.br/tags#windows) for [development web](https://en.terminalroot.com.br/tags#web) with [Apache](https://en.terminalroot.com.br/tags#apache) and [C++](https://en.terminalroot.com.br/tags#cpp).
 
 Let's go step by step!
 
@@ -62,7 +62,7 @@ int main(int argc, char **argv){
 }
 {% endhighlight %}
 
-### 2. Compile the code (it's a good idea to use [MinGW](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/) ) and save the binary ( can be named `index.html`) within the same folder:
+### 2. Compile the code (it's a good idea to use [MinGW](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/) ) and save the binary ( can be named `index.html`) within the same folder:
 {% highlight bash %}
 g++ main.cpp -o index.html
 {% endhighlight %}

@@ -13,9 +13,9 @@ tags:
 
 ---
 
-Yes, [C++](https://terminalroot.com/tags#cpp) is great. But, you don't need to know everything to write great or good code, especially if we take into account the size of the [STL](https://en.wikipedia.org/wiki/Standard_Template_Library). However, if you understand the basic rules in detail, all the other things that will take you to an "almost infinite" path will always be the same rules with intuitive specifications.
+Yes, [C++](https://en.terminalroot.com.br/tags#cpp) is great. But, you don't need to know everything to write great or good code, especially if we take into account the size of the [STL](https://en.wikipedia.org/wiki/Standard_Template_Library). However, if you understand the basic rules in detail, all the other things that will take you to an "almost infinite" path will always be the same rules with intuitive specifications.
 
-One of the basic things about [C++](https://terminalroot.com/tags#cpp) is the use of the `const` keyword (constant, non-modifiable value). As we know, it is immutable/read only, that is, once a value is assigned, the declaration cannot be modified.
+One of the basic things about [C++](https://en.terminalroot.com.br/tags#cpp) is the use of the `const` keyword (constant, non-modifiable value). As we know, it is immutable/read only, that is, once a value is assigned, the declaration cannot be modified.
 
 But, there are contexts of use. Let's see "some sides" of C++ const!
 
@@ -117,7 +117,7 @@ class MyClass {
 {%endhighlight%}
 > The keywords: `mutable` and `const` cannot be mixed, as a matter of logic!
 
-Once a person enrolled in the [Modern C++ Course](https://terminalroot.com/tags#cpp) asked me the "why" of being able to modify a variable that receives the returned value of a function (member or non-member) :
+Once a person enrolled in the [Modern C++ Course](https://en.terminalroot.com.br/tags#cpp) asked me the "why" of being able to modify a variable that receives the returned value of a function (member or non-member) :
 {% highlight cpp %}
 const int myFunction(const int& z){
    return z + 2;

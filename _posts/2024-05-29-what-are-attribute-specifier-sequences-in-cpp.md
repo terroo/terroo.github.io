@@ -13,14 +13,14 @@ tags:
 
 ---
 
-Attribute Specifiers in [C++](https://terminalroot.com/tags#cpp) are metadata that provide additional information to the compiler about how it should treat certain parts of the code.
+Attribute Specifiers in [C++](https://en.terminalroot.com.br/tags#cpp) are metadata that provide additional information to the compiler about how it should treat certain parts of the code.
 
 These attributes can help:
 + Detect errors;
 + Optimize the code;
 + or Provide additional information to the developer.
 
-Let's see some examples of attributes in [C++](https://terminalroot.com/tags#cpp).
+Let's see some examples of attributes in [C++](https://en.terminalroot.com.br/tags#cpp).
 
 ---
 
@@ -101,6 +101,6 @@ The compiler can optimize the generated code based on the hint that the conditio
 
 ---
 
-These attributes are part of the ongoing modernization of the [C++ language](https://terminalroot.com/tags#cpp) to make code more expressive and help with early error detection as well as performance optimization.
+These attributes are part of the ongoing modernization of the [C++ language](https://en.terminalroot.com.br/tags#cpp) to make code more expressive and help with early error detection as well as performance optimization.
 
 For more information visit [cpp reference](https://en.cppreference.com/w/cpp/language/attributes).

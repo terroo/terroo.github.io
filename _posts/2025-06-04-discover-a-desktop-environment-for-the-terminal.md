@@ -14,7 +14,7 @@ tags:
 
 ---
 
-The **vtm** project is a text-based desktop environment written in [C++](https://terminalroot.com/tags#cpp) that uses a [TUI](https://terminalroot.com/tags#tui) (Text-based User Interface) grid to represent the entire user interface as a mosaic of text cells in the [terminal](https://terminalroot.com/tags#terminal).
+The **vtm** project is a text-based desktop environment written in [C++](https://en.terminalroot.com.br/tags#cpp) that uses a [TUI](https://en.terminalroot.com.br/tags#tui) (Text-based User Interface) grid to represent the entire user interface as a mosaic of text cells in the [terminal](https://en.terminalroot.com.br/tags#terminal).
 
 **Key Features:**
 
@@ -22,9 +22,9 @@ The **vtm** project is a text-based desktop environment written in [C++](https:/
 
 * **Flexible Rendering:** The TUI grid can be displayed in its own GUI window or in compatible text terminals.
 
-* **Cross-Platform Support:** Compatible with [Windows](https://terminalroot.com/tags#windows) (8.1+), [GNU/Linux](https://terminalroot.com/tags#gnulinux), [macOS](https://terminalroot.com/tags#macos), [FreeBSD](https://terminalroot.com/tags#freebsd), [NetBSD](https://terminalroot.com/tags#bsd), and [OpenBSD](https://terminalroot.com/tags#openbsd).
+* **Cross-Platform Support:** Compatible with [Windows](https://en.terminalroot.com.br/tags#windows) (8.1+), [GNU/Linux](https://en.terminalroot.com.br/tags#gnulinux), [macOS](https://en.terminalroot.com.br/tags#macos), [FreeBSD](https://en.terminalroot.com.br/tags#freebsd), [NetBSD](https://en.terminalroot.com.br/tags#bsd), and [OpenBSD](https://en.terminalroot.com.br/tags#openbsd).
 
-* **Advanced Configuration:** Uses plain [XML](https://terminalroot.com/how-to-use-tmxlite-for-game-maps-windows-and-linux/) config files, supporting inheritance and dynamic references.
+* **Advanced Configuration:** Uses plain [XML](https://en.terminalroot.com.br/how-to-use-tmxlite-for-game-maps-windows-and-linux/) config files, supporting inheritance and dynamic references.
 
 ---
 
@@ -46,11 +46,11 @@ data-ad-slot="5351066970"></ins>
 
 **Additional Resources:**
 
-* **Documentation:** Available in the repository, covering architecture, [command-line](https://terminalroot.com/tags#comando) options, [UI](https://terminalroot.com/tags#gui), configuration, and more.
+* **Documentation:** Available in the repository, covering architecture, [command-line](https://en.terminalroot.com.br/tags#comando) options, [UI](https://en.terminalroot.com.br/tags#gui), configuration, and more.
 
 * **Binary Downloads:** Available for various platforms, including different Windows architectures, \*nix-like systems, and macOS.
 
-Installation example for [GNU](https://terminalroot.com/tags#gnu)/[Linux](https://terminalroot.com/tags#gnulinux) `x86_64` distros:
+Installation example for [GNU](https://en.terminalroot.com.br/tags#gnu)/[Linux](https://en.terminalroot.com.br/tags#gnulinux) `x86_64` distros:
 
 {% highlight bash %}
 wget -q https://github.com/directvt/vtm/releases/latest/download/vtm_linux_x86_64.zip

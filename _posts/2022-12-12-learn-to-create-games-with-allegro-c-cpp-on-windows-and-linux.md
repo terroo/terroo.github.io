@@ -22,9 +22,9 @@ tags:
 
 [Allegro](https://liballeg.org/) is a cross-platform library primarily aimed at game development, but is also widely used in multimedia programming.
 
-In this article we will see how to install the **Allegro** library on [Windows](https://terminalroot.com/tags#windows) and compile our code with Allegro in two ways: with **Visual Studio** and with [GCC/G++ with MinGW](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/), in case you want to use it with a different [code editor or IDE](https://terminalroot.com/the-32-best-ides-text-editors-for-cpp/).
+In this article we will see how to install the **Allegro** library on [Windows](https://en.terminalroot.com.br/tags#windows) and compile our code with Allegro in two ways: with **Visual Studio** and with [GCC/G++ with MinGW](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/), in case you want to use it with a different [code editor or IDE](https://en.terminalroot.com.br/the-32-best-ides-text-editors-for-cpp/).
 
-In addition to also knowing how to install on [GNU](https://terminalroot.com/tags#gnu)/[Linux](https://terminalroot.com/tags#linux) in any [distribution](https://terminalroot.com/tags#distros).
+In addition to also knowing how to install on [GNU](https://en.terminalroot.com.br/tags#gnu)/[Linux](https://en.terminalroot.com.br/tags#linux) in any [distribution](https://en.terminalroot.com.br/tags#distros).
 
 ---
 
@@ -92,13 +92,13 @@ int main (){
 ---
 
 # Compiling Allegro with GCC/G++ and MinGW on Windows
-Make sure you already have [GCC/G++ with MinGW](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/) properly installed and configured on your [Windows](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/), see how to do it correctly [in this article](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/).
+Make sure you already have [GCC/G++ with MinGW](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/) properly installed and configured on your [Windows](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/), see how to do it correctly [in this article](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/).
 
 + **1.** Now download the file: [allegro-x86_64-w64-mingw32-gcc-12.1.0-posix-seh-static-5.2.8.0.zip](https://github.com/liballeg/allegro5/releases/download/5.2.8.0/allegro-x86_64-w64-mingw32-gcc-12.1.0-posix-seh-static-5.2.8.0.zip) from <https://github.com/liballeg/allegro5/releases>
 
 + **2.** Extract the file and move to `C:\` drive
 
-+ **3.** Open `CMD` or [PowerShell](https://terminalroot.com/how-to-install-powershell-on-ubuntu-and-getting-started/) (which should already be properly configured with [MinGW for GCC/G++](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/)) and enter your project where there is the file(s) with the Allegro code, example: `MyProject/main.c`
++ **3.** Open `CMD` or [PowerShell](https://en.terminalroot.com.br/how-to-install-powershell-on-ubuntu-and-getting-started/) (which should already be properly configured with [MinGW for GCC/G++](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/)) and enter your project where there is the file(s) with the Allegro code, example: `MyProject/main.c`
 
 {% highlight cmd %}
 cd MyProject
@@ -170,26 +170,26 @@ make
 
 ---
 
-# 02. Installation on [GNU](https://terminalroot.com/tags#gnu)/[Linux](https://terminalroot.com/tags#linux)
-Make sure you already have the build tools: compilers: [gcc and g++](https://terminalroot.com/tags#gcc), scons: [make](https://terminalroot.com/tags#make), [pkg-config](https://en.wikipedia.org/wiki/Pkg-config) and/or others.
+# 02. Installation on [GNU](https://en.terminalroot.com.br/tags#gnu)/[Linux](https://en.terminalroot.com.br/tags#linux)
+Make sure you already have the build tools: compilers: [gcc and g++](https://en.terminalroot.com.br/tags#gcc), scons: [make](https://en.terminalroot.com.br/tags#make), [pkg-config](https://en.wikipedia.org/wiki/Pkg-config) and/or others.
 
-### [Ubuntu](https://terminalroot.com/tags#ubuntu), [Debian](https://terminalroot.com/tags#debian), [Linux Mint](https://terminalroot.com/tags#mint) and similar
+### [Ubuntu](https://en.terminalroot.com.br/tags#ubuntu), [Debian](https://en.terminalroot.com.br/tags#debian), [Linux Mint](https://en.terminalroot.com.br/tags#mint) and similar
 
 {% highlight bash %}
 sudo apt install liballegro5.2 liballegro5-dev
 {% endhighlight %}
 
-### [Fedora](https://terminalroot.com/tags#redhat)
+### [Fedora](https://en.terminalroot.com.br/tags#redhat)
 {% highlight bash %}
 sudo dnf install allegro5 allegro5-devel
 {% endhighlight %}
 
-### [Arch Linux](https://terminalroot.com/tags#archlinux), Manjaro and similar
+### [Arch Linux](https://en.terminalroot.com.br/tags#archlinux), Manjaro and similar
 {% highlight bash %}
 sudo pacman -S allegro
 {% endhighlight %}
 
-### [Gentoo](https://terminalroot.com/tags#gentoo), [Funtoo](https://terminalroot.com/tags#funtoo) and similar
+### [Gentoo](https://en.terminalroot.com.br/tags#gentoo), [Funtoo](https://en.terminalroot.com.br/tags#funtoo) and similar
 {% highlight bash %}
 sudo emerge allegro
 {% endhighlight %}

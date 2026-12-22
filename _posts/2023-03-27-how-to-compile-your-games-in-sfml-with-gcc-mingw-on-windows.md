@@ -15,18 +15,18 @@ tags:
 
 ---
 
-[SFML](https://terminalroot.com/tags#sfml) is a great alternative for developing 2D games, in addition to other multimedia resources.
+[SFML](https://en.terminalroot.com.br/tags#sfml) is a great alternative for developing 2D games, in addition to other multimedia resources.
 
-On [Windows](https://terminalroot.com/tags#windows) it is very easy to use it with [Visual Studio](https://terminalroot.com/the-32-best-ides-text-editors-for-cpp/#23-visual-studio), however, there are those who prefer to use SFML in their [Code Editor/IDE](https://terminalroot.com/the-32-best-ides-text-editors-for-cpp/) and also use another compiler instead of [MSVC](https://learn.microsoft.com/en-us/cpp/build/creating-and- managing-visual-cpp-projects?view=msvc-170).
+On [Windows](https://en.terminalroot.com.br/tags#windows) it is very easy to use it with [Visual Studio](https://en.terminalroot.com.br/the-32-best-ides-text-editors-for-cpp/#23-visual-studio), however, there are those who prefer to use SFML in their [Code Editor/IDE](https://en.terminalroot.com.br/the-32-best-ides-text-editors-for-cpp/) and also use another compiler instead of [MSVC](https://learn.microsoft.com/en-us/cpp/build/creating-and- managing-visual-cpp-projects?view=msvc-170).
 
-In this article we will see how to compile your projects in [SFML](https://terminalroot.com/tags#sfml) with [GCC with MinGW on Windows](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/).
+In this article we will see how to compile your projects in [SFML](https://en.terminalroot.com.br/tags#sfml) with [GCC with MinGW on Windows](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/).
 
 ---
 
 # Dependencies
-First of all, you must have [GCC/G++ with MinGW](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/) properly installed on your system, and to do so, if you don't have it installed yet, just follow the steps in this tutorial:
+First of all, you must have [GCC/G++ with MinGW](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/) properly installed on your system, and to do so, if you don't have it installed yet, just follow the steps in this tutorial:
 
-## [How to Install GCC/G++ MinGW on Windows](https://terminalroot.com/how-to-install-gcc-gpp-mingw-on-windows/).
+## [How to Install GCC/G++ MinGW on Windows](https://en.terminalroot.com.br/how-to-install-gcc-gpp-mingw-on-windows/).
 
 ---
 
@@ -55,7 +55,7 @@ After extracted there will be a folder named: `SFML-2.5.1`, I renamed it to just
 Now enter this folder (`SFML`) and copy all the files that are inside the subfolder: `bin` to the "root" of your project and then copy the entire `SFML` folder also to the "root" of your project, the files are:
 
 ![Files SFML MinGW Project](/assets/img/sfml/files-sfml-mingw-project.jpg)
-> After listing the files with the `ls` command of [PowerShell](https://terminalroot.com/tags#powershell) inside my project folder: `MyProjectSFML`.
+> After listing the files with the `ls` command of [PowerShell](https://en.terminalroot.com.br/tags#powershell) inside my project folder: `MyProjectSFML`.
 
 In addition to the `SFML` folder and the files copied from the `SFML\bin` subfolder, there is also the `main.cpp` file that contains the code that we are going to compile, if you want to use it as a test, use the code below:
 
@@ -89,7 +89,7 @@ Now let's compile!
 ---
 
 ## 04. Compiled an SFML project with GCC MinGW
-To compile, just enter your project through [PowerShell](https://terminalroot.com/tags#powershell) or `CMD` and run the command:
+To compile, just enter your project through [PowerShell](https://en.terminalroot.com.br/tags#powershell) or `CMD` and run the command:
 
 {% highlight bash %}
 g++ .\main.cpp -I SFML\include\ -L SFML\lib\ -lsfml-main -lsfml-graphics -lsfml-system -lsfml-window
@@ -110,7 +110,7 @@ Now just run the binary and run to the hug:
 
 ---
 
-If you want to use [Makefile](https://terminalroot.com/tags#make) or a script in [Lua](https://terminalroot.com/tags#lua) to facilitate the compilation command, stay tuned willing! We show you how to do this in the article about [Images with SDL2](https://terminalroot.com/how-to-use-png-and-jpg-images-with-sdl2-images-on-windows/).
+If you want to use [Makefile](https://en.terminalroot.com.br/tags#make) or a script in [Lua](https://en.terminalroot.com.br/tags#lua) to facilitate the compilation command, stay tuned willing! We show you how to do this in the article about [Images with SDL2](https://en.terminalroot.com.br/how-to-use-png-and-jpg-images-with-sdl2-images-on-windows/).
 
 
 
